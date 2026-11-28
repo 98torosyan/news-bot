@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T12:40:19.024Z",
+  "updatedAt": "2026-11-28T20:44:15.179Z",
   "posted": {
     "ed318c6685b5bb04": {
       "title": "Binance says it obtained $6.5B worldwide freezing order after hack",
@@ -1170,23 +1170,44 @@
       "title": "Bitcoin falls below $60,000 after Nvidia chips found in China",
       "postedAt": 1795869619022,
       "storyAt": 1795804569000
+    },
+    "1bd400d8556264ec": {
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "postedAt": 1795898572938,
+      "storyAt": 1795858371000
+    },
+    "02af30be1e2e3466": {
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "postedAt": 1795898572938,
+      "storyAt": 1795858371000
+    },
+    "98fbd4397949a4ee": {
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "postedAt": 1795898572938,
+      "storyAt": 1795858371000
+    },
+    "69eae344a19cc2ba": {
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "postedAt": 1795898572938,
+      "storyAt": 1795858371000
+    },
+    "39650da027112125": {
+      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+      "postedAt": 1795898655178,
+      "storyAt": 1795872480000
+    },
+    "4cf462fca0e9459d": {
+      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+      "postedAt": 1795898655178,
+      "storyAt": 1795872480000
+    },
+    "08186aa42ab4815d": {
+      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+      "postedAt": 1795898655178,
+      "storyAt": 1795872480000
     }
   },
   "topics": [
-    {
-      "w": [
-        "$1.37",
-        "billion",
-        "crypto",
-        "founders",
-        "judgment",
-        "novatech",
-        "ponzi",
-        "wins",
-        "york"
-      ],
-      "at": 1795837279455
-    },
     {
       "w": [
         "2027",
@@ -1217,56 +1238,36 @@
         "whales"
       ],
       "at": 1795869619022
+    },
+    {
+      "w": [
+        "50%",
+        "binance",
+        "crypto",
+        "liberty",
+        "plunges",
+        "scrutiny",
+        "token",
+        "trump-backed",
+        "world"
+      ],
+      "at": 1795898572938
+    },
+    {
+      "w": [
+        "calls",
+        "delisted",
+        "family-linked",
+        "justin",
+        "sun",
+        "token",
+        "trump",
+        "wlfi"
+      ],
+      "at": 1795898655178
     }
   ],
   "linked": [
-    {
-      "w": [
-        "$59k",
-        "000",
-        "below",
-        "bitcoin",
-        "btc",
-        "exchange",
-        "fall",
-        "price",
-        "reserves",
-        "slips"
-      ],
-      "id": 1934,
-      "at": 1795635689246
-    },
-    {
-      "w": [
-        "$290",
-        "crypto",
-        "lawsuit",
-        "long-running",
-        "million",
-        "mining",
-        "nvidia",
-        "pay",
-        "revenue",
-        "settle"
-      ],
-      "id": 1935,
-      "at": 1795635689246
-    },
-    {
-      "w": [
-        "annual",
-        "approach",
-        "billion",
-        "bitcoin",
-        "cleanspark",
-        "expansion",
-        "fund",
-        "losses",
-        "selling"
-      ],
-      "id": 1936,
-      "at": 1795635689246
-    },
     {
       "w": [
         "18%",
@@ -1543,13 +1544,39 @@
       ],
       "id": 1958,
       "at": 1795869446204
+    },
+    {
+      "w": [
+        "50%",
+        "binance",
+        "crypto",
+        "liberty",
+        "plunges",
+        "scrutiny",
+        "token",
+        "trump-backed",
+        "world"
+      ],
+      "id": 1959,
+      "at": 1795898476334
+    },
+    {
+      "w": [
+        "calls",
+        "delisted",
+        "family-linked",
+        "justin",
+        "sun",
+        "token",
+        "trump",
+        "wlfi"
+      ],
+      "id": 1960,
+      "at": 1795898476334
     }
   ],
   "cal": {
     "warned": {
-      "h41@2026-10-29:d1": 1793304014027,
-      "expiry-monthly@2026-10-30:d1": 1793304014027,
-      "cot@2026-10-30:d1": 1793304014027,
       "jobless@2026-11-05:d1": 1793815723025,
       "h41@2026-11-05:d1": 1793910367147,
       "expiry-weekly@2026-11-06:d1": 1793910367147,
@@ -1569,10 +1596,6 @@
       "expiry-monthly@2026-11-27:d1": 1795726061881
     },
     "posts": {
-      "jobless@2026-11-26": {
-        "messageId": 1933,
-        "at": 1795635689246
-      },
       "h41@2026-11-26": {
         "messageId": 1944,
         "at": 1795726061881
@@ -1683,6 +1706,18 @@
       "headline": "Nvidia-ի չիպերը հայտնաբերվել են Չինաստանում, BTC-ն արժեզրկվել է",
       "importance": "MEDIUM",
       "at": 1795869446204
+    },
+    {
+      "id": 1959,
+      "headline": "WLFI-ն արժեզրկվել է 50%-ով Ethereum-ի վնասով վաճառքի պատճառով",
+      "importance": "MEDIUM",
+      "at": 1795898476334
+    },
+    {
+      "id": 1960,
+      "headline": "Justin Sun-ը կոչ է անում դելիսթինգի ենթարկել WLFI և USD1 թոքենները",
+      "importance": "MEDIUM",
+      "at": 1795898476334
     }
   ],
   "morningDay": "2026-11-28",
