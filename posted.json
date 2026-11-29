@@ -1,41 +1,6 @@
 {
-  "updatedAt": "2026-11-29T01:47:34.510Z",
+  "updatedAt": "2026-11-29T09:45:07.580Z",
   "posted": {
-    "ecd0d4303aa6b9f5": {
-      "title": "CZ says tokenized Anthropic is coming to BNB Chain on IPO day",
-      "postedAt": 1795078937070,
-      "storyAt": 1795059648000
-    },
-    "b09955f472af7b02": {
-      "title": "CZ says tokenized Anthropic is coming to BNB Chain on IPO day",
-      "postedAt": 1795078937070,
-      "storyAt": 1795059648000
-    },
-    "171bf25e14af87b7": {
-      "title": "CZ says tokenized Anthropic is coming to BNB Chain on IPO day",
-      "postedAt": 1795078937070,
-      "storyAt": 1795059648000
-    },
-    "8b104b98f26ba783": {
-      "title": "Bitcoin carry trades could beat Treasury bills in 2027, Sygnum predicts",
-      "postedAt": 1795079005685,
-      "storyAt": 1795068000000
-    },
-    "710f3094e82f3d1c": {
-      "title": "Bitcoin carry trades could beat Treasury bills in 2027, Sygnum predicts",
-      "postedAt": 1795079005685,
-      "storyAt": 1795068000000
-    },
-    "4d02568ccd6b507c": {
-      "title": "Ledger expands hardware hack investigation to Germany, UAE as new cases emerge",
-      "postedAt": 1795079231762,
-      "storyAt": 1795061598000
-    },
-    "6c3075f5416a9690": {
-      "title": "Ledger expands hardware hack investigation to Germany, UAE as new cases emerge",
-      "postedAt": 1795079231762,
-      "storyAt": 1795061598000
-    },
     "2de516b9387b43a3": {
       "title": "Anthropic opens for trade at $111.50, up 34% from IPO price",
       "postedAt": 1795112911576,
@@ -1165,84 +1130,38 @@
       "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
       "postedAt": 1795898655178,
       "storyAt": 1795872480000
+    },
+    "2e754db62122cc43": {
+      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+      "postedAt": 1795945507579,
+      "storyAt": 1795885262000
+    },
+    "e252a6c268af82a6": {
+      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+      "postedAt": 1795945507579,
+      "storyAt": 1795885262000
+    },
+    "6a60a9f0f25f685c": {
+      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+      "postedAt": 1795945507579,
+      "storyAt": 1795885262000
     }
   },
   "topics": [
     {
       "w": [
-        "50%",
-        "binance",
-        "crypto",
-        "liberty",
-        "plunges",
-        "scrutiny",
-        "token",
-        "trump-backed",
-        "world"
+        "bank",
+        "fragment",
+        "global",
+        "japan",
+        "money",
+        "stablecoins",
+        "warns"
       ],
-      "at": 1795898572938
-    },
-    {
-      "w": [
-        "calls",
-        "delisted",
-        "family-linked",
-        "justin",
-        "sun",
-        "token",
-        "trump",
-        "wlfi"
-      ],
-      "at": 1795898655178
+      "at": 1795945507579
     }
   ],
   "linked": [
-    {
-      "w": [
-        "18%",
-        "bill",
-        "bitcoin",
-        "crypto",
-        "gains",
-        "legalize",
-        "passes",
-        "sets",
-        "tax",
-        "ukraine"
-      ],
-      "id": 1938,
-      "at": 1795660503861
-    },
-    {
-      "w": [
-        "alleged",
-        "bitcoin",
-        "bot",
-        "court",
-        "elon",
-        "farm",
-        "judgment",
-        "musk",
-        "operators",
-        "wins"
-      ],
-      "id": 1939,
-      "at": 1795660503861
-    },
-    {
-      "w": [
-        "japan",
-        "launch",
-        "sbi",
-        "smfg",
-        "solana",
-        "stablecoins",
-        "tokenization",
-        "venture"
-      ],
-      "id": 1940,
-      "at": 1795660503861
-    },
     {
       "w": [
         "2028",
@@ -1502,6 +1421,19 @@
       ],
       "id": 1960,
       "at": 1795898476334
+    },
+    {
+      "w": [
+        "bank",
+        "fragment",
+        "global",
+        "japan",
+        "money",
+        "stablecoins",
+        "warns"
+      ],
+      "id": 1962,
+      "at": 1795945392011
     }
   ],
   "cal": {
@@ -1558,18 +1490,6 @@
   ],
   "outcomeDigestWeek": "2026-11-22",
   "recentPosts": [
-    {
-      "id": 1948,
-      "headline": "New York-ը $1.37B-ի վճիռ է շահել NovaTech-ի հիմնադիրների դեմ",
-      "importance": "LOW",
-      "at": 1795749906683
-    },
-    {
-      "id": 1949,
-      "headline": "JPMorgan-ը BTC-ի ռեկորդային ազդանշան է տեսնում MicroStrategy-ի միջոցով",
-      "importance": "MEDIUM",
-      "at": 1795749906683
-    },
     {
       "id": 1950,
       "headline": "Vitalik Buterin-ը զգուշացնում է սարքավորումների չիպերի անվտանգության վտանգների մասին",
@@ -1629,16 +1549,22 @@
       "headline": "Justin Sun-ը կոչ է անում դելիսթինգի ենթարկել WLFI և USD1 թոքենները",
       "importance": "MEDIUM",
       "at": 1795898476334
+    },
+    {
+      "id": 1962,
+      "headline": "Bank of Japan-ը հետազոտում է բլոկչեյնի և stablecoin-ների կիրառումը բանկերում",
+      "importance": "MEDIUM",
+      "at": 1795945392011
     }
   ],
-  "morningDay": "2026-11-28",
+  "morningDay": "2026-11-29",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348
   },
   "eveningDay": "2026-11-25",
   "numberRejects": {},
-  "pulseWeek": "2026-11-22",
+  "pulseWeek": "2026-11-29",
   "stableAlerts": {
     "USDC": 1795466800932,
     "USDT": 1794381952654
