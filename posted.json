@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-11-28T20:44:15.179Z",
+  "updatedAt": "2026-11-29T01:47:34.510Z",
   "posted": {
-    "ed318c6685b5bb04": {
-      "title": "Binance says it obtained $6.5B worldwide freezing order after hack",
-      "postedAt": 1795051394206,
-      "storyAt": 1795033237000
-    },
-    "4893827340a2c954": {
-      "title": "Binance says it obtained $6.5B worldwide freezing order after hack",
-      "postedAt": 1795051394206,
-      "storyAt": 1795033237000
-    },
-    "c36660a79859fac9": {
-      "title": "Binance says it obtained $6.5B worldwide freezing order after hack",
-      "postedAt": 1795051394206,
-      "storyAt": 1795033237000
-    },
-    "d010b4567ab56e1a": {
-      "title": "‘Gift from the market’: Bitcoin shows signs of a local bottom after six weeks of losses, analyst says",
-      "postedAt": 1795051475946,
-      "storyAt": 1795010514000
-    },
-    "bc19be8f604ed2a1": {
-      "title": "‘Gift from the market’: Bitcoin shows signs of a local bottom after six weeks of losses, analyst says",
-      "postedAt": 1795051475946,
-      "storyAt": 1795010514000
-    },
-    "a24e2ccb0ac59504": {
-      "title": "‘Gift from the market’: Bitcoin shows signs of a local bottom after six weeks of losses, analyst says",
-      "postedAt": 1795051475946,
-      "storyAt": 1795010514000
-    },
-    "b465bf9f550c4f41": {
-      "title": "Payward, the owner of crypto exchange Kraken, is buying its CEO’s venture capital business, Tribe",
-      "postedAt": 1795051573925,
-      "storyAt": 1795041000000
-    },
-    "a0c6a66d0aa2b982": {
-      "title": "Payward, the owner of crypto exchange Kraken, is buying its CEO’s venture capital business, Tribe",
-      "postedAt": 1795051573925,
-      "storyAt": 1795041000000
-    },
     "ecd0d4303aa6b9f5": {
       "title": "CZ says tokenized Anthropic is coming to BNB Chain on IPO day",
       "postedAt": 1795078937070,
@@ -1210,37 +1170,6 @@
   "topics": [
     {
       "w": [
-        "2027",
-        "blockchain",
-        "china",
-        "digital",
-        "effective",
-        "finalizes",
-        "identity",
-        "march",
-        "rules"
-      ],
-      "at": 1795869536545
-    },
-    {
-      "w": [
-        "$60",
-        "000",
-        "below",
-        "bitcoin",
-        "buy",
-        "dip",
-        "etf",
-        "falls",
-        "mount",
-        "outflows",
-        "price",
-        "whales"
-      ],
-      "at": 1795869619022
-    },
-    {
-      "w": [
         "50%",
         "binance",
         "crypto",
@@ -1629,24 +1558,6 @@
   ],
   "outcomeDigestWeek": "2026-11-22",
   "recentPosts": [
-    {
-      "id": 1945,
-      "headline": "Իսպանիայում Sepblac-ը կրիպտո հաշիվներ սառեցնելու լիազորություն է ստացել",
-      "importance": "MEDIUM",
-      "at": 1795726061881
-    },
-    {
-      "id": 1946,
-      "headline": "Zodia Custody-ն հայտնել է հաճախորդների և աշխատակիցների տվյալների արտահոսքի մասին",
-      "importance": "MEDIUM",
-      "at": 1795726061881
-    },
-    {
-      "id": 1947,
-      "headline": "FCA-ն խստացնում է DeFi կանոնները Binance-ի հաքերային հարձակումից հետո",
-      "importance": "MEDIUM",
-      "at": 1795726061881
-    },
     {
       "id": 1948,
       "headline": "New York-ը $1.37B-ի վճիռ է շահել NovaTech-ի հիմնադիրների դեմ",
