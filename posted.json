@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:45:07.580Z",
+  "updatedAt": "2026-11-29T18:25:51.575Z",
   "posted": {
     "2de516b9387b43a3": {
       "title": "Anthropic opens for trade at $111.50, up 34% from IPO price",
@@ -1164,50 +1164,6 @@
   "linked": [
     {
       "w": [
-        "2028",
-        "approves",
-        "crypto",
-        "data",
-        "exchange",
-        "jurisdictions",
-        "switzerland"
-      ],
-      "id": 1941,
-      "at": 1795693568454
-    },
-    {
-      "w": [
-        "chainlink",
-        "etf",
-        "fidelity",
-        "files",
-        "listing",
-        "nasdaq",
-        "proposed"
-      ],
-      "id": 1942,
-      "at": 1795693568454
-    },
-    {
-      "w": [
-        "0.19%",
-        "350",
-        "annual",
-        "assets",
-        "bitcoin",
-        "btc",
-        "debuts",
-        "etf",
-        "fee",
-        "first",
-        "spot",
-        "switzerland"
-      ],
-      "id": 1943,
-      "at": 1795693568454
-    },
-    {
-      "w": [
         "accounts",
         "crypto",
         "financial",
@@ -1466,7 +1422,7 @@
         "at": 1795726061881
       }
     },
-    "digestWeek": "2026-11-22",
+    "digestWeek": "2026-11-29",
     "expiryAt": 1795660503861
   },
   "outcomes": [],
@@ -1488,26 +1444,8 @@
       "resolvedAt": 1795815952187
     }
   ],
-  "outcomeDigestWeek": "2026-11-22",
+  "outcomeDigestWeek": "2026-11-29",
   "recentPosts": [
-    {
-      "id": 1950,
-      "headline": "Vitalik Buterin-ը զգուշացնում է սարքավորումների չիպերի անվտանգության վտանգների մասին",
-      "importance": "HIGH",
-      "at": 1795784023721
-    },
-    {
-      "id": 1951,
-      "headline": "Ethereum-ը դեկտեմբերի 15-ին կթողարկի Glamsterdam թեստային ցանցի թարմացումը",
-      "importance": "MEDIUM",
-      "at": 1795784023721
-    },
-    {
-      "id": 1952,
-      "headline": "Բրազիլիայի ֆոնդային բորսան stablecoin-ի թողարկումը հետաձգել է մինչև 2027 թվական",
-      "importance": "MEDIUM",
-      "at": 1795784023721
-    },
     {
       "id": 1954,
       "headline": "Binance-ը լիովին վերականգնել է ելքագրումները 6,3 միլիարդ դոլարի հաքից հետո",
