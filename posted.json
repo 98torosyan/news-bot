@@ -1,51 +1,6 @@
 {
-  "updatedAt": "2026-11-29T18:25:51.575Z",
+  "updatedAt": "2026-11-30T00:36:14.289Z",
   "posted": {
-    "2de516b9387b43a3": {
-      "title": "Anthropic opens for trade at $111.50, up 34% from IPO price",
-      "postedAt": 1795112911576,
-      "storyAt": 1795107707000
-    },
-    "bbc2b8b16002f1cf": {
-      "title": "Anthropic opens for trade at $111.50, up 34% from IPO price",
-      "postedAt": 1795112911576,
-      "storyAt": 1795107707000
-    },
-    "2a6d84b6dcb795a2": {
-      "title": "Anthropic opens for trade at $111.50, up 34% from IPO price",
-      "postedAt": 1795112911576,
-      "storyAt": 1795107707000
-    },
-    "b035d7a758a7e261": {
-      "title": "Anthropic opens for trade at $111.50, up 34% from IPO price",
-      "postedAt": 1795112911576,
-      "storyAt": 1795107707000
-    },
-    "cd10b000c7a39ddc": {
-      "title": "Anthropic opens for trade at $111.50, up 34% from IPO price",
-      "postedAt": 1795112911576,
-      "storyAt": 1795107707000
-    },
-    "957093bf6d996102": {
-      "title": "Anthropic opens for trade at $111.50, up 34% from IPO price",
-      "postedAt": 1795112911576,
-      "storyAt": 1795107707000
-    },
-    "21d022aed88a5890": {
-      "title": "Anthropic opens for trade at $111.50, up 34% from IPO price",
-      "postedAt": 1795112911576,
-      "storyAt": 1795107707000
-    },
-    "d76b369690128232": {
-      "title": "Anthropic opens for trade at $111.50, up 34% from IPO price",
-      "postedAt": 1795112911576,
-      "storyAt": 1795107707000
-    },
-    "ad6ed7755ab0c7a8": {
-      "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
-      "postedAt": 1795113000430,
-      "storyAt": 1795099142000
-    },
     "2d4c2220b719c4c7": {
       "title": "Singapore settles $77.5M tokenized bill sale with wholesale CBDC",
       "postedAt": 1795135711376,
@@ -1147,66 +1102,8 @@
       "storyAt": 1795885262000
     }
   },
-  "topics": [
-    {
-      "w": [
-        "bank",
-        "fragment",
-        "global",
-        "japan",
-        "money",
-        "stablecoins",
-        "warns"
-      ],
-      "at": 1795945507579
-    }
-  ],
+  "topics": [],
   "linked": [
-    {
-      "w": [
-        "accounts",
-        "crypto",
-        "financial",
-        "freeze",
-        "grant",
-        "moves",
-        "power",
-        "spain",
-        "watchdog"
-      ],
-      "id": 1945,
-      "at": 1795726061881
-    },
-    {
-      "w": [
-        "accessed",
-        "chartered",
-        "client",
-        "contact",
-        "custody",
-        "details",
-        "hackers",
-        "standard",
-        "zodia"
-      ],
-      "id": 1946,
-      "at": 1795726061881
-    },
-    {
-      "w": [
-        "binance",
-        "cites",
-        "defi",
-        "hack",
-        "plans",
-        "regulator",
-        "report",
-        "rules",
-        "tougher"
-      ],
-      "id": 1947,
-      "at": 1795726061881
-    },
     {
       "w": [
         "$1.37b",
@@ -1412,16 +1309,7 @@
       "h41@2026-11-26:d1": 1795726061881,
       "expiry-monthly@2026-11-27:d1": 1795726061881
     },
-    "posts": {
-      "h41@2026-11-26": {
-        "messageId": 1944,
-        "at": 1795726061881
-      },
-      "expiry-monthly@2026-11-27": {
-        "messageId": 1944,
-        "at": 1795726061881
-      }
-    },
+    "posts": {},
     "digestWeek": "2026-11-29",
     "expiryAt": 1795660503861
   },
@@ -1446,18 +1334,6 @@
   ],
   "outcomeDigestWeek": "2026-11-29",
   "recentPosts": [
-    {
-      "id": 1954,
-      "headline": "Binance-ը լիովին վերականգնել է ելքագրումները 6,3 միլիարդ դոլարի հաքից հետո",
-      "importance": "MEDIUM",
-      "at": 1795815952187
-    },
-    {
-      "id": 1955,
-      "headline": "BTC-ի անսովոր արջային շուկայի մասին վկայող 4 գծապատկեր",
-      "importance": "LOW",
-      "at": 1795815952187
-    },
     {
       "id": 1956,
       "headline": "Նյու Յորքը 1,37 միլիարդ դոլարի վճիռ է շահել NovaTech-ի դեմ",
