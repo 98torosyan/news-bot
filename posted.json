@@ -1,61 +1,6 @@
 {
-  "updatedAt": "2026-11-30T09:21:49.835Z",
+  "updatedAt": "2026-11-30T22:49:59.458Z",
   "posted": {
-    "e1c35b7761dc902c": {
-      "title": "US Senate advances prediction market restrictions with DEATH BETS Act",
-      "postedAt": 1795193205381,
-      "storyAt": 1795190122000
-    },
-    "b91bbd7759b84384": {
-      "title": "US Senate advances prediction market restrictions with DEATH BETS Act",
-      "postedAt": 1795193205381,
-      "storyAt": 1795190122000
-    },
-    "fddf47d5d9962717": {
-      "title": "US Senate advances prediction market restrictions with DEATH BETS Act",
-      "postedAt": 1795193205381,
-      "storyAt": 1795190122000
-    },
-    "f1f82bb7253ed41d": {
-      "title": "US Senate advances prediction market restrictions with DEATH BETS Act",
-      "postedAt": 1795193205381,
-      "storyAt": 1795190122000
-    },
-    "db0cbfaa73f05b4e": {
-      "title": "Lagarde warns Europe could miss chance to unify tokenized markets",
-      "postedAt": 1795193270917,
-      "storyAt": 1795180899000
-    },
-    "982b9fd1093cf283": {
-      "title": "Lagarde warns Europe could miss chance to unify tokenized markets",
-      "postedAt": 1795193270917,
-      "storyAt": 1795180899000
-    },
-    "9653ee00cd68a582": {
-      "title": "Lagarde warns Europe could miss chance to unify tokenized markets",
-      "postedAt": 1795193270917,
-      "storyAt": 1795180899000
-    },
-    "90ad45aba51623b4": {
-      "title": "Lagarde warns Europe could miss chance to unify tokenized markets",
-      "postedAt": 1795193270917,
-      "storyAt": 1795180899000
-    },
-    "e1428f8b78aef303": {
-      "title": "MoonPay Applies for National Trust Bank Charter to Grow Custody and Stablecoin Business",
-      "postedAt": 1795193316053,
-      "storyAt": 1795176614000
-    },
-    "9b2a1e5c00b607b4": {
-      "title": "MoonPay Applies for National Trust Bank Charter to Grow Custody and Stablecoin Business",
-      "postedAt": 1795193316053,
-      "storyAt": 1795176614000
-    },
-    "7dcc003a155bd1e2": {
-      "title": "MoonPay Applies for National Trust Bank Charter to Grow Custody and Stablecoin Business",
-      "postedAt": 1795193316053,
-      "storyAt": 1795176614000
-    },
     "e9bf63687664427b": {
       "title": "Wrapped Monero Token Collapses 99% After $13 Million Hack Blamed on Web Host",
       "postedAt": 1795215327104,
@@ -1040,100 +985,126 @@
       "title": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
       "postedAt": 1796030509834,
       "storyAt": 1796000700000
+    },
+    "80722f1565bc805f": {
+      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+      "postedAt": 1796078928698,
+      "storyAt": 1796070362000
+    },
+    "df5e76caf34d69b2": {
+      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+      "postedAt": 1796078928698,
+      "storyAt": 1796070362000
+    },
+    "6d7632a5fad46eae": {
+      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+      "postedAt": 1796078928698,
+      "storyAt": 1796070362000
+    },
+    "815bb4aee538eb96": {
+      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+      "postedAt": 1796078928698,
+      "storyAt": 1796070362000
+    },
+    "012eca91b94e2492": {
+      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+      "postedAt": 1796078928698,
+      "storyAt": 1796070362000
+    },
+    "f695d8766a62f2b3": {
+      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+      "postedAt": 1796078928698,
+      "storyAt": 1796070362000
+    },
+    "90ad8b9bbd0a3b04": {
+      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+      "postedAt": 1796078971189,
+      "storyAt": 1796045879000
+    },
+    "a19035dba316a650": {
+      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+      "postedAt": 1796078971189,
+      "storyAt": 1796045879000
+    },
+    "dde177501ab85f0b": {
+      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+      "postedAt": 1796078971189,
+      "storyAt": 1796045879000
+    },
+    "716c8bb99d194ce2": {
+      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+      "postedAt": 1796078971189,
+      "storyAt": 1796045879000
+    },
+    "57aeea91b3e1230c": {
+      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+      "postedAt": 1796078999457,
+      "storyAt": 1796071081000
+    },
+    "e25c3f8508a5ba88": {
+      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+      "postedAt": 1796078999457,
+      "storyAt": 1796071081000
+    },
+    "616b5dba296c73e3": {
+      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+      "postedAt": 1796078999457,
+      "storyAt": 1796071081000
     }
   },
   "topics": [
     {
       "w": [
-        "activation",
-        "december",
-        "ledger",
-        "lending",
-        "nears",
-        "xrp"
+        "2022",
+        "25%",
+        "bitcoin",
+        "crashes",
+        "heads",
+        "june",
+        "month",
+        "november",
+        "price",
+        "since",
+        "worst"
       ],
-      "at": 1796030439073
+      "at": 1796078928698
     },
     {
       "w": [
-        "economy",
-        "governor",
-        "japan",
-        "monetary",
-        "nagoya",
-        "policy",
-        "speech",
-        "ueda"
+        "$227",
+        "195",
+        "adds",
+        "back",
+        "bitcoin",
+        "buys",
+        "day",
+        "leaves",
+        "million",
+        "msci",
+        "mstr",
+        "strategy",
+        "strc"
       ],
-      "at": 1796030509834
+      "at": 1796078971189
+    },
+    {
+      "w": [
+        "anthropic",
+        "bitcoin",
+        "breakthrough",
+        "claude",
+        "cryptography",
+        "discovers",
+        "ethereum",
+        "major",
+        "researchers",
+        "safe",
+        "say"
+      ],
+      "at": 1796078999457
     }
   ],
   "linked": [
-    {
-      "w": [
-        "hormuz",
-        "next"
-      ],
-      "id": 1950,
-      "at": 1795784023721
-    },
-    {
-      "w": [
-        "date",
-        "december",
-        "ethereum",
-        "finally",
-        "gets",
-        "glamsterdam",
-        "much-awaited",
-        "test",
-        "upgrade"
-      ],
-      "id": 1951,
-      "at": 1795784023721
-    },
-    {
-      "w": [
-        "2027",
-        "back",
-        "brazil",
-        "exchange",
-        "launch",
-        "pushes",
-        "stablecoin",
-        "stock"
-      ],
-      "id": 1952,
-      "at": 1795784023721
-    },
-    {
-      "w": [
-        "$6.3b",
-        "binance",
-        "four",
-        "fully",
-        "hack",
-        "lifts",
-        "suspension",
-        "weeks",
-        "withdrawal"
-      ],
-      "id": 1954,
-      "at": 1795815952187
-    },
-    {
-      "w": [
-        "bear",
-        "bitcoin",
-        "charts",
-        "different",
-        "market",
-        "scary",
-        "suggest"
-      ],
-      "id": 1955,
-      "at": 1795815952187
-    },
     {
       "w": [
         "$1.37",
@@ -1249,6 +1220,59 @@
       ],
       "id": 1966,
       "at": 1796030394223
+    },
+    {
+      "w": [
+        "2022",
+        "25%",
+        "bitcoin",
+        "crashes",
+        "heads",
+        "june",
+        "month",
+        "november",
+        "price",
+        "since",
+        "worst"
+      ],
+      "id": 1967,
+      "at": 1796078869626
+    },
+    {
+      "w": [
+        "$227",
+        "195",
+        "adds",
+        "back",
+        "bitcoin",
+        "buys",
+        "day",
+        "leaves",
+        "million",
+        "msci",
+        "mstr",
+        "strategy",
+        "strc"
+      ],
+      "id": 1968,
+      "at": 1796078869626
+    },
+    {
+      "w": [
+        "anthropic",
+        "bitcoin",
+        "breakthrough",
+        "claude",
+        "cryptography",
+        "discovers",
+        "ethereum",
+        "major",
+        "researchers",
+        "safe",
+        "say"
+      ],
+      "id": 1969,
+      "at": 1796078869626
     }
   ],
   "cal": {
@@ -1275,7 +1299,18 @@
     "digestWeek": "2026-11-29",
     "expiryAt": 1795660503861
   },
-  "outcomes": [],
+  "outcomes": [
+    {
+      "id": 1967,
+      "chatId": "@AlphaTerminalNews",
+      "symbol": "BTC",
+      "coinId": "bitcoin",
+      "priceAtPost": 58918,
+      "postedAt": 1796078869626,
+      "dueAt": 1796107669626,
+      "headline": "Bitcoin-ի նոյեմբերյան անկումը վատթարագույնն է 2022 թվականից ի վեր"
+    }
+  ],
   "outcomeHistory": [
     {
       "symbol": "BTC",
@@ -1297,30 +1332,6 @@
   "outcomeDigestWeek": "2026-11-29",
   "recentPosts": [
     {
-      "id": 1957,
-      "headline": "Չինաստանը հաստատել է blockchain թվային նույնականացման կանոնները",
-      "importance": "MEDIUM",
-      "at": 1795869446204
-    },
-    {
-      "id": 1958,
-      "headline": "Nvidia-ի չիպերը հայտնաբերվել են Չինաստանում, BTC-ն արժեզրկվել է",
-      "importance": "MEDIUM",
-      "at": 1795869446204
-    },
-    {
-      "id": 1959,
-      "headline": "WLFI-ն արժեզրկվել է 50%-ով Ethereum-ի վնասով վաճառքի պատճառով",
-      "importance": "MEDIUM",
-      "at": 1795898476334
-    },
-    {
-      "id": 1960,
-      "headline": "Justin Sun-ը կոչ է անում դելիսթինգի ենթարկել WLFI և USD1 թոքենները",
-      "importance": "MEDIUM",
-      "at": 1795898476334
-    },
-    {
       "id": 1962,
       "headline": "Bank of Japan-ը հետազոտում է բլոկչեյնի և stablecoin-ների կիրառումը բանկերում",
       "importance": "MEDIUM",
@@ -1337,6 +1348,24 @@
       "headline": "Bank of Japan-ի կառավարիչ UEDA-ի ելույթը Nagoya-ում",
       "importance": "HIGH",
       "at": 1796030394223
+    },
+    {
+      "id": 1967,
+      "headline": "Bitcoin-ի նոյեմբերյան անկումը վատթարագույնն է 2022 թվականից ի վեր",
+      "importance": "HIGH",
+      "at": 1796078869626
+    },
+    {
+      "id": 1968,
+      "headline": "MSTR-ը գնել է 1,195 BTC և 227 միլիոն դոլարի STRC",
+      "importance": "MEDIUM",
+      "at": 1796078869626
+    },
+    {
+      "id": 1969,
+      "headline": "Anthropic-ի բացահայտումը չի սպառնում BTC-ին և ETH-ին",
+      "importance": "MEDIUM",
+      "at": 1796078869626
     }
   ],
   "morningDay": "2026-11-30",
