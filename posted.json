@@ -1,96 +1,6 @@
 {
-  "updatedAt": "2026-11-30T00:36:14.289Z",
+  "updatedAt": "2026-11-30T09:21:49.835Z",
   "posted": {
-    "2d4c2220b719c4c7": {
-      "title": "Singapore settles $77.5M tokenized bill sale with wholesale CBDC",
-      "postedAt": 1795135711376,
-      "storyAt": 1795078498000
-    },
-    "62b305634fb64ba3": {
-      "title": "Singapore settles $77.5M tokenized bill sale with wholesale CBDC",
-      "postedAt": 1795135711376,
-      "storyAt": 1795078498000
-    },
-    "d3691b7879903d19": {
-      "title": "Singapore settles $77.5M tokenized bill sale with wholesale CBDC",
-      "postedAt": 1795135711376,
-      "storyAt": 1795078498000
-    },
-    "a12aa87d09af9550": {
-      "title": "Bitcoin finance protocol Hashi goes live on Sui mainnet",
-      "postedAt": 1795135796561,
-      "storyAt": 1795096800000
-    },
-    "f835d3e571d39c4b": {
-      "title": "Bitcoin finance protocol Hashi goes live on Sui mainnet",
-      "postedAt": 1795135796561,
-      "storyAt": 1795096800000
-    },
-    "d59cf605964d7283": {
-      "title": "Bitcoin finance protocol Hashi goes live on Sui mainnet",
-      "postedAt": 1795135796561,
-      "storyAt": 1795096800000
-    },
-    "22769e96f76a4a21": {
-      "title": "Here’s what happened in crypto today",
-      "postedAt": 1795135888898,
-      "storyAt": 1795124540000
-    },
-    "484fbbe7e05423fa": {
-      "title": "Here’s what happened in crypto today",
-      "postedAt": 1795135888898,
-      "storyAt": 1795124540000
-    },
-    "66eeaaa04f18c9cc": {
-      "title": "Here’s what happened in crypto today",
-      "postedAt": 1795135888898,
-      "storyAt": 1795124540000
-    },
-    "7a8a7ae4a0911e8d": {
-      "title": "Ethereum’s next big upgrade is pushed into 2027 by apps it would break",
-      "postedAt": 1795161582168,
-      "storyAt": 1795150688000
-    },
-    "b86bbdbeec53b8a1": {
-      "title": "Ethereum’s next big upgrade is pushed into 2027 by apps it would break",
-      "postedAt": 1795161582168,
-      "storyAt": 1795150688000
-    },
-    "cc8cd20f0d750960": {
-      "title": "Ethereum’s next big upgrade is pushed into 2027 by apps it would break",
-      "postedAt": 1795161582168,
-      "storyAt": 1795150688000
-    },
-    "91189dae402c9d6c": {
-      "title": "Bitcoin hits four-month low after Anthropic's IPO as tech stocks wilt",
-      "postedAt": 1795161617560,
-      "storyAt": 1795145550000
-    },
-    "b4b0f940fe661909": {
-      "title": "Bitcoin hits four-month low after Anthropic's IPO as tech stocks wilt",
-      "postedAt": 1795161617560,
-      "storyAt": 1795145550000
-    },
-    "2c7b388a3479939c": {
-      "title": "Bitcoin hits four-month low after Anthropic's IPO as tech stocks wilt",
-      "postedAt": 1795161617560,
-      "storyAt": 1795145550000
-    },
-    "10a21f15cac9b6c8": {
-      "title": "Bitcoin hits four-month low after Anthropic's IPO as tech stocks wilt",
-      "postedAt": 1795161617560,
-      "storyAt": 1795145550000
-    },
-    "46cf4fae5119e966": {
-      "title": "Quantum Upgrade Could Be 'Particularly Challenging' for Blockchains: IOSCO",
-      "postedAt": 1795161652281,
-      "storyAt": 1795096020000
-    },
-    "81449f1862ee4f80": {
-      "title": "Quantum Upgrade Could Be 'Particularly Challenging' for Blockchains: IOSCO",
-      "postedAt": 1795161652281,
-      "storyAt": 1795096020000
-    },
     "e1c35b7761dc902c": {
       "title": "US Senate advances prediction market restrictions with DEATH BETS Act",
       "postedAt": 1795193205381,
@@ -1100,39 +1010,65 @@
       "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
       "postedAt": 1795945507579,
       "storyAt": 1795885262000
+    },
+    "da69e73d942641b5": {
+      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "postedAt": 1796030439073,
+      "storyAt": 1796015606000
+    },
+    "e198cbeebb8e3d32": {
+      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "postedAt": 1796030439073,
+      "storyAt": 1796015606000
+    },
+    "e8dae3711f0b57d0": {
+      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "postedAt": 1796030439073,
+      "storyAt": 1796015606000
+    },
+    "a46eacc85cf59042": {
+      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "postedAt": 1796030439073,
+      "storyAt": 1796015606000
+    },
+    "78a23353eec7d847": {
+      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "postedAt": 1796030439073,
+      "storyAt": 1796015606000
+    },
+    "0cb2b49201824fbc": {
+      "title": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
+      "postedAt": 1796030509834,
+      "storyAt": 1796000700000
     }
   },
-  "topics": [],
+  "topics": [
+    {
+      "w": [
+        "activation",
+        "december",
+        "ledger",
+        "lending",
+        "nears",
+        "xrp"
+      ],
+      "at": 1796030439073
+    },
+    {
+      "w": [
+        "economy",
+        "governor",
+        "japan",
+        "monetary",
+        "nagoya",
+        "policy",
+        "speech",
+        "ueda"
+      ],
+      "at": 1796030509834
+    }
+  ],
   "linked": [
-    {
-      "w": [
-        "$1.37b",
-        "fled",
-        "founders",
-        "judgment",
-        "novatech",
-        "wins",
-        "york"
-      ],
-      "id": 1948,
-      "at": 1795749906683
-    },
-    {
-      "w": [
-        "bitcoin",
-        "call",
-        "capitulation",
-        "cloud",
-        "discount",
-        "jpmorgan",
-        "record",
-        "risks",
-        "sees",
-        "strategy"
-      ],
-      "id": 1949,
-      "at": 1795749906683
-    },
     {
       "w": [
         "hormuz",
@@ -1287,6 +1223,32 @@
       ],
       "id": 1962,
       "at": 1795945392011
+    },
+    {
+      "w": [
+        "activation",
+        "december",
+        "ledger",
+        "lending",
+        "nears",
+        "xrp"
+      ],
+      "id": 1965,
+      "at": 1796030394223
+    },
+    {
+      "w": [
+        "economy",
+        "governor",
+        "japan",
+        "monetary",
+        "nagoya",
+        "policy",
+        "speech",
+        "ueda"
+      ],
+      "id": 1966,
+      "at": 1796030394223
     }
   ],
   "cal": {
@@ -1335,12 +1297,6 @@
   "outcomeDigestWeek": "2026-11-29",
   "recentPosts": [
     {
-      "id": 1956,
-      "headline": "Նյու Յորքը 1,37 միլիարդ դոլարի վճիռ է շահել NovaTech-ի դեմ",
-      "importance": "LOW",
-      "at": 1795837218994
-    },
-    {
       "id": 1957,
       "headline": "Չինաստանը հաստատել է blockchain թվային նույնականացման կանոնները",
       "importance": "MEDIUM",
@@ -1369,9 +1325,21 @@
       "headline": "Bank of Japan-ը հետազոտում է բլոկչեյնի և stablecoin-ների կիրառումը բանկերում",
       "importance": "MEDIUM",
       "at": 1795945392011
+    },
+    {
+      "id": 1965,
+      "headline": "XRP Ledger-ում վարկավորումը կարող է գործարկվել դեկտեմբերի 11-ից",
+      "importance": "MEDIUM",
+      "at": 1796030394223
+    },
+    {
+      "id": 1966,
+      "headline": "Bank of Japan-ի կառավարիչ UEDA-ի ելույթը Nagoya-ում",
+      "importance": "HIGH",
+      "at": 1796030394223
     }
   ],
-  "morningDay": "2026-11-29",
+  "morningDay": "2026-11-30",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348
