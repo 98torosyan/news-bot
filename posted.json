@@ -1,76 +1,6 @@
 {
-  "updatedAt": "2026-11-30T22:49:59.458Z",
+  "updatedAt": "2026-12-01T11:27:14.571Z",
   "posted": {
-    "e9bf63687664427b": {
-      "title": "Wrapped Monero Token Collapses 99% After $13 Million Hack Blamed on Web Host",
-      "postedAt": 1795215327104,
-      "storyAt": 1795196505000
-    },
-    "019846dcc2455679": {
-      "title": "Wrapped Monero Token Collapses 99% After $13 Million Hack Blamed on Web Host",
-      "postedAt": 1795215327104,
-      "storyAt": 1795196505000
-    },
-    "2b7ba035447686c8": {
-      "title": "Wrapped Monero Token Collapses 99% After $13 Million Hack Blamed on Web Host",
-      "postedAt": 1795215327104,
-      "storyAt": 1795196505000
-    },
-    "631c0d056ad0c145": {
-      "title": "SEC charges 8 firms over fake crypto platforms tied to $37M fraud",
-      "postedAt": 1795215344271,
-      "storyAt": 1795161814000
-    },
-    "95d6914894892b77": {
-      "title": "SEC charges 8 firms over fake crypto platforms tied to $37M fraud",
-      "postedAt": 1795215344271,
-      "storyAt": 1795161814000
-    },
-    "a8ea98f4d6bacf2d": {
-      "title": "SEC charges 8 firms over fake crypto platforms tied to $37M fraud",
-      "postedAt": 1795215344271,
-      "storyAt": 1795161814000
-    },
-    "06f56710230a1206": {
-      "title": "Here's what's crashing gold and likely weighing on bitcoin too",
-      "postedAt": 1795215358342,
-      "storyAt": 1795155135000
-    },
-    "413adf31a401298e": {
-      "title": "Here's what's crashing gold and likely weighing on bitcoin too",
-      "postedAt": 1795215358342,
-      "storyAt": 1795155135000
-    },
-    "f683481ad8f4da55": {
-      "title": "Here's what's crashing gold and likely weighing on bitcoin too",
-      "postedAt": 1795215358342,
-      "storyAt": 1795155135000
-    },
-    "75c35bda2a958d76": {
-      "title": "Coinbase Targets In-House Prediction Markets by First Half of 2027: Report",
-      "postedAt": 1795232558098,
-      "storyAt": 1795173780000
-    },
-    "764400d4aa371d96": {
-      "title": "Coinbase Targets In-House Prediction Markets by First Half of 2027: Report",
-      "postedAt": 1795232558098,
-      "storyAt": 1795173780000
-    },
-    "64a719c781f7cc01": {
-      "title": "Coinbase Targets In-House Prediction Markets by First Half of 2027: Report",
-      "postedAt": 1795232558098,
-      "storyAt": 1795173780000
-    },
-    "fff4ef79f8bfc2dd": {
-      "title": "Live news: Bitcoin slips to fresh lows below $59,000 as Anthropic slides after Nasdaq debut",
-      "postedAt": 1795232634942,
-      "storyAt": 1795181733000
-    },
-    "6cba23c23e3fa589": {
-      "title": "Live news: Bitcoin slips to fresh lows below $59,000 as Anthropic slides after Nasdaq debut",
-      "postedAt": 1795232634942,
-      "storyAt": 1795181733000
-    },
     "6a2c216514a58c54": {
       "title": "Hong Kong pushes to bring crypto custodians, advisers under licensing rules",
       "postedAt": 1795262357528,
@@ -1050,76 +980,102 @@
       "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
       "postedAt": 1796078999457,
       "storyAt": 1796071081000
+    },
+    "f92b9c822cf2d54f": {
+      "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+      "postedAt": 1796124359640,
+      "storyAt": 1796113507000
+    },
+    "b3d669561ef8fcbb": {
+      "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+      "postedAt": 1796124359640,
+      "storyAt": 1796113507000
+    },
+    "2076120e3584d73b": {
+      "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+      "postedAt": 1796124359640,
+      "storyAt": 1796113507000
+    },
+    "98d4d9947d5e1cbb": {
+      "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+      "postedAt": 1796124359640,
+      "storyAt": 1796113507000
+    },
+    "795e7cc56af0ebcd": {
+      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+      "postedAt": 1796124400061,
+      "storyAt": 1796114980000
+    },
+    "c44267bae1500dac": {
+      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+      "postedAt": 1796124400061,
+      "storyAt": 1796114980000
+    },
+    "65a9b5b8885f470d": {
+      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+      "postedAt": 1796124400061,
+      "storyAt": 1796114980000
+    },
+    "8ef3d43ea994751b": {
+      "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+      "postedAt": 1796124434569,
+      "storyAt": 1796057232000
+    },
+    "13ba8cf3b78055d6": {
+      "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+      "postedAt": 1796124434569,
+      "storyAt": 1796057232000
+    },
+    "40223aae082768d1": {
+      "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+      "postedAt": 1796124434570,
+      "storyAt": 1796057232000
     }
   },
   "topics": [
     {
       "w": [
-        "2022",
-        "25%",
+        "$450m",
         "bitcoin",
-        "crashes",
-        "heads",
-        "june",
+        "borrows",
+        "convertible",
+        "debt",
+        "media",
+        "repay",
+        "trump"
+      ],
+      "at": 1796124359641
+    },
+    {
+      "w": [
+        "$6.2b",
+        "bitcoin",
+        "etfs",
         "month",
-        "november",
-        "price",
-        "since",
+        "outflows",
+        "post",
+        "record",
         "worst"
       ],
-      "at": 1796078928698
+      "at": 1796124400061
     },
     {
       "w": [
-        "$227",
-        "195",
-        "adds",
-        "back",
-        "bitcoin",
-        "buys",
-        "day",
-        "leaves",
+        "$103",
+        "aim",
+        "crisis",
+        "deal",
+        "defi",
+        "galaxy",
         "million",
-        "msci",
-        "mstr",
-        "strategy",
-        "strc"
+        "sky",
+        "takes",
+        "withdrawal"
       ],
-      "at": 1796078971189
-    },
-    {
-      "w": [
-        "anthropic",
-        "bitcoin",
-        "breakthrough",
-        "claude",
-        "cryptography",
-        "discovers",
-        "ethereum",
-        "major",
-        "researchers",
-        "safe",
-        "say"
-      ],
-      "at": 1796078999457
+      "at": 1796124434570
     }
   ],
   "linked": [
-    {
-      "w": [
-        "$1.37",
-        "billion",
-        "crypto",
-        "founders",
-        "judgment",
-        "novatech",
-        "ponzi",
-        "wins",
-        "york"
-      ],
-      "id": 1956,
-      "at": 1795837218994
-    },
     {
       "w": [
         "2027",
@@ -1273,6 +1229,50 @@
       ],
       "id": 1969,
       "at": 1796078869626
+    },
+    {
+      "w": [
+        "$450m",
+        "bitcoin",
+        "borrows",
+        "convertible",
+        "debt",
+        "media",
+        "repay",
+        "trump"
+      ],
+      "id": 1971,
+      "at": 1796124309711
+    },
+    {
+      "w": [
+        "$6.2b",
+        "bitcoin",
+        "etfs",
+        "month",
+        "outflows",
+        "post",
+        "record",
+        "worst"
+      ],
+      "id": 1972,
+      "at": 1796124309711
+    },
+    {
+      "w": [
+        "$103",
+        "aim",
+        "crisis",
+        "deal",
+        "defi",
+        "galaxy",
+        "million",
+        "sky",
+        "takes",
+        "withdrawal"
+      ],
+      "id": 1973,
+      "at": 1796124309711
     }
   ],
   "cal": {
@@ -1299,18 +1299,7 @@
     "digestWeek": "2026-11-29",
     "expiryAt": 1795660503861
   },
-  "outcomes": [
-    {
-      "id": 1967,
-      "chatId": "@AlphaTerminalNews",
-      "symbol": "BTC",
-      "coinId": "bitcoin",
-      "priceAtPost": 58918,
-      "postedAt": 1796078869626,
-      "dueAt": 1796107669626,
-      "headline": "Bitcoin-ի նոյեմբերյան անկումը վատթարագույնն է 2022 թվականից ի վեր"
-    }
-  ],
+  "outcomes": [],
   "outcomeHistory": [
     {
       "symbol": "BTC",
@@ -1327,16 +1316,18 @@
       "postedAt": 1795784023721,
       "id": 1950,
       "resolvedAt": 1795815952187
+    },
+    {
+      "symbol": "BTC",
+      "headline": "Bitcoin-ի նոյեմբերյան անկումը վատթարագույնն է 2022 թվականից ի վեր",
+      "pctChange": 3.919006076241556,
+      "postedAt": 1796078869626,
+      "id": 1967,
+      "resolvedAt": 1796124309711
     }
   ],
   "outcomeDigestWeek": "2026-11-29",
   "recentPosts": [
-    {
-      "id": 1962,
-      "headline": "Bank of Japan-ը հետազոտում է բլոկչեյնի և stablecoin-ների կիրառումը բանկերում",
-      "importance": "MEDIUM",
-      "at": 1795945392011
-    },
     {
       "id": 1965,
       "headline": "XRP Ledger-ում վարկավորումը կարող է գործարկվել դեկտեմբերի 11-ից",
@@ -1366,9 +1357,27 @@
       "headline": "Anthropic-ի բացահայտումը չի սպառնում BTC-ին և ETH-ին",
       "importance": "MEDIUM",
       "at": 1796078869626
+    },
+    {
+      "id": 1971,
+      "headline": "Trump Media-ն կվաճառի BTC՝ գործառնությունները ֆինանսավորելու համար",
+      "importance": "MEDIUM",
+      "at": 1796124309711
+    },
+    {
+      "id": 1972,
+      "headline": "Bitcoin ETF-ները գրանցել են ռեկորդային 6.2 միլիարդ դոլարի արտահոսք",
+      "importance": "MEDIUM",
+      "at": 1796124309711
+    },
+    {
+      "id": 1973,
+      "headline": "DeFi-ի հիմունքները և ապակենտրոնացված ֆինանսների աշխատանքի սկզբունքները",
+      "importance": "MEDIUM",
+      "at": 1796124309711
     }
   ],
-  "morningDay": "2026-11-30",
+  "morningDay": "2026-12-01",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348
