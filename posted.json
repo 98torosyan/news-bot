@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-01T11:27:14.571Z",
+  "updatedAt": "2026-12-02T09:18:44.290Z",
   "posted": {
-    "6a2c216514a58c54": {
-      "title": "Hong Kong pushes to bring crypto custodians, advisers under licensing rules",
-      "postedAt": 1795262357528,
-      "storyAt": 1795239635000
-    },
-    "6602ef96a4994eb9": {
-      "title": "Hong Kong pushes to bring crypto custodians, advisers under licensing rules",
-      "postedAt": 1795262357528,
-      "storyAt": 1795239635000
-    },
-    "16fbfabacbacd508": {
-      "title": "Hong Kong pushes to bring crypto custodians, advisers under licensing rules",
-      "postedAt": 1795262357528,
-      "storyAt": 1795239635000
-    },
-    "a391f46af0c63b99": {
-      "title": "Bitcoin rebounds above $60,000 after $1.8 billion crypto liquidation wave",
-      "postedAt": 1795304479156,
-      "storyAt": 1795283400000
-    },
-    "ada7a81c7ca1b8b1": {
-      "title": "Bitcoin rebounds above $60,000 after $1.8 billion crypto liquidation wave",
-      "postedAt": 1795304479156,
-      "storyAt": 1795283400000
-    },
-    "bdfb229b8ca6f74e": {
-      "title": "Bitcoin rebounds above $60,000 after $1.8 billion crypto liquidation wave",
-      "postedAt": 1795304479156,
-      "storyAt": 1795283400000
-    },
-    "021e65c9c43cb0ac": {
-      "title": "Cross-chain protocol Chainflip's FLIP tanks 30% after suspected $4.86 million vault drain",
-      "postedAt": 1795304559147,
-      "storyAt": 1795279260000
-    },
-    "843b89956d77472f": {
-      "title": "Cross-chain protocol Chainflip's FLIP tanks 30% after suspected $4.86 million vault drain",
-      "postedAt": 1795304559147,
-      "storyAt": 1795279260000
-    },
     "88fab7c4963f8bbd": {
       "title": "South Korean exchanges halt CYBER transfers amid suspected bridge exploit",
       "postedAt": 1795352369117,
@@ -1030,114 +990,124 @@
       "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
       "postedAt": 1796124434570,
       "storyAt": 1796057232000
+    },
+    "c5455b5b329b8ed5": {
+      "title": "Hut 8 serves 'removal notice' to Trump-linked American Bitcoin",
+      "postedAt": 1796203036501,
+      "storyAt": 1796152852000
+    },
+    "75b50900d66fa5b9": {
+      "title": "Hut 8 serves 'removal notice' to Trump-linked American Bitcoin",
+      "postedAt": 1796203036501,
+      "storyAt": 1796152852000
+    },
+    "1b950ef375f0f676": {
+      "title": "Hut 8 serves 'removal notice' to Trump-linked American Bitcoin",
+      "postedAt": 1796203036501,
+      "storyAt": 1796152852000
+    },
+    "72feb1c9df6390ef": {
+      "title": "Hut 8 serves 'removal notice' to Trump-linked American Bitcoin",
+      "postedAt": 1796203036501,
+      "storyAt": 1796152852000
+    },
+    "4ad5baf7a9f8ec8d": {
+      "title": "Hut 8 serves 'removal notice' to Trump-linked American Bitcoin",
+      "postedAt": 1796203036501,
+      "storyAt": 1796152852000
+    },
+    "182bb6c614003cb7": {
+      "title": "Bitcoin flirts with $60,000 after worst month since June 2022",
+      "postedAt": 1796203085200,
+      "storyAt": 1796128411000
+    },
+    "6412cf009605b70b": {
+      "title": "Bitcoin flirts with $60,000 after worst month since June 2022",
+      "postedAt": 1796203085200,
+      "storyAt": 1796128411000
+    },
+    "aa73b878e74430ef": {
+      "title": "Bitcoin flirts with $60,000 after worst month since June 2022",
+      "postedAt": 1796203085200,
+      "storyAt": 1796128411000
+    },
+    "4c16fec7a6248c0b": {
+      "title": "Bitcoin flirts with $60,000 after worst month since June 2022",
+      "postedAt": 1796203085200,
+      "storyAt": 1796128411000
+    },
+    "c78796165200561b": {
+      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "postedAt": 1796203124289,
+      "storyAt": 1796167413000
+    },
+    "0cab13a5437134c6": {
+      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "postedAt": 1796203124289,
+      "storyAt": 1796167413000
+    },
+    "ff6e3c75acfdc45e": {
+      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "postedAt": 1796203124289,
+      "storyAt": 1796167413000
+    },
+    "2c1f5246faf0ce83": {
+      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "postedAt": 1796203124289,
+      "storyAt": 1796167413000
+    },
+    "7eaa3c5cbbde9295": {
+      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "postedAt": 1796203124289,
+      "storyAt": 1796167413000
+    },
+    "8c572010627c9823": {
+      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "postedAt": 1796203124289,
+      "storyAt": 1796167413000
     }
   },
   "topics": [
     {
       "w": [
-        "$450m",
+        "american",
         "bitcoin",
-        "borrows",
-        "convertible",
-        "debt",
-        "media",
-        "repay",
-        "trump"
+        "hut",
+        "notice",
+        "removal",
+        "serves",
+        "trump-linked"
       ],
-      "at": 1796124359641
-    },
-    {
-      "w": [
-        "$6.2b",
-        "bitcoin",
-        "etfs",
-        "month",
-        "outflows",
-        "post",
-        "record",
-        "worst"
-      ],
-      "at": 1796124400061
-    },
-    {
-      "w": [
-        "$103",
-        "aim",
-        "crisis",
-        "deal",
-        "defi",
-        "galaxy",
-        "million",
-        "sky",
-        "takes",
-        "withdrawal"
-      ],
-      "at": 1796124434570
-    }
-  ],
-  "linked": [
-    {
-      "w": [
-        "2027",
-        "blockchain",
-        "china",
-        "digital",
-        "effective",
-        "finalizes",
-        "identity",
-        "march",
-        "rules"
-      ],
-      "id": 1957,
-      "at": 1795869446204
+      "at": 1796203036501
     },
     {
       "w": [
         "$60",
         "000",
-        "below",
+        "2022",
         "bitcoin",
-        "buy",
-        "dip",
-        "etf",
-        "falls",
-        "mount",
-        "outflows",
-        "price",
-        "whales"
+        "flirts",
+        "june",
+        "month",
+        "since",
+        "worst"
       ],
-      "id": 1958,
-      "at": 1795869446204
+      "at": 1796203085200
     },
     {
       "w": [
-        "50%",
-        "binance",
-        "crypto",
-        "liberty",
-        "plunges",
-        "scrutiny",
-        "token",
-        "trump-backed",
-        "world"
+        "buffett",
+        "dies",
+        "investor",
+        "legendary",
+        "pour",
+        "tributes",
+        "warren"
       ],
-      "id": 1959,
-      "at": 1795898476334
-    },
-    {
-      "w": [
-        "calls",
-        "delisted",
-        "family-linked",
-        "justin",
-        "sun",
-        "token",
-        "trump",
-        "wlfi"
-      ],
-      "id": 1960,
-      "at": 1795898476334
-    },
+      "at": 1796203124289
+    }
+  ],
+  "linked": [
     {
       "w": [
         "bank",
@@ -1273,6 +1243,47 @@
       ],
       "id": 1973,
       "at": 1796124309711
+    },
+    {
+      "w": [
+        "american",
+        "bitcoin",
+        "hut",
+        "notice",
+        "removal",
+        "serves",
+        "trump-linked"
+      ],
+      "id": 1974,
+      "at": 1796202961832
+    },
+    {
+      "w": [
+        "$60",
+        "000",
+        "2022",
+        "bitcoin",
+        "flirts",
+        "june",
+        "month",
+        "since",
+        "worst"
+      ],
+      "id": 1975,
+      "at": 1796202961832
+    },
+    {
+      "w": [
+        "buffett",
+        "dies",
+        "investor",
+        "legendary",
+        "pour",
+        "tributes",
+        "warren"
+      ],
+      "id": 1976,
+      "at": 1796202961832
     }
   ],
   "cal": {
@@ -1299,7 +1310,18 @@
     "digestWeek": "2026-11-29",
     "expiryAt": 1795660503861
   },
-  "outcomes": [],
+  "outcomes": [
+    {
+      "id": 1974,
+      "chatId": "@AlphaTerminalNews",
+      "symbol": "BTC",
+      "coinId": "bitcoin",
+      "priceAtPost": 59910,
+      "postedAt": 1796202961832,
+      "dueAt": 1796231761832,
+      "headline": "Hut 8-ը վտարման ծանուցում է ներկայացրել American Bitcoin-ին"
+    }
+  ],
   "outcomeHistory": [
     {
       "symbol": "BTC",
@@ -1375,9 +1397,27 @@
       "headline": "DeFi-ի հիմունքները և ապակենտրոնացված ֆինանսների աշխատանքի սկզբունքները",
       "importance": "MEDIUM",
       "at": 1796124309711
+    },
+    {
+      "id": 1974,
+      "headline": "Hut 8-ը վտարման ծանուցում է ներկայացրել American Bitcoin-ին",
+      "importance": "HIGH",
+      "at": 1796202961832
+    },
+    {
+      "id": 1975,
+      "headline": "Bitcoin-ը 60,000 դոլարի մոտ է՝ 2022-ի հունիսից հետո վատագույն ամսից հետո",
+      "importance": "MEDIUM",
+      "at": 1796202961832
+    },
+    {
+      "id": 1976,
+      "headline": "Warren Buffett-ը՝ Berkshire Hathaway-ի նախկին նախագահը, մահացել է 96 տարեկանում",
+      "importance": "MEDIUM",
+      "at": 1796202961832
     }
   ],
-  "morningDay": "2026-12-01",
+  "morningDay": "2026-12-02",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348
