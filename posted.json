@@ -1,81 +1,6 @@
 {
-  "updatedAt": "2026-12-02T09:18:44.290Z",
+  "updatedAt": "2026-12-03T11:56:06.629Z",
   "posted": {
-    "88fab7c4963f8bbd": {
-      "title": "South Korean exchanges halt CYBER transfers amid suspected bridge exploit",
-      "postedAt": 1795352369117,
-      "storyAt": 1795332245000
-    },
-    "5b4d84005db9aceb": {
-      "title": "South Korean exchanges halt CYBER transfers amid suspected bridge exploit",
-      "postedAt": 1795352369117,
-      "storyAt": 1795332245000
-    },
-    "4b48ab403200190a": {
-      "title": "South Korean exchanges halt CYBER transfers amid suspected bridge exploit",
-      "postedAt": 1795352369117,
-      "storyAt": 1795332245000
-    },
-    "666a90518b8eb532": {
-      "title": "Chainflip confirms $12M hack, offers attacker 10% bounty",
-      "postedAt": 1795352420895,
-      "storyAt": 1795325323000
-    },
-    "9ca8d944fe6ec49f": {
-      "title": "Chainflip confirms $12M hack, offers attacker 10% bounty",
-      "postedAt": 1795352420895,
-      "storyAt": 1795325323000
-    },
-    "31c7a033713e2465": {
-      "title": "Chainflip confirms $12M hack, offers attacker 10% bounty",
-      "postedAt": 1795352420895,
-      "storyAt": 1795325323000
-    },
-    "5e8644cad40623be": {
-      "title": "Bitcoin's $60,000 breakdown puts December Fed decision under the spotlight",
-      "postedAt": 1795378396109,
-      "storyAt": 1795348804000
-    },
-    "62d701a1e6a5af6f": {
-      "title": "Bitcoin's $60,000 breakdown puts December Fed decision under the spotlight",
-      "postedAt": 1795378396109,
-      "storyAt": 1795348804000
-    },
-    "6e75eadf588f26cd": {
-      "title": "Bitcoin's $60,000 breakdown puts December Fed decision under the spotlight",
-      "postedAt": 1795378396109,
-      "storyAt": 1795348804000
-    },
-    "588d1208cdf8af3b": {
-      "title": "Bitcoin ETFs shed $1.8B in third-largest weekly outflow",
-      "postedAt": 1795423698749,
-      "storyAt": 1795421332000
-    },
-    "c5369c027a775801": {
-      "title": "Bitcoin ETFs shed $1.8B in third-largest weekly outflow",
-      "postedAt": 1795423698749,
-      "storyAt": 1795421332000
-    },
-    "75757685d6c69810": {
-      "title": "Bitcoin ETFs shed $1.8B in third-largest weekly outflow",
-      "postedAt": 1795423698749,
-      "storyAt": 1795421332000
-    },
-    "8b3f798722b4ec0e": {
-      "title": "Trump renews call for Nvidia to rehire Jensen Huang as CEO",
-      "postedAt": 1795423784650,
-      "storyAt": 1795405040000
-    },
-    "9ab9303512717377": {
-      "title": "Trump renews call for Nvidia to rehire Jensen Huang as CEO",
-      "postedAt": 1795423784650,
-      "storyAt": 1795405040000
-    },
-    "eedf4d5be68ccd05": {
-      "title": "Trump renews call for Nvidia to rehire Jensen Huang as CEO",
-      "postedAt": 1795423784650,
-      "storyAt": 1795405040000
-    },
     "0f47224f0baf45e0": {
       "title": "Cross River Bank enters Bitcoin-backed lending with $250K loans",
       "postedAt": 1795466848018,
@@ -1065,88 +990,96 @@
       "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
       "postedAt": 1796203124289,
       "storyAt": 1796167413000
+    },
+    "8852192196d1cb80": {
+      "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme",
+      "postedAt": 1796298753099,
+      "storyAt": 1796223314000
+    },
+    "090f40ed85710d2a": {
+      "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme",
+      "postedAt": 1796298753099,
+      "storyAt": 1796223314000
+    },
+    "12b7f82f6e59cf38": {
+      "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme",
+      "postedAt": 1796298753099,
+      "storyAt": 1796223314000
+    },
+    "59992c457164ce7d": {
+      "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme",
+      "postedAt": 1796298753099,
+      "storyAt": 1796223314000
+    },
+    "96b19756642718d4": {
+      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+      "postedAt": 1796298796705,
+      "storyAt": 1796286063000
+    },
+    "75ac893ea076e756": {
+      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+      "postedAt": 1796298796705,
+      "storyAt": 1796286063000
+    },
+    "4a2b5e9242e91775": {
+      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+      "postedAt": 1796298796705,
+      "storyAt": 1796286063000
+    },
+    "1267d2d5f4d020f7": {
+      "title": "B2C2 wins BitLicense for New York OTC crypto trading",
+      "postedAt": 1796298966627,
+      "storyAt": 1796234400000
+    },
+    "c8e7d7322e923dfe": {
+      "title": "B2C2 wins BitLicense for New York OTC crypto trading",
+      "postedAt": 1796298966627,
+      "storyAt": 1796234400000
     }
   },
   "topics": [
     {
       "w": [
-        "american",
-        "bitcoin",
-        "hut",
-        "notice",
-        "removal",
-        "serves",
-        "trump-linked"
+        "crypto",
+        "draining",
+        "european",
+        "fake",
+        "fbi",
+        "investors",
+        "startups",
+        "warns"
       ],
-      "at": 1796203036501
+      "at": 1796298753099
     },
     {
       "w": [
-        "$60",
-        "000",
-        "2022",
+        "banks",
         "bitcoin",
-        "flirts",
-        "june",
-        "month",
-        "since",
-        "worst"
+        "both",
+        "exposes",
+        "facing",
+        "nsa",
+        "problem",
+        "quantum",
+        "security",
+        "warning"
       ],
-      "at": 1796203085200
+      "at": 1796298796705
     },
     {
       "w": [
-        "buffett",
-        "dies",
-        "investor",
-        "legendary",
-        "pour",
-        "tributes",
-        "warren"
+        "b2c2",
+        "bitlicense",
+        "crypto",
+        "otc",
+        "trading",
+        "wins",
+        "york"
       ],
-      "at": 1796203124289
+      "at": 1796298966627
     }
   ],
   "linked": [
-    {
-      "w": [
-        "bank",
-        "fragment",
-        "global",
-        "japan",
-        "money",
-        "stablecoins",
-        "warns"
-      ],
-      "id": 1962,
-      "at": 1795945392011
-    },
-    {
-      "w": [
-        "activation",
-        "december",
-        "ledger",
-        "lending",
-        "nears",
-        "xrp"
-      ],
-      "id": 1965,
-      "at": 1796030394223
-    },
-    {
-      "w": [
-        "economy",
-        "governor",
-        "japan",
-        "monetary",
-        "nagoya",
-        "policy",
-        "speech",
-        "ueda"
-      ],
-      "id": 1966,
-      "at": 1796030394223
-    },
     {
       "w": [
         "2022",
@@ -1284,6 +1217,49 @@
       ],
       "id": 1976,
       "at": 1796202961832
+    },
+    {
+      "w": [
+        "crypto",
+        "draining",
+        "european",
+        "fake",
+        "fbi",
+        "investors",
+        "startups",
+        "warns"
+      ],
+      "id": 1979,
+      "at": 1796298685792
+    },
+    {
+      "w": [
+        "banks",
+        "bitcoin",
+        "both",
+        "exposes",
+        "facing",
+        "nsa",
+        "problem",
+        "quantum",
+        "security",
+        "warning"
+      ],
+      "id": 1980,
+      "at": 1796298685792
+    },
+    {
+      "w": [
+        "b2c2",
+        "bitlicense",
+        "crypto",
+        "otc",
+        "trading",
+        "wins",
+        "york"
+      ],
+      "id": 1981,
+      "at": 1796298685792
     }
   ],
   "cal": {
@@ -1304,33 +1280,15 @@
       "cot@2026-11-20:d1": 1795193114577,
       "jobless@2026-11-26:d1": 1795635689246,
       "h41@2026-11-26:d1": 1795726061881,
-      "expiry-monthly@2026-11-27:d1": 1795726061881
+      "expiry-monthly@2026-11-27:d1": 1795726061881,
+      "jobless@2026-12-03:d1": 1796298685792
     },
     "posts": {},
     "digestWeek": "2026-11-29",
-    "expiryAt": 1795660503861
+    "expiryAt": 1796298685792
   },
-  "outcomes": [
-    {
-      "id": 1974,
-      "chatId": "@AlphaTerminalNews",
-      "symbol": "BTC",
-      "coinId": "bitcoin",
-      "priceAtPost": 59910,
-      "postedAt": 1796202961832,
-      "dueAt": 1796231761832,
-      "headline": "Hut 8-ը վտարման ծանուցում է ներկայացրել American Bitcoin-ին"
-    }
-  ],
+  "outcomes": [],
   "outcomeHistory": [
-    {
-      "symbol": "BTC",
-      "headline": "BlackRock-ը հանգեցրել է Bitcoin ETFs-ի պատմության վատթարագույն ամսվան",
-      "pctChange": -1.1173090493632178,
-      "postedAt": 1795568254423,
-      "id": 1926,
-      "resolvedAt": 1795599331886
-    },
     {
       "symbol": "BTC",
       "headline": "Vitalik Buterin-ը զգուշացնում է սարքավորումների չիպերի անվտանգության վտանգների մասին",
@@ -1346,58 +1304,18 @@
       "postedAt": 1796078869626,
       "id": 1967,
       "resolvedAt": 1796124309711
+    },
+    {
+      "symbol": "BTC",
+      "headline": "Hut 8-ը վտարման ծանուցում է ներկայացրել American Bitcoin-ին",
+      "pctChange": -11.909530963111333,
+      "postedAt": 1796202961832,
+      "id": 1974,
+      "resolvedAt": 1796298685792
     }
   ],
   "outcomeDigestWeek": "2026-11-29",
   "recentPosts": [
-    {
-      "id": 1965,
-      "headline": "XRP Ledger-ում վարկավորումը կարող է գործարկվել դեկտեմբերի 11-ից",
-      "importance": "MEDIUM",
-      "at": 1796030394223
-    },
-    {
-      "id": 1966,
-      "headline": "Bank of Japan-ի կառավարիչ UEDA-ի ելույթը Nagoya-ում",
-      "importance": "HIGH",
-      "at": 1796030394223
-    },
-    {
-      "id": 1967,
-      "headline": "Bitcoin-ի նոյեմբերյան անկումը վատթարագույնն է 2022 թվականից ի վեր",
-      "importance": "HIGH",
-      "at": 1796078869626
-    },
-    {
-      "id": 1968,
-      "headline": "MSTR-ը գնել է 1,195 BTC և 227 միլիոն դոլարի STRC",
-      "importance": "MEDIUM",
-      "at": 1796078869626
-    },
-    {
-      "id": 1969,
-      "headline": "Anthropic-ի բացահայտումը չի սպառնում BTC-ին և ETH-ին",
-      "importance": "MEDIUM",
-      "at": 1796078869626
-    },
-    {
-      "id": 1971,
-      "headline": "Trump Media-ն կվաճառի BTC՝ գործառնությունները ֆինանսավորելու համար",
-      "importance": "MEDIUM",
-      "at": 1796124309711
-    },
-    {
-      "id": 1972,
-      "headline": "Bitcoin ETF-ները գրանցել են ռեկորդային 6.2 միլիարդ դոլարի արտահոսք",
-      "importance": "MEDIUM",
-      "at": 1796124309711
-    },
-    {
-      "id": 1973,
-      "headline": "DeFi-ի հիմունքները և ապակենտրոնացված ֆինանսների աշխատանքի սկզբունքները",
-      "importance": "MEDIUM",
-      "at": 1796124309711
-    },
     {
       "id": 1974,
       "headline": "Hut 8-ը վտարման ծանուցում է ներկայացրել American Bitcoin-ին",
@@ -1415,9 +1333,27 @@
       "headline": "Warren Buffett-ը՝ Berkshire Hathaway-ի նախկին նախագահը, մահացել է 96 տարեկանում",
       "importance": "MEDIUM",
       "at": 1796202961832
+    },
+    {
+      "id": 1979,
+      "headline": "FBI-ը նախազգուշացնում է ստարտափների կրիպտոարժույթները գողացող կեղծ ներդրողների մասին",
+      "importance": "MEDIUM",
+      "at": 1796298685792
+    },
+    {
+      "id": 1980,
+      "headline": "NSA-ի նախազգուշացումը քվանտային վտանգների մասին սպառնում է բանկերին և BTC-ին",
+      "importance": "MEDIUM",
+      "at": 1796298685792
+    },
+    {
+      "id": 1981,
+      "headline": "B2C2-ը ստացել է BitLicense Նյու Յորքում OTC առևտրի համար",
+      "importance": "LOW",
+      "at": 1796298685792
     }
   ],
-  "morningDay": "2026-12-02",
+  "morningDay": "2026-12-03",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348
