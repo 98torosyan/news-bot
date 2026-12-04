@@ -1,56 +1,6 @@
 {
-  "updatedAt": "2026-12-04T07:31:42.902Z",
+  "updatedAt": "2026-12-04T16:20:40.879Z",
   "posted": {
-    "0946f9d45188df7a": {
-      "title": "South Korea proposes bank-led stablecoins, 20% cap on crypto exchange stakes",
-      "postedAt": 1795536344249,
-      "storyAt": 1795521856000
-    },
-    "af773232467342a0": {
-      "title": "South Korea proposes bank-led stablecoins, 20% cap on crypto exchange stakes",
-      "postedAt": 1795536344249,
-      "storyAt": 1795521856000
-    },
-    "217dd2c1635f9746": {
-      "title": "South Korea proposes bank-led stablecoins, 20% cap on crypto exchange stakes",
-      "postedAt": 1795536344249,
-      "storyAt": 1795521856000
-    },
-    "72eb8f62e7fab6e6": {
-      "title": "South Korea proposes bank-led stablecoins, 20% cap on crypto exchange stakes",
-      "postedAt": 1795536344249,
-      "storyAt": 1795521856000
-    },
-    "8b199fbc4930d45d": {
-      "title": "South Korea proposes bank-led stablecoins, 20% cap on crypto exchange stakes",
-      "postedAt": 1795536344249,
-      "storyAt": 1795521856000
-    },
-    "bbad076006e3605e": {
-      "title": "Ethereum treasury firm BTCS sells $43.8 million in ETH to cut Aave debt, CEO says ‘we do not take this lightly’",
-      "postedAt": 1795536666941,
-      "storyAt": 1795534070000
-    },
-    "c072629de00ff105": {
-      "title": "Ethereum treasury firm BTCS sells $43.8 million in ETH to cut Aave debt, CEO says ‘we do not take this lightly’",
-      "postedAt": 1795536666941,
-      "storyAt": 1795534070000
-    },
-    "d1e778e09a4ce3c6": {
-      "title": "Ethereum treasury firm BTCS sells $43.8 million in ETH to cut Aave debt, CEO says ‘we do not take this lightly’",
-      "postedAt": 1795536666941,
-      "storyAt": 1795534070000
-    },
-    "57160e7aa6fc8d93": {
-      "title": "Ethereum treasury firm BTCS sells $43.8 million in ETH to cut Aave debt, CEO says ‘we do not take this lightly’",
-      "postedAt": 1795536666941,
-      "storyAt": 1795534070000
-    },
-    "8a15645bfdadb621": {
-      "title": "Ethereum treasury firm BTCS sells $43.8 million in ETH to cut Aave debt, CEO says ‘we do not take this lightly’",
-      "postedAt": 1795536666941,
-      "storyAt": 1795534070000
-    },
     "963e1a7757d682a4": {
       "title": "Bitcoin Losses Are the Worst Since FTX. Is the Bottom Near?",
       "postedAt": 1795568336063,
@@ -960,6 +910,61 @@
       "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
       "postedAt": 1796369502901,
       "storyAt": 1796364343000
+    },
+    "b98e81a76395ede4": {
+      "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
+      "postedAt": 1796401064039,
+      "storyAt": 1796387997000
+    },
+    "c36155629bb8d6d7": {
+      "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
+      "postedAt": 1796401064039,
+      "storyAt": 1796387997000
+    },
+    "fa47c41846769dfa": {
+      "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
+      "postedAt": 1796401064039,
+      "storyAt": 1796387997000
+    },
+    "10d43dff06758896": {
+      "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
+      "postedAt": 1796401064039,
+      "storyAt": 1796387997000
+    },
+    "82f5a8cf1a1cea98": {
+      "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
+      "postedAt": 1796401195757,
+      "storyAt": 1796390267000
+    },
+    "4c56956d915d8ea4": {
+      "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
+      "postedAt": 1796401195757,
+      "storyAt": 1796390267000
+    },
+    "fb0ec8b246d27297": {
+      "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
+      "postedAt": 1796401195757,
+      "storyAt": 1796390267000
+    },
+    "a5d0d0b231db33cf": {
+      "title": "Trump signs law making data centers pay their own grid costs",
+      "postedAt": 1796401240877,
+      "storyAt": 1796344639000
+    },
+    "8f256c4d8d45b01c": {
+      "title": "Trump signs law making data centers pay their own grid costs",
+      "postedAt": 1796401240877,
+      "storyAt": 1796344639000
+    },
+    "2a7cfb2e10bfb580": {
+      "title": "Trump signs law making data centers pay their own grid costs",
+      "postedAt": 1796401240877,
+      "storyAt": 1796344639000
+    },
+    "e9afa00eec8ace3c": {
+      "title": "Trump signs law making data centers pay their own grid costs",
+      "postedAt": 1796401240877,
+      "storyAt": 1796344639000
     }
   },
   "topics": [
@@ -1009,53 +1014,54 @@
         "threat"
       ],
       "at": 1796369502901
+    },
+    {
+      "w": [
+        "bitcoin",
+        "crypto",
+        "elon",
+        "future",
+        "good",
+        "immediate",
+        "musk",
+        "risk",
+        "sees"
+      ],
+      "at": 1796401064039
+    },
+    {
+      "w": [
+        "bitcoin",
+        "core",
+        "developers",
+        "end",
+        "january",
+        "minute",
+        "morning",
+        "promise",
+        "proposals",
+        "quantum"
+      ],
+      "at": 1796401195757
+    },
+    {
+      "w": [
+        "bitcoin",
+        "costs",
+        "grid",
+        "law",
+        "making",
+        "miners",
+        "own",
+        "pay",
+        "signs",
+        "their",
+        "trump"
+      ],
+      "at": 1796401240877
     }
   ],
   "linked": [
-    {
-      "w": [
-        "$450m",
-        "bitcoin",
-        "borrows",
-        "convertible",
-        "debt",
-        "media",
-        "repay",
-        "trump"
-      ],
-      "id": 1971,
-      "at": 1796124309711
-    },
-    {
-      "w": [
-        "$6.2b",
-        "bitcoin",
-        "etfs",
-        "month",
-        "outflows",
-        "post",
-        "record",
-        "worst"
-      ],
-      "id": 1972,
-      "at": 1796124309711
-    },
-    {
-      "w": [
-        "$103",
-        "aim",
-        "crisis",
-        "deal",
-        "defi",
-        "galaxy",
-        "million",
-        "sky",
-        "takes",
-        "withdrawal"
-      ],
-      "id": 1973,
-      "at": 1796124309711
-    },
     {
       "w": [
         "american",
@@ -1189,6 +1195,54 @@
       ],
       "id": 1985,
       "at": 1796369283311
+    },
+    {
+      "w": [
+        "bitcoin",
+        "crypto",
+        "elon",
+        "future",
+        "good",
+        "immediate",
+        "musk",
+        "risk",
+        "sees"
+      ],
+      "id": 1987,
+      "at": 1796401008539
+    },
+    {
+      "w": [
+        "bitcoin",
+        "core",
+        "developers",
+        "end",
+        "january",
+        "minute",
+        "morning",
+        "promise",
+        "proposals",
+        "quantum"
+      ],
+      "id": 1988,
+      "at": 1796401008539
+    },
+    {
+      "w": [
+        "bitcoin",
+        "costs",
+        "grid",
+        "law",
+        "making",
+        "miners",
+        "own",
+        "pay",
+        "signs",
+        "their",
+        "trump"
+      ],
+      "id": 1989,
+      "at": 1796401008539
     }
   ],
   "cal": {
@@ -1212,7 +1266,8 @@
       "expiry-monthly@2026-11-27:d1": 1795726061881,
       "jobless@2026-12-03:d1": 1796298685792,
       "expiry-weekly@2026-12-04:d1": 1796369283311,
-      "nfp@2026-12-04:d1": 1796369283311
+      "nfp@2026-12-04:d1": 1796369283311,
+      "cot@2026-12-04:d1": 1796401008539
     },
     "posts": {},
     "digestWeek": "2026-11-29",
@@ -1248,24 +1303,6 @@
   "outcomeDigestWeek": "2026-11-29",
   "recentPosts": [
     {
-      "id": 1974,
-      "headline": "Hut 8-ը վտարման ծանուցում է ներկայացրել American Bitcoin-ին",
-      "importance": "HIGH",
-      "at": 1796202961832
-    },
-    {
-      "id": 1975,
-      "headline": "Bitcoin-ը 60,000 դոլարի մոտ է՝ 2022-ի հունիսից հետո վատագույն ամսից հետո",
-      "importance": "MEDIUM",
-      "at": 1796202961832
-    },
-    {
-      "id": 1976,
-      "headline": "Warren Buffett-ը՝ Berkshire Hathaway-ի նախկին նախագահը, մահացել է 96 տարեկանում",
-      "importance": "MEDIUM",
-      "at": 1796202961832
-    },
-    {
       "id": 1979,
       "headline": "FBI-ը նախազգուշացնում է ստարտափների կրիպտոարժույթները գողացող կեղծ ներդրողների մասին",
       "importance": "MEDIUM",
@@ -1300,14 +1337,39 @@
       "headline": "Մոտ 7 միլիոն BTC կանգնած է քվանտային սպառնալիքի առաջ",
       "importance": "MEDIUM",
       "at": 1796369283311
+    },
+    {
+      "id": 1986,
+      "headline": "ԱՄՆ աշխատաշուկա (Nonfarm Payrolls)՝ պաշտոնական թվեր",
+      "importance": "HIGH",
+      "at": 1796401008539
+    },
+    {
+      "id": 1987,
+      "headline": "Elon Musk-ը BTC-ի երկարաժամկետ ապագան դրական է գնահատում",
+      "importance": "MEDIUM",
+      "at": 1796401008539
+    },
+    {
+      "id": 1988,
+      "headline": "BTC Core ծրագրավորողները քվանտային առաջարկներ կներկայացնեն մինչև հունվարի վերջ",
+      "importance": "MEDIUM",
+      "at": 1796401008539
+    },
+    {
+      "id": 1989,
+      "headline": "Donald Trump-ը ստորագրել է Bitcoin miner-ների ցանցային ծախսերի մասին օրենքը",
+      "importance": "MEDIUM",
+      "at": 1796401008539
     }
   ],
   "morningDay": "2026-12-04",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
-    "cpi@2026-11-10": 1794340677348
+    "cpi@2026-11-10": 1794340677348,
+    "nfp@2026-12-04": 1796401008539
   },
-  "eveningDay": "2026-11-25",
+  "eveningDay": "2026-12-04",
   "numberRejects": {},
   "pulseWeek": "2026-11-29",
   "stableAlerts": {
