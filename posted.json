@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:20:40.879Z",
+  "updatedAt": "2026-12-04T23:26:07.182Z",
   "posted": {
     "963e1a7757d682a4": {
       "title": "Bitcoin Losses Are the Worst Since FTX. Is the Bottom Near?",
@@ -965,56 +965,59 @@
       "title": "Trump signs law making data centers pay their own grid costs",
       "postedAt": 1796401240877,
       "storyAt": 1796344639000
+    },
+    "dda2a960e8a5fd06": {
+      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
+      "postedAt": 1796426694401,
+      "storyAt": 1796382012000
+    },
+    "373c55f975e4a10b": {
+      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
+      "postedAt": 1796426694401,
+      "storyAt": 1796382012000
+    },
+    "e51a28786627151a": {
+      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
+      "postedAt": 1796426694401,
+      "storyAt": 1796382012000
+    },
+    "7b6f9afd20183bc0": {
+      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
+      "postedAt": 1796426694401,
+      "storyAt": 1796382012000
+    },
+    "5a6b52b87a9b7466": {
+      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
+      "postedAt": 1796426694401,
+      "storyAt": 1796382012000
+    },
+    "d14f295af8fa99bd": {
+      "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+      "postedAt": 1796426718590,
+      "storyAt": 1796411759000
+    },
+    "ef3b7b5f8ef7759a": {
+      "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+      "postedAt": 1796426718590,
+      "storyAt": 1796411759000
+    },
+    "3f860741602f5015": {
+      "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+      "postedAt": 1796426718590,
+      "storyAt": 1796411759000
+    },
+    "73b054a6e35f09d0": {
+      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "postedAt": 1796426767180,
+      "storyAt": 1796421962000
+    },
+    "75335ca7eba2fec9": {
+      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "postedAt": 1796426767180,
+      "storyAt": 1796421962000
     }
   },
   "topics": [
-    {
-      "w": [
-        "000",
-        "100",
-        "15%",
-        "bitcoin",
-        "btc",
-        "door",
-        "holdings",
-        "metaplanet",
-        "opens",
-        "scraps",
-        "sell",
-        "target",
-        "year-end"
-      ],
-      "at": 1796369378436
-    },
-    {
-      "w": [
-        "12%",
-        "bitcoin",
-        "can",
-        "code",
-        "coinbase",
-        "protect",
-        "quantum",
-        "red",
-        "supply"
-      ],
-      "at": 1796369457456
-    },
-    {
-      "w": [
-        "bitcoin",
-        "break",
-        "cryptography",
-        "face",
-        "here",
-        "mean",
-        "million",
-        "nearly",
-        "quantum",
-        "threat"
-      ],
-      "at": 1796369502901
-    },
     {
       "w": [
         "bitcoin",
@@ -1059,6 +1062,51 @@
         "trump"
       ],
       "at": 1796401240877
+    },
+    {
+      "w": [
+        "$50",
+        "000",
+        "below",
+        "bitcoin",
+        "cleared",
+        "crashes",
+        "fud",
+        "quantum"
+      ],
+      "at": 1796426694402
+    },
+    {
+      "w": [
+        "$49",
+        "000",
+        "2024",
+        "billion",
+        "bitcoin",
+        "falls",
+        "february",
+        "first",
+        "liquidations",
+        "since",
+        "time",
+        "top"
+      ],
+      "at": 1796426718590
+    },
+    {
+      "w": [
+        "bitcoin",
+        "breaches",
+        "estimated",
+        "get",
+        "levels",
+        "liquidation",
+        "loan",
+        "media",
+        "rekt",
+        "trump"
+      ],
+      "at": 1796426767180
     }
   ],
   "linked": [
@@ -1243,11 +1291,58 @@
       ],
       "id": 1989,
       "at": 1796401008539
+    },
+    {
+      "w": [
+        "$50",
+        "000",
+        "below",
+        "bitcoin",
+        "cleared",
+        "crashes",
+        "fud",
+        "quantum"
+      ],
+      "id": 1990,
+      "at": 1796426673369
+    },
+    {
+      "w": [
+        "$49",
+        "000",
+        "2024",
+        "billion",
+        "bitcoin",
+        "falls",
+        "february",
+        "first",
+        "liquidations",
+        "since",
+        "time",
+        "top"
+      ],
+      "id": 1991,
+      "at": 1796426673369
+    },
+    {
+      "w": [
+        "bitcoin",
+        "breaches",
+        "estimated",
+        "get",
+        "levels",
+        "liquidation",
+        "loan",
+        "media",
+        "rekt",
+        "trump"
+      ],
+      "id": 1992,
+      "at": 1796426673369
     }
   ],
   "cal": {
     "warned": {
-      "jobless@2026-11-05:d1": 1793815723025,
       "h41@2026-11-05:d1": 1793910367147,
       "expiry-weekly@2026-11-06:d1": 1793910367147,
       "nfp@2026-11-06:d1": 1793910367147,
@@ -1273,7 +1368,18 @@
     "digestWeek": "2026-11-29",
     "expiryAt": 1796298685792
   },
-  "outcomes": [],
+  "outcomes": [
+    {
+      "id": 1990,
+      "chatId": "@AlphaTerminalNews",
+      "symbol": "BTC",
+      "coinId": "bitcoin",
+      "priceAtPost": 44778,
+      "postedAt": 1796426673369,
+      "dueAt": 1796455473369,
+      "headline": "Strategy-ի և Strive-ի բաժնետոմսերը կրկին նվազել են"
+    }
+  ],
   "outcomeHistory": [
     {
       "symbol": "BTC",
@@ -1361,6 +1467,24 @@
       "headline": "Donald Trump-ը ստորագրել է Bitcoin miner-ների ցանցային ծախսերի մասին օրենքը",
       "importance": "MEDIUM",
       "at": 1796401008539
+    },
+    {
+      "id": 1990,
+      "headline": "Strategy-ի և Strive-ի բաժնետոմսերը կրկին նվազել են",
+      "importance": "HIGH",
+      "at": 1796426673369
+    },
+    {
+      "id": 1991,
+      "headline": "BTC-ի գինը նվազել է 50,000 դոլարից ցածր",
+      "importance": "MEDIUM",
+      "at": 1796426673369
+    },
+    {
+      "id": 1992,
+      "headline": "Trump Media-ի վարկը հայտնվել է լիկվիդացիայի ռիսկի տակ",
+      "importance": "LOW",
+      "at": 1796426673369
     }
   ],
   "morningDay": "2026-12-04",
