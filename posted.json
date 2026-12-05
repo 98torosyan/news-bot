@@ -1,71 +1,6 @@
 {
-  "updatedAt": "2026-12-05T04:35:48.356Z",
+  "updatedAt": "2026-12-05T14:01:32.290Z",
   "posted": {
-    "f75ecd04811a75ba": {
-      "title": "Crypto Market Structure Basics",
-      "postedAt": 1795599381730,
-      "storyAt": 1795531212000
-    },
-    "9c4861bf68a31b41": {
-      "title": "Crypto Market Structure Basics",
-      "postedAt": 1795599381730,
-      "storyAt": 1795531212000
-    },
-    "a5d11d5f703bbc57": {
-      "title": "Crypto Market Structure Basics",
-      "postedAt": 1795599381730,
-      "storyAt": 1795531212000
-    },
-    "ab7709b2e3177e12": {
-      "title": "Crypto Market Structure Basics",
-      "postedAt": 1795599381730,
-      "storyAt": 1795531212000
-    },
-    "200378e939c2dd67": {
-      "title": "Crypto Market Structure Basics",
-      "postedAt": 1795599381730,
-      "storyAt": 1795531212000
-    },
-    "f673174dac04c030": {
-      "title": "Crypto Market Structure Basics",
-      "postedAt": 1795599381730,
-      "storyAt": 1795531212000
-    },
-    "bac18eae95c9ab68": {
-      "title": "Trump willing to pardon Jensen Huang, says it won’t be necessary",
-      "postedAt": 1795599417792,
-      "storyAt": 1795580082000
-    },
-    "261461fecac147d4": {
-      "title": "Trump willing to pardon Jensen Huang, says it won’t be necessary",
-      "postedAt": 1795599417792,
-      "storyAt": 1795580082000
-    },
-    "45c1000ece23c7a8": {
-      "title": "Trump willing to pardon Jensen Huang, says it won’t be necessary",
-      "postedAt": 1795599417792,
-      "storyAt": 1795580082000
-    },
-    "026d927ec2324973": {
-      "title": "Trump willing to pardon Jensen Huang, says it won’t be necessary",
-      "postedAt": 1795599417792,
-      "storyAt": 1795580082000
-    },
-    "32f74dbc32627184": {
-      "title": "Utah moves to drop criminal charges against Kalshi after platform halts operations",
-      "postedAt": 1795599463329,
-      "storyAt": 1795579192000
-    },
-    "00db32459750588f": {
-      "title": "Utah moves to drop criminal charges against Kalshi after platform halts operations",
-      "postedAt": 1795599463329,
-      "storyAt": 1795579192000
-    },
-    "2b663604cb0dacdb": {
-      "title": "Utah moves to drop criminal charges against Kalshi after platform halts operations",
-      "postedAt": 1795599463329,
-      "storyAt": 1795579192000
-    },
     "db461f31da1cc0a2": {
       "title": "Hyperliquid Leads Altcoin Losses as Bitcoin Slips Below $59K",
       "postedAt": 1795635744249,
@@ -985,54 +920,54 @@
       "title": "All the times Jensen Huang lied about China",
       "postedAt": 1796445348355,
       "storyAt": 1796405980000
+    },
+    "7bcf54a6183f4c60": {
+      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+      "postedAt": 1796479162414,
+      "storyAt": 1796408147000
+    },
+    "a34aad4e7bab8656": {
+      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+      "postedAt": 1796479162415,
+      "storyAt": 1796408147000
+    },
+    "a1d74f65eef9dc4e": {
+      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+      "postedAt": 1796479162415,
+      "storyAt": 1796408147000
+    },
+    "9c65c554438c65d9": {
+      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+      "postedAt": 1796479162415,
+      "storyAt": 1796408147000
+    },
+    "26f5c53422b93d99": {
+      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+      "postedAt": 1796479213513,
+      "storyAt": 1796424641000
+    },
+    "1330a3b3900ea765": {
+      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+      "postedAt": 1796479213513,
+      "storyAt": 1796424641000
+    },
+    "ea9de0ce583c76cd": {
+      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+      "postedAt": 1796479213513,
+      "storyAt": 1796424641000
+    },
+    "c827c06bbc187ddb": {
+      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "postedAt": 1796479292289,
+      "storyAt": 1796424366000
+    },
+    "e454a7c2f92480c7": {
+      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "postedAt": 1796479292289,
+      "storyAt": 1796424366000
     }
   },
   "topics": [
-    {
-      "w": [
-        "$50",
-        "000",
-        "below",
-        "bitcoin",
-        "cleared",
-        "crashes",
-        "fud",
-        "quantum"
-      ],
-      "at": 1796426694402
-    },
-    {
-      "w": [
-        "$49",
-        "000",
-        "2024",
-        "billion",
-        "bitcoin",
-        "falls",
-        "february",
-        "first",
-        "liquidations",
-        "since",
-        "time",
-        "top"
-      ],
-      "at": 1796426718590
-    },
-    {
-      "w": [
-        "bitcoin",
-        "breaches",
-        "estimated",
-        "get",
-        "levels",
-        "liquidation",
-        "loan",
-        "media",
-        "rekt",
-        "trump"
-      ],
-      "at": 1796426767180
-    },
     {
       "w": [
         "betting",
@@ -1067,50 +1002,48 @@
         "times"
       ],
       "at": 1796445348355
+    },
+    {
+      "w": [
+        "bitcoin",
+        "crash",
+        "elon",
+        "message",
+        "musk",
+        "price"
+      ],
+      "at": 1796479162415
+    },
+    {
+      "w": [
+        "$5m",
+        "bitcoin",
+        "buy",
+        "capital",
+        "claims",
+        "one",
+        "spot",
+        "twenty"
+      ],
+      "at": 1796479213513
+    },
+    {
+      "w": [
+        "bitcoin",
+        "investors",
+        "just",
+        "letting",
+        "metaplanet",
+        "sell",
+        "stops",
+        "thousands",
+        "track",
+        "wallets"
+      ],
+      "at": 1796479292289
     }
   ],
   "linked": [
-    {
-      "w": [
-        "american",
-        "bitcoin",
-        "hut",
-        "notice",
-        "removal",
-        "serves",
-        "trump-linked"
-      ],
-      "id": 1974,
-      "at": 1796202961832
-    },
-    {
-      "w": [
-        "$60",
-        "000",
-        "2022",
-        "bitcoin",
-        "flirts",
-        "june",
-        "month",
-        "since",
-        "worst"
-      ],
-      "id": 1975,
-      "at": 1796202961832
-    },
-    {
-      "w": [
-        "buffett",
-        "dies",
-        "investor",
-        "legendary",
-        "pour",
-        "tributes",
-        "warren"
-      ],
-      "id": 1976,
-      "at": 1796202961832
-    },
     {
       "w": [
         "crypto",
@@ -1337,6 +1270,48 @@
       ],
       "id": 1996,
       "at": 1796445298751
+    },
+    {
+      "w": [
+        "bitcoin",
+        "crash",
+        "elon",
+        "message",
+        "musk",
+        "price"
+      ],
+      "id": 1998,
+      "at": 1796479038217
+    },
+    {
+      "w": [
+        "$5m",
+        "bitcoin",
+        "buy",
+        "capital",
+        "claims",
+        "one",
+        "spot",
+        "twenty"
+      ],
+      "id": 1999,
+      "at": 1796479038217
+    },
+    {
+      "w": [
+        "bitcoin",
+        "investors",
+        "just",
+        "letting",
+        "metaplanet",
+        "sell",
+        "stops",
+        "thousands",
+        "track",
+        "wallets"
+      ],
+      "id": 2000,
+      "at": 1796479038217
     }
   ],
   "cal": {
@@ -1366,27 +1341,8 @@
     "digestWeek": "2026-11-29",
     "expiryAt": 1796298685792
   },
-  "outcomes": [
-    {
-      "id": 1990,
-      "chatId": "@AlphaTerminalNews",
-      "symbol": "BTC",
-      "coinId": "bitcoin",
-      "priceAtPost": 44778,
-      "postedAt": 1796426673369,
-      "dueAt": 1796455473369,
-      "headline": "Strategy-ի և Strive-ի բաժնետոմսերը կրկին նվազել են"
-    }
-  ],
+  "outcomes": [],
   "outcomeHistory": [
-    {
-      "symbol": "BTC",
-      "headline": "Vitalik Buterin-ը զգուշացնում է սարքավորումների չիպերի անվտանգության վտանգների մասին",
-      "pctChange": -2.6474323488228206,
-      "postedAt": 1795784023721,
-      "id": 1950,
-      "resolvedAt": 1795815952187
-    },
     {
       "symbol": "BTC",
       "headline": "Bitcoin-ի նոյեմբերյան անկումը վատթարագույնն է 2022 թվականից ի վեր",
@@ -1402,28 +1358,18 @@
       "postedAt": 1796202961832,
       "id": 1974,
       "resolvedAt": 1796298685792
+    },
+    {
+      "symbol": "BTC",
+      "headline": "Strategy-ի և Strive-ի բաժնետոմսերը կրկին նվազել են",
+      "pctChange": -5.84885434811738,
+      "postedAt": 1796426673369,
+      "id": 1990,
+      "resolvedAt": 1796479038217
     }
   ],
   "outcomeDigestWeek": "2026-11-29",
   "recentPosts": [
-    {
-      "id": 1979,
-      "headline": "FBI-ը նախազգուշացնում է ստարտափների կրիպտոարժույթները գողացող կեղծ ներդրողների մասին",
-      "importance": "MEDIUM",
-      "at": 1796298685792
-    },
-    {
-      "id": 1980,
-      "headline": "NSA-ի նախազգուշացումը քվանտային վտանգների մասին սպառնում է բանկերին և BTC-ին",
-      "importance": "MEDIUM",
-      "at": 1796298685792
-    },
-    {
-      "id": 1981,
-      "headline": "B2C2-ը ստացել է BitLicense Նյու Յորքում OTC առևտրի համար",
-      "importance": "LOW",
-      "at": 1796298685792
-    },
     {
       "id": 1983,
       "headline": "Metaplanet-ը կարող է վաճառել BTC-ն և հրաժարվել կուտակման թիրախներից",
@@ -1507,9 +1453,27 @@
       "headline": "Jensen Huang-ին մեղադրում են Չինաստանին AI չիպերի վաճառքի շուրջ ստելու մեջ",
       "importance": "LOW",
       "at": 1796445298751
+    },
+    {
+      "id": 1998,
+      "headline": "Elon Musk-ը AI-ն վտանգ չի համարում BTC-ի համար",
+      "importance": "MEDIUM",
+      "at": 1796479038217
+    },
+    {
+      "id": 1999,
+      "headline": "Twenty One Capital-ը դարձել է BTC ունեցող երկրորդ հանրային ընկերությունը",
+      "importance": "MEDIUM",
+      "at": 1796479038217
+    },
+    {
+      "id": 2000,
+      "headline": "Metaplanet-ը սահմանափակում է դրամապանակների հետևումը և կարող է վաճառել BTC",
+      "importance": "LOW",
+      "at": 1796479038217
     }
   ],
-  "morningDay": "2026-12-04",
+  "morningDay": "2026-12-05",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348,
