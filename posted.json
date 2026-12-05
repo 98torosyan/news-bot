@@ -1,66 +1,6 @@
 {
-  "updatedAt": "2026-12-05T14:01:32.290Z",
+  "updatedAt": "2026-12-05T21:45:45.573Z",
   "posted": {
-    "db461f31da1cc0a2": {
-      "title": "Hyperliquid Leads Altcoin Losses as Bitcoin Slips Below $59K",
-      "postedAt": 1795635744249,
-      "storyAt": 1795605837000
-    },
-    "d1859b4017c88377": {
-      "title": "Hyperliquid Leads Altcoin Losses as Bitcoin Slips Below $59K",
-      "postedAt": 1795635744250,
-      "storyAt": 1795605837000
-    },
-    "16cec8d0ef176ef9": {
-      "title": "Hyperliquid Leads Altcoin Losses as Bitcoin Slips Below $59K",
-      "postedAt": 1795635744250,
-      "storyAt": 1795605837000
-    },
-    "b43048716f94f1e1": {
-      "title": "Hyperliquid Leads Altcoin Losses as Bitcoin Slips Below $59K",
-      "postedAt": 1795635744250,
-      "storyAt": 1795605837000
-    },
-    "c29b508a61c9f4c4": {
-      "title": "Hyperliquid Leads Altcoin Losses as Bitcoin Slips Below $59K",
-      "postedAt": 1795635744250,
-      "storyAt": 1795605837000
-    },
-    "7f82e84ec0924f15": {
-      "title": "Nvidia to Pay $290 Million to Settle Long-Running Crypto Mining Revenue Lawsuit",
-      "postedAt": 1795635783621,
-      "storyAt": 1795634934000
-    },
-    "9fceb47fb8f11687": {
-      "title": "Nvidia to Pay $290 Million to Settle Long-Running Crypto Mining Revenue Lawsuit",
-      "postedAt": 1795635783621,
-      "storyAt": 1795634934000
-    },
-    "c9eda8740c0bc56b": {
-      "title": "Nvidia to Pay $290 Million to Settle Long-Running Crypto Mining Revenue Lawsuit",
-      "postedAt": 1795635783621,
-      "storyAt": 1795634934000
-    },
-    "6fc9df73f6e6cfb4": {
-      "title": "CleanSpark weighs selling more Bitcoin than it mines to de-risk books",
-      "postedAt": 1795635821611,
-      "storyAt": 1795570859000
-    },
-    "6f52dd92f5c61507": {
-      "title": "CleanSpark weighs selling more Bitcoin than it mines to de-risk books",
-      "postedAt": 1795635821611,
-      "storyAt": 1795570859000
-    },
-    "849b08e2b732950c": {
-      "title": "CleanSpark weighs selling more Bitcoin than it mines to de-risk books",
-      "postedAt": 1795635821611,
-      "storyAt": 1795570859000
-    },
-    "e8e98a0c88edcca4": {
-      "title": "CleanSpark weighs selling more Bitcoin than it mines to de-risk books",
-      "postedAt": 1795635821611,
-      "storyAt": 1795570859000
-    },
     "6c29b1782e031a07": {
       "title": "Ukraine Passes Law to Legalize and Tax Its Crypto Market From July 2027",
       "postedAt": 1795660544145,
@@ -965,44 +905,39 @@
       "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
       "postedAt": 1796479292289,
       "storyAt": 1796424366000
+    },
+    "4a420c30ffb46788": {
+      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+      "postedAt": 1796507071912,
+      "storyAt": 1796489196000
+    },
+    "2681d1c6836227c7": {
+      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+      "postedAt": 1796507071912,
+      "storyAt": 1796489196000
+    },
+    "dec0076c0a222fcb": {
+      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "postedAt": 1796507116509,
+      "storyAt": 1796480931000
+    },
+    "bef8c130b6429c55": {
+      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "postedAt": 1796507116509,
+      "storyAt": 1796480931000
+    },
+    "4a1cdb52a7cec526": {
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "postedAt": 1796507145572,
+      "storyAt": 1796493360000
+    },
+    "c26f2d5ca79bc66b": {
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "postedAt": 1796507145572,
+      "storyAt": 1796493360000
     }
   },
   "topics": [
-    {
-      "w": [
-        "betting",
-        "cftc",
-        "contracts",
-        "draws",
-        "line",
-        "prediction-market",
-        "rule",
-        "sports"
-      ],
-      "at": 1796445319810
-    },
-    {
-      "w": [
-        "cftc",
-        "markets",
-        "prediction",
-        "public-interest",
-        "sets",
-        "test"
-      ],
-      "at": 1796445334639
-    },
-    {
-      "w": [
-        "all",
-        "china",
-        "huang",
-        "jensen",
-        "lied",
-        "times"
-      ],
-      "at": 1796445348355
-    },
     {
       "w": [
         "bitcoin",
@@ -1041,6 +976,51 @@
         "wallets"
       ],
       "at": 1796479292289
+    },
+    {
+      "w": [
+        "approval",
+        "bank",
+        "conditional",
+        "kraken",
+        "national",
+        "occ",
+        "parent",
+        "payward",
+        "trust",
+        "wins"
+      ],
+      "at": 1796507071912
+    },
+    {
+      "w": [
+        "ban",
+        "concerns",
+        "crypto",
+        "delays",
+        "exchange",
+        "fincen",
+        "laundering",
+        "mexc",
+        "money",
+        "transfer",
+        "u.s"
+      ],
+      "at": 1796507116509
+    },
+    {
+      "w": [
+        "ai-found",
+        "anthropic",
+        "encryption",
+        "flaws",
+        "immediate",
+        "openai",
+        "pose",
+        "say",
+        "threat"
+      ],
+      "at": 1796507145572
     }
   ],
   "linked": [
@@ -1312,13 +1292,58 @@
       ],
       "id": 2000,
       "at": 1796479038217
+    },
+    {
+      "w": [
+        "approval",
+        "bank",
+        "conditional",
+        "kraken",
+        "national",
+        "occ",
+        "parent",
+        "payward",
+        "trust",
+        "wins"
+      ],
+      "id": 2001,
+      "at": 1796507011036
+    },
+    {
+      "w": [
+        "ban",
+        "concerns",
+        "crypto",
+        "delays",
+        "exchange",
+        "fincen",
+        "laundering",
+        "mexc",
+        "money",
+        "transfer",
+        "u.s"
+      ],
+      "id": 2002,
+      "at": 1796507011036
+    },
+    {
+      "w": [
+        "ai-found",
+        "anthropic",
+        "encryption",
+        "flaws",
+        "immediate",
+        "openai",
+        "pose",
+        "say",
+        "threat"
+      ],
+      "id": 2003,
+      "at": 1796507011036
     }
   ],
   "cal": {
     "warned": {
-      "h41@2026-11-05:d1": 1793910367147,
-      "expiry-weekly@2026-11-06:d1": 1793910367147,
-      "nfp@2026-11-06:d1": 1793910367147,
       "cot@2026-11-06:d1": 1793981121816,
       "cpi@2026-11-10:d1": 1794264583685,
       "cpi@2026-11-10:soon": 1794315176284,
@@ -1471,6 +1496,24 @@
       "headline": "Metaplanet-ը սահմանափակում է դրամապանակների հետևումը և կարող է վաճառել BTC",
       "importance": "LOW",
       "at": 1796479038217
+    },
+    {
+      "id": 2001,
+      "headline": "Kraken-ի մայր ընկերություն Payward-ը ստացել է OCC-ի պայմանական հավանությունը",
+      "importance": "LOW",
+      "at": 1796507011036
+    },
+    {
+      "id": 2002,
+      "headline": "FinCEN-ը հետաձգել է MEXC բորսայի փոխանցումների արգելքը ԱՄՆ-ում",
+      "importance": "LOW",
+      "at": 1796507011036
+    },
+    {
+      "id": 2003,
+      "headline": "Anthropic-ի և OpenAI-ի պնդմամբ՝ AI-ի հայտնաբերած խոցելիությունները վտանգավոր չեն",
+      "importance": "LOW",
+      "at": 1796507011036
     }
   ],
   "morningDay": "2026-12-05",
