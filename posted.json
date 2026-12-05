@@ -1,66 +1,6 @@
 {
-  "updatedAt": "2026-12-04T23:26:07.182Z",
+  "updatedAt": "2026-12-05T04:35:48.356Z",
   "posted": {
-    "963e1a7757d682a4": {
-      "title": "Bitcoin Losses Are the Worst Since FTX. Is the Bottom Near?",
-      "postedAt": 1795568336063,
-      "storyAt": 1795548932000
-    },
-    "80b544a7c01b9459": {
-      "title": "Bitcoin Losses Are the Worst Since FTX. Is the Bottom Near?",
-      "postedAt": 1795568336063,
-      "storyAt": 1795548932000
-    },
-    "673639fca21b395f": {
-      "title": "Bitcoin Losses Are the Worst Since FTX. Is the Bottom Near?",
-      "postedAt": 1795568336063,
-      "storyAt": 1795548932000
-    },
-    "16417e966f67dd54": {
-      "title": "Bitcoin Losses Are the Worst Since FTX. Is the Bottom Near?",
-      "postedAt": 1795568336063,
-      "storyAt": 1795548932000
-    },
-    "0da91da5d446088e": {
-      "title": "Bitcoin Losses Are the Worst Since FTX. Is the Bottom Near?",
-      "postedAt": 1795568336063,
-      "storyAt": 1795548932000
-    },
-    "98a16c2a2126e0fe": {
-      "title": "Ethereum Foundation Says AI Is a More Urgent Threat Than Quantum Computing",
-      "postedAt": 1795568412270,
-      "storyAt": 1795552562000
-    },
-    "db393404b3edb1ba": {
-      "title": "Ethereum Foundation Says AI Is a More Urgent Threat Than Quantum Computing",
-      "postedAt": 1795568412270,
-      "storyAt": 1795552562000
-    },
-    "de03e46661d741a2": {
-      "title": "Ethereum Foundation Says AI Is a More Urgent Threat Than Quantum Computing",
-      "postedAt": 1795568412270,
-      "storyAt": 1795552562000
-    },
-    "1e8011e425df5fe8": {
-      "title": "Ethereum Foundation Says AI Is a More Urgent Threat Than Quantum Computing",
-      "postedAt": 1795568412270,
-      "storyAt": 1795552562000
-    },
-    "648de0591f44d7f1": {
-      "title": "BlackRock launches tokenized money market fund accepting stablecoins in Hong Kong",
-      "postedAt": 1795568458365,
-      "storyAt": 1795543642000
-    },
-    "46304731a0e51b99": {
-      "title": "BlackRock launches tokenized money market fund accepting stablecoins in Hong Kong",
-      "postedAt": 1795568458365,
-      "storyAt": 1795543642000
-    },
-    "b7abc3919d3d6b82": {
-      "title": "BlackRock launches tokenized money market fund accepting stablecoins in Hong Kong",
-      "postedAt": 1795568458365,
-      "storyAt": 1795543642000
-    },
     "f75ecd04811a75ba": {
       "title": "Crypto Market Structure Basics",
       "postedAt": 1795599381730,
@@ -1015,54 +955,39 @@
       "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
       "postedAt": 1796426767180,
       "storyAt": 1796421962000
+    },
+    "9a82d70ca9084418": {
+      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+      "postedAt": 1796445319810,
+      "storyAt": 1796418303000
+    },
+    "d950dce2a9d5b454": {
+      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+      "postedAt": 1796445319810,
+      "storyAt": 1796418303000
+    },
+    "f869317ff2983dbe": {
+      "title": "CFTC sets out public-interest test for prediction markets",
+      "postedAt": 1796445334639,
+      "storyAt": 1796406529000
+    },
+    "ca36d55ce97410cf": {
+      "title": "CFTC sets out public-interest test for prediction markets",
+      "postedAt": 1796445334639,
+      "storyAt": 1796406529000
+    },
+    "de3e52740cd03cf7": {
+      "title": "All the times Jensen Huang lied about China",
+      "postedAt": 1796445348355,
+      "storyAt": 1796405980000
+    },
+    "acd5c916ed79c31a": {
+      "title": "All the times Jensen Huang lied about China",
+      "postedAt": 1796445348355,
+      "storyAt": 1796405980000
     }
   },
   "topics": [
-    {
-      "w": [
-        "bitcoin",
-        "crypto",
-        "elon",
-        "future",
-        "good",
-        "immediate",
-        "musk",
-        "risk",
-        "sees"
-      ],
-      "at": 1796401064039
-    },
-    {
-      "w": [
-        "bitcoin",
-        "core",
-        "developers",
-        "end",
-        "january",
-        "minute",
-        "morning",
-        "promise",
-        "proposals",
-        "quantum"
-      ],
-      "at": 1796401195757
-    },
-    {
-      "w": [
-        "bitcoin",
-        "costs",
-        "grid",
-        "law",
-        "making",
-        "miners",
-        "own",
-        "pay",
-        "signs",
-        "their",
-        "trump"
-      ],
-      "at": 1796401240877
-    },
     {
       "w": [
         "$50",
@@ -1107,6 +1032,41 @@
         "trump"
       ],
       "at": 1796426767180
+    },
+    {
+      "w": [
+        "betting",
+        "cftc",
+        "contracts",
+        "draws",
+        "line",
+        "prediction-market",
+        "rule",
+        "sports"
+      ],
+      "at": 1796445319810
+    },
+    {
+      "w": [
+        "cftc",
+        "markets",
+        "prediction",
+        "public-interest",
+        "sets",
+        "test"
+      ],
+      "at": 1796445334639
+    },
+    {
+      "w": [
+        "all",
+        "china",
+        "huang",
+        "jensen",
+        "lied",
+        "times"
+      ],
+      "at": 1796445348355
     }
   ],
   "linked": [
@@ -1339,6 +1299,44 @@
       ],
       "id": 1992,
       "at": 1796426673369
+    },
+    {
+      "w": [
+        "betting",
+        "cftc",
+        "contracts",
+        "draws",
+        "line",
+        "prediction-market",
+        "rule",
+        "sports"
+      ],
+      "id": 1994,
+      "at": 1796445298751
+    },
+    {
+      "w": [
+        "cftc",
+        "markets",
+        "prediction",
+        "public-interest",
+        "sets",
+        "test"
+      ],
+      "id": 1995,
+      "at": 1796445298751
+    },
+    {
+      "w": [
+        "all",
+        "china",
+        "huang",
+        "jensen",
+        "lied",
+        "times"
+      ],
+      "id": 1996,
+      "at": 1796445298751
     }
   ],
   "cal": {
@@ -1485,6 +1483,30 @@
       "headline": "Trump Media-ի վարկը հայտնվել է լիկվիդացիայի ռիսկի տակ",
       "importance": "LOW",
       "at": 1796426673369
+    },
+    {
+      "id": 1993,
+      "headline": "USDC-ի շրջանառությունը աճեց 24 ժամում",
+      "importance": "MEDIUM",
+      "at": 1796445298751
+    },
+    {
+      "id": 1994,
+      "headline": "CFTC-ն հստակեցրել է կանխատեսումների շուկաներում սպորտային պայմանագրերի կանոնները",
+      "importance": "LOW",
+      "at": 1796445298751
+    },
+    {
+      "id": 1995,
+      "headline": "CFTC-ն նոր թեստ է սահմանել prediction markets-ի համար",
+      "importance": "LOW",
+      "at": 1796445298751
+    },
+    {
+      "id": 1996,
+      "headline": "Jensen Huang-ին մեղադրում են Չինաստանին AI չիպերի վաճառքի շուրջ ստելու մեջ",
+      "importance": "LOW",
+      "at": 1796445298751
     }
   ],
   "morningDay": "2026-12-04",
@@ -1497,7 +1519,7 @@
   "numberRejects": {},
   "pulseWeek": "2026-11-29",
   "stableAlerts": {
-    "USDC": 1795466800932,
+    "USDC": 1796445298751,
     "USDT": 1794381952654
   }
 }
