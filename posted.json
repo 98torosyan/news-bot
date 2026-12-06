@@ -1,71 +1,6 @@
 {
-  "updatedAt": "2026-12-06T11:15:32.484Z",
+  "updatedAt": "2026-12-06T19:31:14.295Z",
   "posted": {
-    "30e4a586de25070f": {
-      "title": "Switzerland approves 57 jurisdictions for crypto data exchange from 2028",
-      "postedAt": 1795693614079,
-      "storyAt": 1795686041000
-    },
-    "485bfa7e7fff2eaf": {
-      "title": "Switzerland approves 57 jurisdictions for crypto data exchange from 2028",
-      "postedAt": 1795693614079,
-      "storyAt": 1795686041000
-    },
-    "6042b86850e0906a": {
-      "title": "Switzerland approves 57 jurisdictions for crypto data exchange from 2028",
-      "postedAt": 1795693614079,
-      "storyAt": 1795686041000
-    },
-    "118b4a7e7de7bbf3": {
-      "title": "Switzerland approves 57 jurisdictions for crypto data exchange from 2028",
-      "postedAt": 1795693614079,
-      "storyAt": 1795686041000
-    },
-    "222086ba664a7685": {
-      "title": "Fidelity files for Chainlink ETF, Musk’s X wins ruling in alleged bitcoin content-farm case, and more",
-      "postedAt": 1795693650519,
-      "storyAt": 1795671900000
-    },
-    "cab55e760b041589": {
-      "title": "Fidelity files for Chainlink ETF, Musk’s X wins ruling in alleged bitcoin content-farm case, and more",
-      "postedAt": 1795693650519,
-      "storyAt": 1795671900000
-    },
-    "bca255862f698f55": {
-      "title": "Fidelity files for Chainlink ETF, Musk’s X wins ruling in alleged bitcoin content-farm case, and more",
-      "postedAt": 1795693650519,
-      "storyAt": 1795671900000
-    },
-    "d1158b05c3534817": {
-      "title": "Fidelity files for Chainlink ETF, Musk’s X wins ruling in alleged bitcoin content-farm case, and more",
-      "postedAt": 1795693650519,
-      "storyAt": 1795671900000
-    },
-    "694d8cafeace24c7": {
-      "title": "Fidelity files for Chainlink ETF, Musk’s X wins ruling in alleged bitcoin content-farm case, and more",
-      "postedAt": 1795693650519,
-      "storyAt": 1795671900000
-    },
-    "719488cfa9c2bdf3": {
-      "title": "Fidelity files for Chainlink ETF, Musk’s X wins ruling in alleged bitcoin content-farm case, and more",
-      "postedAt": 1795693650519,
-      "storyAt": 1795671900000
-    },
-    "199a4cd620c846bf": {
-      "title": "Switzerland’s first spot Bitcoin ETF ticks up 0.6% in opening hour",
-      "postedAt": 1795693682255,
-      "storyAt": 1795684695000
-    },
-    "9e76f182ae43d16a": {
-      "title": "Switzerland’s first spot Bitcoin ETF ticks up 0.6% in opening hour",
-      "postedAt": 1795693682255,
-      "storyAt": 1795684695000
-    },
-    "1818b9ef19bee6e7": {
-      "title": "Switzerland’s first spot Bitcoin ETF ticks up 0.6% in opening hour",
-      "postedAt": 1795693682255,
-      "storyAt": 1795684695000
-    },
     "000c779abcda21bb": {
       "title": "Spain moves to grant financial watchdog power to freeze crypto accounts",
       "postedAt": 1795726171472,
@@ -900,66 +835,69 @@
       "title": "“Not Satoshi” – Bitcoin wallet moves 50 BTC mined in 2009",
       "postedAt": 1796525716344,
       "storyAt": 1796511049000
+    },
+    "6c2c44e57dfdd893": {
+      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "postedAt": 1796585260983,
+      "storyAt": 1796577284000
+    },
+    "fa341dda6d90a0c5": {
+      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "postedAt": 1796585260983,
+      "storyAt": 1796577284000
+    },
+    "b1c742d19ca93df8": {
+      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "postedAt": 1796585260983,
+      "storyAt": 1796577284000
+    },
+    "1df99f1e0e49262a": {
+      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "postedAt": 1796585260983,
+      "storyAt": 1796577284000
+    },
+    "3a85e8d51646c436": {
+      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "postedAt": 1796585260983,
+      "storyAt": 1796577284000
+    },
+    "22769e96f76a4a21": {
+      "title": "Here’s what happened in crypto today",
+      "postedAt": 1796585474294,
+      "storyAt": 1796566800000
+    },
+    "d27358a0159de7b5": {
+      "title": "Here’s what happened in crypto today",
+      "postedAt": 1796585474294,
+      "storyAt": 1796566800000
     }
   },
   "topics": [
     {
       "w": [
-        "2009",
-        "bitcoin",
-        "btc",
-        "mined",
-        "moves",
-        "satoshi",
-        "wallet"
+        "cash",
+        "ethereum",
+        "funds",
+        "researcher",
+        "top",
+        "tornado",
+        "urges",
+        "users",
+        "withdraw"
       ],
-      "at": 1796525716344
+      "at": 1796585260983
+    },
+    {
+      "w": [
+        "crypto",
+        "happened",
+        "here",
+        "today"
+      ],
+      "at": 1796585474294
     }
   ],
   "linked": [
-    {
-      "w": [
-        "crypto",
-        "draining",
-        "european",
-        "fake",
-        "fbi",
-        "investors",
-        "startups",
-        "warns"
-      ],
-      "id": 1979,
-      "at": 1796298685792
-    },
-    {
-      "w": [
-        "banks",
-        "bitcoin",
-        "both",
-        "exposes",
-        "facing",
-        "nsa",
-        "problem",
-        "quantum",
-        "security",
-        "warning"
-      ],
-      "id": 1980,
-      "at": 1796298685792
-    },
-    {
-      "w": [
-        "b2c2",
-        "bitlicense",
-        "crypto",
-        "otc",
-        "trading",
-        "wins",
-        "york"
-      ],
-      "id": 1981,
-      "at": 1796298685792
-    },
     {
       "w": [
         "000",
@@ -1246,11 +1184,35 @@
       ],
       "id": 2004,
       "at": 1796525684482
+    },
+    {
+      "w": [
+        "cash",
+        "ethereum",
+        "funds",
+        "researcher",
+        "top",
+        "tornado",
+        "urges",
+        "users",
+        "withdraw"
+      ],
+      "id": 2008,
+      "at": 1796585158022
+    },
+    {
+      "w": [
+        "crypto",
+        "happened",
+        "here",
+        "today"
+      ],
+      "id": 2009,
+      "at": 1796585158022
     }
   ],
   "cal": {
     "warned": {
-      "cot@2026-11-06:d1": 1793981121816,
       "cpi@2026-11-10:d1": 1794264583685,
       "cpi@2026-11-10:soon": 1794315176284,
       "jobless@2026-11-12:d1": 1794435027668,
@@ -1269,7 +1231,7 @@
       "cot@2026-12-04:d1": 1796401008539
     },
     "posts": {},
-    "digestWeek": "2026-11-29",
+    "digestWeek": "2026-12-06",
     "expiryAt": 1796298685792
   },
   "outcomes": [],
@@ -1299,32 +1261,8 @@
       "resolvedAt": 1796479038217
     }
   ],
-  "outcomeDigestWeek": "2026-11-29",
+  "outcomeDigestWeek": "2026-12-06",
   "recentPosts": [
-    {
-      "id": 1986,
-      "headline": "ԱՄՆ աշխատաշուկա (Nonfarm Payrolls)՝ պաշտոնական թվեր",
-      "importance": "HIGH",
-      "at": 1796401008539
-    },
-    {
-      "id": 1987,
-      "headline": "Elon Musk-ը BTC-ի երկարաժամկետ ապագան դրական է գնահատում",
-      "importance": "MEDIUM",
-      "at": 1796401008539
-    },
-    {
-      "id": 1988,
-      "headline": "BTC Core ծրագրավորողները քվանտային առաջարկներ կներկայացնեն մինչև հունվարի վերջ",
-      "importance": "MEDIUM",
-      "at": 1796401008539
-    },
-    {
-      "id": 1989,
-      "headline": "Donald Trump-ը ստորագրել է Bitcoin miner-ների ցանցային ծախսերի մասին օրենքը",
-      "importance": "MEDIUM",
-      "at": 1796401008539
-    },
     {
       "id": 1990,
       "headline": "Strategy-ի և Strive-ի բաժնետոմսերը կրկին նվազել են",
@@ -1408,6 +1346,18 @@
       "headline": "2009 թվականի 50 BTC-ի տեղաշարժը չի վերագրվում Satoshi-ին",
       "importance": "MEDIUM",
       "at": 1796525684482
+    },
+    {
+      "id": 2008,
+      "headline": "Ethereum Foundation-ը հորդորում է Tornado Cash-ից հանել 490 մլն դոլար",
+      "importance": "MEDIUM",
+      "at": 1796585158022
+    },
+    {
+      "id": 2009,
+      "headline": "Binance-ը պատրաստվում է կրիպտոարժույթները տեղափոխել նոր դրամապանակներ",
+      "importance": "LOW",
+      "at": 1796585158022
     }
   ],
   "morningDay": "2026-12-06",
