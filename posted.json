@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:55:16.345Z",
+  "updatedAt": "2026-12-06T11:15:32.484Z",
   "posted": {
     "30e4a586de25070f": {
       "title": "Switzerland approves 57 jurisdictions for crypto data exchange from 2028",
@@ -905,51 +905,6 @@
   "topics": [
     {
       "w": [
-        "approval",
-        "bank",
-        "conditional",
-        "kraken",
-        "national",
-        "occ",
-        "parent",
-        "payward",
-        "trust",
-        "wins"
-      ],
-      "at": 1796507071912
-    },
-    {
-      "w": [
-        "ban",
-        "concerns",
-        "crypto",
-        "delays",
-        "exchange",
-        "fincen",
-        "laundering",
-        "mexc",
-        "money",
-        "transfer",
-        "u.s"
-      ],
-      "at": 1796507116509
-    },
-    {
-      "w": [
-        "ai-found",
-        "anthropic",
-        "encryption",
-        "flaws",
-        "immediate",
-        "openai",
-        "pose",
-        "say",
-        "threat"
-      ],
-      "at": 1796507145572
-    },
-    {
-      "w": [
         "2009",
         "bitcoin",
         "btc",
@@ -1347,24 +1302,6 @@
   "outcomeDigestWeek": "2026-11-29",
   "recentPosts": [
     {
-      "id": 1983,
-      "headline": "Metaplanet-ը կարող է վաճառել BTC-ն և հրաժարվել կուտակման թիրախներից",
-      "importance": "MEDIUM",
-      "at": 1796369283311
-    },
-    {
-      "id": 1984,
-      "headline": "Coinbase-ը հայտարարել է «Կարմիր կոդ» քվանտային սպառնալիքների պատճառով",
-      "importance": "MEDIUM",
-      "at": 1796369283311
-    },
-    {
-      "id": 1985,
-      "headline": "Մոտ 7 միլիոն BTC կանգնած է քվանտային սպառնալիքի առաջ",
-      "importance": "MEDIUM",
-      "at": 1796369283311
-    },
-    {
       "id": 1986,
       "headline": "ԱՄՆ աշխատաշուկա (Nonfarm Payrolls)՝ պաշտոնական թվեր",
       "importance": "HIGH",
@@ -1473,7 +1410,7 @@
       "at": 1796525684482
     }
   ],
-  "morningDay": "2026-12-05",
+  "morningDay": "2026-12-06",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348,
@@ -1481,7 +1418,7 @@
   },
   "eveningDay": "2026-12-04",
   "numberRejects": {},
-  "pulseWeek": "2026-11-29",
+  "pulseWeek": "2026-12-06",
   "stableAlerts": {
     "USDC": 1796445298751,
     "USDT": 1794381952654
