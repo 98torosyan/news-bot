@@ -1,31 +1,6 @@
 {
-  "updatedAt": "2026-12-07T01:24:17.166Z",
+  "updatedAt": "2026-12-07T10:09:32.188Z",
   "posted": {
-    "cf4b704fca35db25": {
-      "title": "New York Wins $1.37B Judgment Against NovaTech Founders Who Fled the US",
-      "postedAt": 1795750034975,
-      "storyAt": 1795692358000
-    },
-    "a2acd88b577161a7": {
-      "title": "New York Wins $1.37B Judgment Against NovaTech Founders Who Fled the US",
-      "postedAt": 1795750034975,
-      "storyAt": 1795692358000
-    },
-    "eebbd1feda8eb9fd": {
-      "title": "JPMorgan says bitcoin ‘capitulation’ signaled by Strategy’s record-low NAV multiple",
-      "postedAt": 1795750088352,
-      "storyAt": 1795709904000
-    },
-    "dedd94bc4a79ecb6": {
-      "title": "JPMorgan says bitcoin ‘capitulation’ signaled by Strategy’s record-low NAV multiple",
-      "postedAt": 1795750088352,
-      "storyAt": 1795709904000
-    },
-    "a1a3003a34dc2dfd": {
-      "title": "JPMorgan says bitcoin ‘capitulation’ signaled by Strategy’s record-low NAV multiple",
-      "postedAt": 1795750088352,
-      "storyAt": 1795709904000
-    },
     "73ca2614b5b755f3": {
       "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
       "postedAt": 1795784072155,
@@ -840,32 +815,14 @@
       "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
       "postedAt": 1796606657165,
       "storyAt": 1796557078000
+    },
+    "a57eaed8a263cdee": {
+      "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
+      "postedAt": 1796638172187,
+      "storyAt": 1796632200000
     }
   },
   "topics": [
-    {
-      "w": [
-        "cash",
-        "ethereum",
-        "funds",
-        "researcher",
-        "top",
-        "tornado",
-        "urges",
-        "users",
-        "withdraw"
-      ],
-      "at": 1796585260983
-    },
-    {
-      "w": [
-        "crypto",
-        "happened",
-        "here",
-        "today"
-      ],
-      "at": 1796585474294
-    },
     {
       "w": [
         "ai-powered",
@@ -890,59 +847,24 @@
         "weaknesses"
       ],
       "at": 1796606657165
+    },
+    {
+      "w": [
+        "bank",
+        "england",
+        "fca",
+        "markets",
+        "path",
+        "set",
+        "through",
+        "tokenisation",
+        "tranform",
+        "wholesale"
+      ],
+      "at": 1796638172187
     }
   ],
   "linked": [
-    {
-      "w": [
-        "000",
-        "100",
-        "15%",
-        "bitcoin",
-        "btc",
-        "door",
-        "holdings",
-        "metaplanet",
-        "opens",
-        "scraps",
-        "sell",
-        "target",
-        "year-end"
-      ],
-      "id": 1983,
-      "at": 1796369283311
-    },
-    {
-      "w": [
-        "12%",
-        "bitcoin",
-        "can",
-        "code",
-        "coinbase",
-        "protect",
-        "quantum",
-        "red",
-        "supply"
-      ],
-      "id": 1984,
-      "at": 1796369283311
-    },
-    {
-      "w": [
-        "bitcoin",
-        "break",
-        "cryptography",
-        "face",
-        "here",
-        "mean",
-        "million",
-        "nearly",
-        "quantum",
-        "threat"
-      ],
-      "id": 1985,
-      "at": 1796369283311
-    },
     {
       "w": [
         "bitcoin",
@@ -1231,6 +1153,22 @@
       ],
       "id": 2011,
       "at": 1796606544156
+    },
+    {
+      "w": [
+        "bank",
+        "england",
+        "fca",
+        "markets",
+        "path",
+        "set",
+        "through",
+        "tokenisation",
+        "tranform",
+        "wholesale"
+      ],
+      "id": 2012,
+      "at": 1796638121219
     }
   ],
   "cal": {
@@ -1285,30 +1223,6 @@
   ],
   "outcomeDigestWeek": "2026-12-06",
   "recentPosts": [
-    {
-      "id": 1993,
-      "headline": "USDC-ի շրջանառությունը աճեց 24 ժամում",
-      "importance": "MEDIUM",
-      "at": 1796445298751
-    },
-    {
-      "id": 1994,
-      "headline": "CFTC-ն հստակեցրել է կանխատեսումների շուկաներում սպորտային պայմանագրերի կանոնները",
-      "importance": "LOW",
-      "at": 1796445298751
-    },
-    {
-      "id": 1995,
-      "headline": "CFTC-ն նոր թեստ է սահմանել prediction markets-ի համար",
-      "importance": "LOW",
-      "at": 1796445298751
-    },
-    {
-      "id": 1996,
-      "headline": "Jensen Huang-ին մեղադրում են Չինաստանին AI չիպերի վաճառքի շուրջ ստելու մեջ",
-      "importance": "LOW",
-      "at": 1796445298751
-    },
     {
       "id": 1998,
       "headline": "Elon Musk-ը AI-ն վտանգ չի համարում BTC-ի համար",
@@ -1374,9 +1288,15 @@
       "headline": "Anthropic-ը և OpenAI-ը AI-ի գտած խոցելիությունները «անմիջական սպառնալիք» չեն համարում",
       "importance": "LOW",
       "at": 1796606544156
+    },
+    {
+      "id": 2012,
+      "headline": "FCA-ն և Bank of England-ը կվերափոխեն մեծածախ շուկաները tokenisation-ի միջոցով",
+      "importance": "HIGH",
+      "at": 1796638121219
     }
   ],
-  "morningDay": "2026-12-06",
+  "morningDay": "2026-12-07",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348,
