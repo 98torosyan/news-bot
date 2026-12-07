@@ -1,131 +1,6 @@
 {
-  "updatedAt": "2026-12-07T10:09:32.188Z",
+  "updatedAt": "2026-12-07T23:59:50.789Z",
   "posted": {
-    "73ca2614b5b755f3": {
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "postedAt": 1795784072155,
-      "storyAt": 1795778562000
-    },
-    "302bf90886a65eb7": {
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "postedAt": 1795784072155,
-      "storyAt": 1795778562000
-    },
-    "df4a7e446f046e64": {
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "postedAt": 1795784072155,
-      "storyAt": 1795778562000
-    },
-    "1f78e1443046b43c": {
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "postedAt": 1795784072155,
-      "storyAt": 1795778562000
-    },
-    "f46cc0fda87b1767": {
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "postedAt": 1795784072155,
-      "storyAt": 1795778562000
-    },
-    "556579d867e44816": {
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "postedAt": 1795784072155,
-      "storyAt": 1795778562000
-    },
-    "d13000032f152d0e": {
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "postedAt": 1795784072155,
-      "storyAt": 1795778562000
-    },
-    "495e6782b2773552": {
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "postedAt": 1795784072155,
-      "storyAt": 1795778562000
-    },
-    "a88ca75d82f762f6": {
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "postedAt": 1795784072155,
-      "storyAt": 1795778562000
-    },
-    "02e001dfdcee71db": {
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "postedAt": 1795784072155,
-      "storyAt": 1795778562000
-    },
-    "c3573a7a73436f7c": {
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "postedAt": 1795784072155,
-      "storyAt": 1795778562000
-    },
-    "3cf57e72f5fa1c2b": {
-      "title": "Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade",
-      "postedAt": 1795784104938,
-      "storyAt": 1795774551000
-    },
-    "8a17c1f719b35a28": {
-      "title": "Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade",
-      "postedAt": 1795784104938,
-      "storyAt": 1795774551000
-    },
-    "e386434e84915854": {
-      "title": "Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade",
-      "postedAt": 1795784104938,
-      "storyAt": 1795774551000
-    },
-    "7090c08f833d22a0": {
-      "title": "Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade",
-      "postedAt": 1795784104938,
-      "storyAt": 1795774551000
-    },
-    "67dd8acb24131966": {
-      "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
-      "postedAt": 1795784137574,
-      "storyAt": 1795783194000
-    },
-    "156ba4b57ceac156": {
-      "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
-      "postedAt": 1795784137574,
-      "storyAt": 1795783194000
-    },
-    "c2550bfae39d9f6d": {
-      "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
-      "postedAt": 1795784137574,
-      "storyAt": 1795783194000
-    },
-    "95e77771fd566605": {
-      "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack",
-      "postedAt": 1795816006663,
-      "storyAt": 1795785857000
-    },
-    "b6f4c654de63de17": {
-      "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack",
-      "postedAt": 1795816006663,
-      "storyAt": 1795785857000
-    },
-    "6ed23a4e9fe6bca0": {
-      "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack",
-      "postedAt": 1795816006663,
-      "storyAt": 1795785857000
-    },
-    "a9d238f3a5a83cc8": {
-      "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack",
-      "postedAt": 1795816006663,
-      "storyAt": 1795785857000
-    },
-    "395e01697322b0ae": {
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "postedAt": 1795816036586,
-      "storyAt": 1795788000000
-    },
-    "32f3c31b426b4687": {
-      "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
-      "postedAt": 1795816065205,
-      "storyAt": 1795808762000
-    },
-    "4d66c839341f09ad": {
-      "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
-      "postedAt": 1795816065205,
-      "storyAt": 1795808762000
-    },
     "1bb641347ce993bc": {
       "title": "New York AG secures $1.37B court judgment against NovaTech founders",
       "postedAt": 1795837279455,
@@ -820,33 +695,78 @@
       "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
       "postedAt": 1796638172187,
       "storyAt": 1796632200000
+    },
+    "5341380255cf115f": {
+      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+      "postedAt": 1796687839418,
+      "storyAt": 1796673378000
+    },
+    "133aa3888fea3f54": {
+      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+      "postedAt": 1796687839418,
+      "storyAt": 1796673378000
+    },
+    "d3a30579918ae18c": {
+      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+      "postedAt": 1796687839418,
+      "storyAt": 1796673378000
+    },
+    "cba009e5250b8786": {
+      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+      "postedAt": 1796687839418,
+      "storyAt": 1796673378000
+    },
+    "43366c9d812e1941": {
+      "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
+      "postedAt": 1796687912971,
+      "storyAt": 1796651501000
+    },
+    "3199a77d56c464e2": {
+      "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
+      "postedAt": 1796687912971,
+      "storyAt": 1796651501000
+    },
+    "8bbd889fcdbe85b6": {
+      "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
+      "postedAt": 1796687912972,
+      "storyAt": 1796651501000
+    },
+    "1f8283ad029d5ba5": {
+      "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
+      "postedAt": 1796687912972,
+      "storyAt": 1796651501000
+    },
+    "938b2aa88876be27": {
+      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+      "postedAt": 1796687990788,
+      "storyAt": 1796632200000
     }
   },
   "topics": [
     {
       "w": [
-        "ai-powered",
-        "cryptography",
-        "mulls",
-        "nsa",
-        "research",
-        "restrictions",
-        "reuters"
+        "attacks",
+        "back",
+        "bitcoin",
+        "blackrock",
+        "fidelity",
+        "plan",
+        "quantum",
+        "shield"
       ],
-      "at": 1796606593406
+      "at": 1796687839418
     },
     {
       "w": [
-        "ai-found",
-        "anthropic",
-        "cryptography",
-        "immediate",
-        "openai",
-        "say",
-        "threat",
-        "weaknesses"
+        "$24m",
+        "bitcoin",
+        "buys",
+        "fear",
+        "louder",
+        "strategy",
+        "threat"
       ],
-      "at": 1796606657165
+      "at": 1796687912972
     },
     {
       "w": [
@@ -858,109 +778,13 @@
         "set",
         "through",
         "tokenisation",
-        "tranform",
+        "transform",
         "wholesale"
       ],
-      "at": 1796638172187
+      "at": 1796687990788
     }
   ],
   "linked": [
-    {
-      "w": [
-        "bitcoin",
-        "crypto",
-        "elon",
-        "future",
-        "good",
-        "immediate",
-        "musk",
-        "risk",
-        "sees"
-      ],
-      "id": 1987,
-      "at": 1796401008539
-    },
-    {
-      "w": [
-        "bitcoin",
-        "core",
-        "developers",
-        "end",
-        "january",
-        "minute",
-        "morning",
-        "promise",
-        "proposals",
-        "quantum"
-      ],
-      "id": 1988,
-      "at": 1796401008539
-    },
-    {
-      "w": [
-        "bitcoin",
-        "costs",
-        "grid",
-        "law",
-        "making",
-        "miners",
-        "own",
-        "pay",
-        "signs",
-        "their",
-        "trump"
-      ],
-      "id": 1989,
-      "at": 1796401008539
-    },
-    {
-      "w": [
-        "$50",
-        "000",
-        "below",
-        "bitcoin",
-        "cleared",
-        "crashes",
-        "fud",
-        "quantum"
-      ],
-      "id": 1990,
-      "at": 1796426673369
-    },
-    {
-      "w": [
-        "$49",
-        "000",
-        "2024",
-        "billion",
-        "bitcoin",
-        "falls",
-        "february",
-        "first",
-        "liquidations",
-        "since",
-        "time",
-        "top"
-      ],
-      "id": 1991,
-      "at": 1796426673369
-    },
-    {
-      "w": [
-        "bitcoin",
-        "breaches",
-        "estimated",
-        "get",
-        "levels",
-        "liquidation",
-        "loan",
-        "media",
-        "rekt",
-        "trump"
-      ],
-      "id": 1992,
-      "at": 1796426673369
-    },
     {
       "w": [
         "betting",
@@ -1169,6 +993,49 @@
       ],
       "id": 2012,
       "at": 1796638121219
+    },
+    {
+      "w": [
+        "attacks",
+        "back",
+        "bitcoin",
+        "blackrock",
+        "fidelity",
+        "plan",
+        "quantum",
+        "shield"
+      ],
+      "id": 2013,
+      "at": 1796687743873
+    },
+    {
+      "w": [
+        "$24m",
+        "bitcoin",
+        "buys",
+        "fear",
+        "louder",
+        "strategy",
+        "threat"
+      ],
+      "id": 2014,
+      "at": 1796687743873
+    },
+    {
+      "w": [
+        "bank",
+        "england",
+        "fca",
+        "markets",
+        "path",
+        "set",
+        "through",
+        "tokenisation",
+        "transform",
+        "wholesale"
+      ],
+      "id": 2015,
+      "at": 1796687743873
     }
   ],
   "cal": {
@@ -1224,42 +1091,6 @@
   "outcomeDigestWeek": "2026-12-06",
   "recentPosts": [
     {
-      "id": 1998,
-      "headline": "Elon Musk-ը AI-ն վտանգ չի համարում BTC-ի համար",
-      "importance": "MEDIUM",
-      "at": 1796479038217
-    },
-    {
-      "id": 1999,
-      "headline": "Twenty One Capital-ը դարձել է BTC ունեցող երկրորդ հանրային ընկերությունը",
-      "importance": "MEDIUM",
-      "at": 1796479038217
-    },
-    {
-      "id": 2000,
-      "headline": "Metaplanet-ը սահմանափակում է դրամապանակների հետևումը և կարող է վաճառել BTC",
-      "importance": "LOW",
-      "at": 1796479038217
-    },
-    {
-      "id": 2001,
-      "headline": "Kraken-ի մայր ընկերություն Payward-ը ստացել է OCC-ի պայմանական հավանությունը",
-      "importance": "LOW",
-      "at": 1796507011036
-    },
-    {
-      "id": 2002,
-      "headline": "FinCEN-ը հետաձգել է MEXC բորսայի փոխանցումների արգելքը ԱՄՆ-ում",
-      "importance": "LOW",
-      "at": 1796507011036
-    },
-    {
-      "id": 2003,
-      "headline": "Anthropic-ի և OpenAI-ի պնդմամբ՝ AI-ի հայտնաբերած խոցելիությունները վտանգավոր չեն",
-      "importance": "LOW",
-      "at": 1796507011036
-    },
-    {
       "id": 2004,
       "headline": "2009 թվականի 50 BTC-ի տեղաշարժը չի վերագրվում Satoshi-ին",
       "importance": "MEDIUM",
@@ -1294,6 +1125,24 @@
       "headline": "FCA-ն և Bank of England-ը կվերափոխեն մեծածախ շուկաները tokenisation-ի միջոցով",
       "importance": "HIGH",
       "at": 1796638121219
+    },
+    {
+      "id": 2013,
+      "headline": "BlackRock-ը և Coinbase-ը կաջակցեն BTC-ի քվանտային պաշտպանության ծրագրին",
+      "importance": "MEDIUM",
+      "at": 1796687743873
+    },
+    {
+      "id": 2014,
+      "headline": "Strategy-ն գնել է 24 մլն դոլարի BTC",
+      "importance": "MEDIUM",
+      "at": 1796687743873
+    },
+    {
+      "id": 2015,
+      "headline": "FCA-ն և Bank of England-ը կձևափոխեն մեծածախ շուկաները tokenisation-ով",
+      "importance": "HIGH",
+      "at": 1796687743873
     }
   ],
   "morningDay": "2026-12-07",
