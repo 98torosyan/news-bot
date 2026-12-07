@@ -1,56 +1,6 @@
 {
-  "updatedAt": "2026-12-06T19:31:14.295Z",
+  "updatedAt": "2026-12-07T01:24:17.166Z",
   "posted": {
-    "000c779abcda21bb": {
-      "title": "Spain moves to grant financial watchdog power to freeze crypto accounts",
-      "postedAt": 1795726171472,
-      "storyAt": 1795717591000
-    },
-    "58eebf8c073d8479": {
-      "title": "Spain moves to grant financial watchdog power to freeze crypto accounts",
-      "postedAt": 1795726171472,
-      "storyAt": 1795717591000
-    },
-    "3148118dbf9110cc": {
-      "title": "Spain moves to grant financial watchdog power to freeze crypto accounts",
-      "postedAt": 1795726171472,
-      "storyAt": 1795717591000
-    },
-    "beae5706fcd56e1a": {
-      "title": "Spain moves to grant financial watchdog power to freeze crypto accounts",
-      "postedAt": 1795726171472,
-      "storyAt": 1795717591000
-    },
-    "a9141422b54df0b9": {
-      "title": "Standard Chartered's Zodia Custody Says Hackers Accessed Client Contact Details",
-      "postedAt": 1795726265335,
-      "storyAt": 1795698799000
-    },
-    "93c5b6b1fb69a215": {
-      "title": "Standard Chartered's Zodia Custody Says Hackers Accessed Client Contact Details",
-      "postedAt": 1795726265335,
-      "storyAt": 1795698799000
-    },
-    "56ea2de0c145ce64": {
-      "title": "Standard Chartered's Zodia Custody Says Hackers Accessed Client Contact Details",
-      "postedAt": 1795726265335,
-      "storyAt": 1795698799000
-    },
-    "67f102c54ba6c07f": {
-      "title": "UK Regulator Cites Binance Hack as It Plans Tougher DeFi Rules Than US and EU: Report",
-      "postedAt": 1795726358739,
-      "storyAt": 1795693823000
-    },
-    "4f74a6988c897392": {
-      "title": "UK Regulator Cites Binance Hack as It Plans Tougher DeFi Rules Than US and EU: Report",
-      "postedAt": 1795726358739,
-      "storyAt": 1795693823000
-    },
-    "902c3d5cea8b0974": {
-      "title": "UK Regulator Cites Binance Hack as It Plans Tougher DeFi Rules Than US and EU: Report",
-      "postedAt": 1795726358739,
-      "storyAt": 1795693823000
-    },
     "cf4b704fca35db25": {
       "title": "New York Wins $1.37B Judgment Against NovaTech Founders Who Fled the US",
       "postedAt": 1795750034975,
@@ -870,6 +820,26 @@
       "title": "Here’s what happened in crypto today",
       "postedAt": 1796585474294,
       "storyAt": 1796566800000
+    },
+    "db0167570038346e": {
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "postedAt": 1796606593406,
+      "storyAt": 1796605020000
+    },
+    "1f5318bce2be0262": {
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "postedAt": 1796606593406,
+      "storyAt": 1796605020000
+    },
+    "b1ec905f594d41e5": {
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "postedAt": 1796606657165,
+      "storyAt": 1796557078000
+    },
+    "f5e08067dda02c5b": {
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "postedAt": 1796606657165,
+      "storyAt": 1796557078000
     }
   },
   "topics": [
@@ -895,6 +865,31 @@
         "today"
       ],
       "at": 1796585474294
+    },
+    {
+      "w": [
+        "ai-powered",
+        "cryptography",
+        "mulls",
+        "nsa",
+        "research",
+        "restrictions",
+        "reuters"
+      ],
+      "at": 1796606593406
+    },
+    {
+      "w": [
+        "ai-found",
+        "anthropic",
+        "cryptography",
+        "immediate",
+        "openai",
+        "say",
+        "threat",
+        "weaknesses"
+      ],
+      "at": 1796606657165
     }
   ],
   "linked": [
@@ -1209,6 +1204,33 @@
       ],
       "id": 2009,
       "at": 1796585158022
+    },
+    {
+      "w": [
+        "ai-powered",
+        "cryptography",
+        "mulls",
+        "nsa",
+        "research",
+        "restrictions",
+        "reuters"
+      ],
+      "id": 2010,
+      "at": 1796606544156
+    },
+    {
+      "w": [
+        "ai-found",
+        "anthropic",
+        "cryptography",
+        "immediate",
+        "openai",
+        "say",
+        "threat",
+        "weaknesses"
+      ],
+      "id": 2011,
+      "at": 1796606544156
     }
   ],
   "cal": {
@@ -1263,24 +1285,6 @@
   ],
   "outcomeDigestWeek": "2026-12-06",
   "recentPosts": [
-    {
-      "id": 1990,
-      "headline": "Strategy-ի և Strive-ի բաժնետոմսերը կրկին նվազել են",
-      "importance": "HIGH",
-      "at": 1796426673369
-    },
-    {
-      "id": 1991,
-      "headline": "BTC-ի գինը նվազել է 50,000 դոլարից ցածր",
-      "importance": "MEDIUM",
-      "at": 1796426673369
-    },
-    {
-      "id": 1992,
-      "headline": "Trump Media-ի վարկը հայտնվել է լիկվիդացիայի ռիսկի տակ",
-      "importance": "LOW",
-      "at": 1796426673369
-    },
     {
       "id": 1993,
       "headline": "USDC-ի շրջանառությունը աճեց 24 ժամում",
@@ -1358,6 +1362,18 @@
       "headline": "Binance-ը պատրաստվում է կրիպտոարժույթները տեղափոխել նոր դրամապանակներ",
       "importance": "LOW",
       "at": 1796585158022
+    },
+    {
+      "id": 2010,
+      "headline": "NSA-ն սահմանափակում է AI-ով աշխատող կրիպտոգրաֆիայի հետազոտությունները",
+      "importance": "LOW",
+      "at": 1796606544156
+    },
+    {
+      "id": 2011,
+      "headline": "Anthropic-ը և OpenAI-ը AI-ի գտած խոցելիությունները «անմիջական սպառնալիք» չեն համարում",
+      "importance": "LOW",
+      "at": 1796606544156
     }
   ],
   "morningDay": "2026-12-06",
