@@ -1,71 +1,6 @@
 {
-  "updatedAt": "2026-12-08T09:33:54.790Z",
+  "updatedAt": "2026-12-08T21:44:22.327Z",
   "posted": {
-    "112e5a663edb35e8": {
-      "title": "China sets March 2027 rollout for blockchain identity regulations",
-      "postedAt": 1795869536545,
-      "storyAt": 1795801043000
-    },
-    "a59d61c549d05ade": {
-      "title": "China sets March 2027 rollout for blockchain identity regulations",
-      "postedAt": 1795869536545,
-      "storyAt": 1795801043000
-    },
-    "cadd4d48758404e3": {
-      "title": "China sets March 2027 rollout for blockchain identity regulations",
-      "postedAt": 1795869536545,
-      "storyAt": 1795801043000
-    },
-    "b9a940811187f5d9": {
-      "title": "Bitcoin falls below $60,000 after Nvidia chips found in China",
-      "postedAt": 1795869619022,
-      "storyAt": 1795804569000
-    },
-    "d948cce38f0d44ba": {
-      "title": "Bitcoin falls below $60,000 after Nvidia chips found in China",
-      "postedAt": 1795869619022,
-      "storyAt": 1795804569000
-    },
-    "c22b77b7498de5ac": {
-      "title": "Bitcoin falls below $60,000 after Nvidia chips found in China",
-      "postedAt": 1795869619022,
-      "storyAt": 1795804569000
-    },
-    "1bd400d8556264ec": {
-      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-      "postedAt": 1795898572938,
-      "storyAt": 1795858371000
-    },
-    "02af30be1e2e3466": {
-      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-      "postedAt": 1795898572938,
-      "storyAt": 1795858371000
-    },
-    "98fbd4397949a4ee": {
-      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-      "postedAt": 1795898572938,
-      "storyAt": 1795858371000
-    },
-    "69eae344a19cc2ba": {
-      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-      "postedAt": 1795898572938,
-      "storyAt": 1795858371000
-    },
-    "39650da027112125": {
-      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-      "postedAt": 1795898655178,
-      "storyAt": 1795872480000
-    },
-    "4cf462fca0e9459d": {
-      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-      "postedAt": 1795898655178,
-      "storyAt": 1795872480000
-    },
-    "08186aa42ab4815d": {
-      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-      "postedAt": 1795898655178,
-      "storyAt": 1795872480000
-    },
     "2e754db62122cc43": {
       "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
       "postedAt": 1795945507579,
@@ -770,139 +705,97 @@
       "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
       "postedAt": 1796722434789,
       "storyAt": 1796715505000
+    },
+    "c062708e8c130822": {
+      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+      "postedAt": 1796766103808,
+      "storyAt": 1796738793000
+    },
+    "f6f914a859bffbe6": {
+      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+      "postedAt": 1796766103808,
+      "storyAt": 1796738793000
+    },
+    "ff3b1394bc29f547": {
+      "title": "EU proposes KuCoin transaction ban amid Russia sanctions, report",
+      "postedAt": 1796766178954,
+      "storyAt": 1796737394000
+    },
+    "fcef244b62a2e76b": {
+      "title": "EU proposes KuCoin transaction ban amid Russia sanctions, report",
+      "postedAt": 1796766178954,
+      "storyAt": 1796737394000
+    },
+    "0c5d311705757a7e": {
+      "title": "EU proposes KuCoin transaction ban amid Russia sanctions, report",
+      "postedAt": 1796766178954,
+      "storyAt": 1796737394000
+    },
+    "a2e00f2b30f1f3bc": {
+      "title": "EU proposes KuCoin transaction ban amid Russia sanctions, report",
+      "postedAt": 1796766178954,
+      "storyAt": 1796737394000
+    },
+    "cca13ad67477629b": {
+      "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+      "postedAt": 1796766262325,
+      "storyAt": 1796758692000
+    },
+    "9440e7c8278d5b6e": {
+      "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+      "postedAt": 1796766262325,
+      "storyAt": 1796758692000
+    },
+    "21a6f839de650819": {
+      "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+      "postedAt": 1796766262325,
+      "storyAt": 1796758692000
     }
   },
   "topics": [
     {
       "w": [
-        "attacks",
-        "back",
-        "bitcoin",
-        "blackrock",
-        "fidelity",
-        "plan",
-        "quantum",
-        "shield"
-      ],
-      "at": 1796687839418
-    },
-    {
-      "w": [
-        "$24m",
-        "bitcoin",
-        "buys",
-        "fear",
-        "louder",
-        "strategy",
-        "threat"
-      ],
-      "at": 1796687912972
-    },
-    {
-      "w": [
-        "bank",
-        "england",
-        "fca",
-        "markets",
-        "path",
-        "set",
-        "through",
-        "tokenisation",
-        "transform",
-        "wholesale"
-      ],
-      "at": 1796687990788
-    },
-    {
-      "w": [
-        "analyst",
-        "called",
-        "lining",
-        "merger",
-        "off",
+        "bring",
+        "broker-dealer",
+        "crypto",
         "one",
-        "sees",
-        "silver",
-        "slides",
-        "spacex",
-        "stock",
-        "talks",
-        "tesla",
-        "x2018",
-        "x2019"
+        "overhaul",
+        "proposes",
+        "roof",
+        "sec",
+        "securities"
       ],
-      "at": 1796722309439
+      "at": 1796766103808
     },
     {
       "w": [
-        "bitcoin",
-        "break",
-        "can",
-        "computers",
-        "cryptography",
-        "quantum",
-        "without"
+        "ban",
+        "kucoin",
+        "proposes",
+        "report",
+        "russia",
+        "sanctions",
+        "transaction"
       ],
-      "at": 1796722406527
+      "at": 1796766178954
     },
     {
       "w": [
-        "$879",
-        "analysts",
-        "bitcoin",
-        "btc",
-        "million",
-        "miner",
-        "moves",
-        "onchain",
-        "pauses"
+        "401",
+        "clears",
+        "concerns",
+        "crypto",
+        "department",
+        "despite",
+        "labor",
+        "path",
+        "regulatory",
+        "volatility"
       ],
-      "at": 1796722434789
+      "at": 1796766262325
     }
   ],
   "linked": [
-    {
-      "w": [
-        "bitcoin",
-        "crash",
-        "elon",
-        "message",
-        "musk",
-        "price"
-      ],
-      "id": 1998,
-      "at": 1796479038217
-    },
-    {
-      "w": [
-        "$5m",
-        "bitcoin",
-        "buy",
-        "capital",
-        "claims",
-        "one",
-        "spot",
-        "twenty"
-      ],
-      "id": 1999,
-      "at": 1796479038217
-    },
-    {
-      "w": [
-        "bitcoin",
-        "investors",
-        "just",
-        "letting",
-        "metaplanet",
-        "sell",
-        "stops",
-        "thousands",
-        "track",
-        "wallets"
-      ],
-      "id": 2000,
-      "at": 1796479038217
-    },
     {
       "w": [
         "approval",
@@ -1123,6 +1016,50 @@
       ],
       "id": 2018,
       "at": 1796722235258
+    },
+    {
+      "w": [
+        "bring",
+        "broker-dealer",
+        "crypto",
+        "one",
+        "overhaul",
+        "proposes",
+        "roof",
+        "sec",
+        "securities"
+      ],
+      "id": 2020,
+      "at": 1796766003766
+    },
+    {
+      "w": [
+        "ban",
+        "kucoin",
+        "proposes",
+        "report",
+        "russia",
+        "sanctions",
+        "transaction"
+      ],
+      "id": 2021,
+      "at": 1796766003766
+    },
+    {
+      "w": [
+        "401",
+        "clears",
+        "concerns",
+        "crypto",
+        "department",
+        "despite",
+        "labor",
+        "path",
+        "regulatory",
+        "volatility"
+      ],
+      "id": 2022,
+      "at": 1796766003766
     }
   ],
   "cal": {
@@ -1142,9 +1079,15 @@
       "jobless@2026-12-03:d1": 1796298685792,
       "expiry-weekly@2026-12-04:d1": 1796369283311,
       "nfp@2026-12-04:d1": 1796369283311,
-      "cot@2026-12-04:d1": 1796401008539
+      "cot@2026-12-04:d1": 1796401008539,
+      "fomc@2026-12-09:d1": 1796766003766
     },
-    "posts": {},
+    "posts": {
+      "fomc@2026-12-09": {
+        "messageId": 2019,
+        "at": 1796766003766
+      }
+    },
     "digestWeek": "2026-12-06",
     "expiryAt": 1796298685792
   },
@@ -1177,18 +1120,6 @@
   ],
   "outcomeDigestWeek": "2026-12-06",
   "recentPosts": [
-    {
-      "id": 2008,
-      "headline": "Ethereum Foundation-ը հորդորում է Tornado Cash-ից հանել 490 մլն դոլար",
-      "importance": "MEDIUM",
-      "at": 1796585158022
-    },
-    {
-      "id": 2009,
-      "headline": "Binance-ը պատրաստվում է կրիպտոարժույթները տեղափոխել նոր դրամապանակներ",
-      "importance": "LOW",
-      "at": 1796585158022
-    },
     {
       "id": 2010,
       "headline": "NSA-ն սահմանափակում է AI-ով աշխատող կրիպտոգրաֆիայի հետազոտությունները",
@@ -1242,6 +1173,24 @@
       "headline": "BTC-ի վաղ մայները տեղաշարժել է 714 միլիոն դոլար",
       "importance": "LOW",
       "at": 1796722235258
+    },
+    {
+      "id": 2020,
+      "headline": "SEC-ն առաջարկում է կանոններ կրիպտո ակտիվներով բրոքերների համար",
+      "importance": "HIGH",
+      "at": 1796766003766
+    },
+    {
+      "id": 2021,
+      "headline": "EU-ն առաջարկում է արգելել KuCoin-ի գործարքները Ռուսաստանի պատժամիջոցների ֆոնին",
+      "importance": "MEDIUM",
+      "at": 1796766003766
+    },
+    {
+      "id": 2022,
+      "headline": "401(k) հաշիվներով Bitcoin-ում ներդրումներ անելու կարգը վերջնականացվել է",
+      "importance": "MEDIUM",
+      "at": 1796766003766
     }
   ],
   "morningDay": "2026-12-08",
