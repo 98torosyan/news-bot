@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-07T23:59:50.789Z",
+  "updatedAt": "2026-12-08T09:33:54.790Z",
   "posted": {
-    "1bb641347ce993bc": {
-      "title": "New York AG secures $1.37B court judgment against NovaTech founders",
-      "postedAt": 1795837279455,
-      "storyAt": 1795763984000
-    },
-    "24a766b96fb3170f": {
-      "title": "New York AG secures $1.37B court judgment against NovaTech founders",
-      "postedAt": 1795837279455,
-      "storyAt": 1795763984000
-    },
     "112e5a663edb35e8": {
       "title": "China sets March 2027 rollout for blockchain identity regulations",
       "postedAt": 1795869536545,
@@ -740,6 +730,46 @@
       "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
       "postedAt": 1796687990788,
       "storyAt": 1796632200000
+    },
+    "9661486a65e4156f": {
+      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+      "postedAt": 1796722309439,
+      "storyAt": 1796663855000
+    },
+    "3323cfb496f8a163": {
+      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+      "postedAt": 1796722309439,
+      "storyAt": 1796663855000
+    },
+    "ce4cbe26735f7fbb": {
+      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+      "postedAt": 1796722309439,
+      "storyAt": 1796663855000
+    },
+    "e2f38d7e95c023f8": {
+      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+      "postedAt": 1796722406527,
+      "storyAt": 1796709430000
+    },
+    "cbaff062a64d5fa8": {
+      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+      "postedAt": 1796722406527,
+      "storyAt": 1796709430000
+    },
+    "f3bdab7ec16f3036": {
+      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+      "postedAt": 1796722406527,
+      "storyAt": 1796709430000
+    },
+    "9e435da084693243": {
+      "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+      "postedAt": 1796722434789,
+      "storyAt": 1796715505000
+    },
+    "3835b6bc685d2606": {
+      "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+      "postedAt": 1796722434789,
+      "storyAt": 1796715505000
     }
   },
   "topics": [
@@ -782,47 +812,55 @@
         "wholesale"
       ],
       "at": 1796687990788
+    },
+    {
+      "w": [
+        "analyst",
+        "called",
+        "lining",
+        "merger",
+        "off",
+        "one",
+        "sees",
+        "silver",
+        "slides",
+        "spacex",
+        "stock",
+        "talks",
+        "tesla",
+        "x2018",
+        "x2019"
+      ],
+      "at": 1796722309439
+    },
+    {
+      "w": [
+        "bitcoin",
+        "break",
+        "can",
+        "computers",
+        "cryptography",
+        "quantum",
+        "without"
+      ],
+      "at": 1796722406527
+    },
+    {
+      "w": [
+        "$879",
+        "analysts",
+        "bitcoin",
+        "btc",
+        "million",
+        "miner",
+        "moves",
+        "onchain",
+        "pauses"
+      ],
+      "at": 1796722434789
     }
   ],
   "linked": [
-    {
-      "w": [
-        "betting",
-        "cftc",
-        "contracts",
-        "draws",
-        "line",
-        "prediction-market",
-        "rule",
-        "sports"
-      ],
-      "id": 1994,
-      "at": 1796445298751
-    },
-    {
-      "w": [
-        "cftc",
-        "markets",
-        "prediction",
-        "public-interest",
-        "sets",
-        "test"
-      ],
-      "id": 1995,
-      "at": 1796445298751
-    },
-    {
-      "w": [
-        "all",
-        "china",
-        "huang",
-        "jensen",
-        "lied",
-        "times"
-      ],
-      "id": 1996,
-      "at": 1796445298751
-    },
     {
       "w": [
         "bitcoin",
@@ -1036,6 +1074,55 @@
       ],
       "id": 2015,
       "at": 1796687743873
+    },
+    {
+      "w": [
+        "analyst",
+        "called",
+        "lining",
+        "merger",
+        "off",
+        "one",
+        "sees",
+        "silver",
+        "slides",
+        "spacex",
+        "stock",
+        "talks",
+        "tesla",
+        "x2018",
+        "x2019"
+      ],
+      "id": 2016,
+      "at": 1796722235258
+    },
+    {
+      "w": [
+        "bitcoin",
+        "break",
+        "can",
+        "computers",
+        "cryptography",
+        "quantum",
+        "without"
+      ],
+      "id": 2017,
+      "at": 1796722235258
+    },
+    {
+      "w": [
+        "$879",
+        "analysts",
+        "bitcoin",
+        "btc",
+        "million",
+        "miner",
+        "moves",
+        "onchain",
+        "pauses"
+      ],
+      "id": 2018,
+      "at": 1796722235258
     }
   ],
   "cal": {
@@ -1091,12 +1178,6 @@
   "outcomeDigestWeek": "2026-12-06",
   "recentPosts": [
     {
-      "id": 2004,
-      "headline": "2009 թվականի 50 BTC-ի տեղաշարժը չի վերագրվում Satoshi-ին",
-      "importance": "MEDIUM",
-      "at": 1796525684482
-    },
-    {
       "id": 2008,
       "headline": "Ethereum Foundation-ը հորդորում է Tornado Cash-ից հանել 490 մլն դոլար",
       "importance": "MEDIUM",
@@ -1143,9 +1224,27 @@
       "headline": "FCA-ն և Bank of England-ը կձևափոխեն մեծածախ շուկաները tokenisation-ով",
       "importance": "HIGH",
       "at": 1796687743873
+    },
+    {
+      "id": 2016,
+      "headline": "Tesla-ի բաժնետոմսերը նվազել են SpaceX-ի հետ միաձուլման բանակցությունների չեղարկումից",
+      "importance": "MEDIUM",
+      "at": 1796722235258
+    },
+    {
+      "id": 2017,
+      "headline": "AI-ն Bitcoin-ի ծածկագրման ալգորիթմներում մաթեմատիկական թուլություն է հայտնաբերել",
+      "importance": "MEDIUM",
+      "at": 1796722235258
+    },
+    {
+      "id": 2018,
+      "headline": "BTC-ի վաղ մայները տեղաշարժել է 714 միլիոն դոլար",
+      "importance": "LOW",
+      "at": 1796722235258
     }
   ],
-  "morningDay": "2026-12-07",
+  "morningDay": "2026-12-08",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348,
