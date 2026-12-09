@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-09T06:22:32.680Z",
+  "updatedAt": "2026-12-09T21:33:19.173Z",
   "posted": {
-    "2e754db62122cc43": {
-      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-      "postedAt": 1795945507579,
-      "storyAt": 1795885262000
-    },
-    "e252a6c268af82a6": {
-      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-      "postedAt": 1795945507579,
-      "storyAt": 1795885262000
-    },
-    "6a60a9f0f25f685c": {
-      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-      "postedAt": 1795945507579,
-      "storyAt": 1795885262000
-    },
     "da69e73d942641b5": {
       "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
       "postedAt": 1796030439073,
@@ -790,120 +775,74 @@
       "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
       "postedAt": 1796797352679,
       "storyAt": 1796725912000
+    },
+    "650a9a0a324affa7": {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "postedAt": 1796851855349,
+      "storyAt": 1796842800000
+    },
+    "6d3cb32b003ef3ac": {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "postedAt": 1796851855349,
+      "storyAt": 1796842800000
+    },
+    "a28b7c4b6e136f4a": {
+      "title": "Federal Reserve issues FOMC statement",
+      "postedAt": 1796851899341,
+      "storyAt": 1796842800000
+    },
+    "1e1bb2987f589ea2": {
+      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "postedAt": 1796851999172,
+      "storyAt": 1796849164000
+    },
+    "ae5659cefcbbe4c9": {
+      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "postedAt": 1796851999172,
+      "storyAt": 1796849164000
+    },
+    "6e31f6651747c2f0": {
+      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "postedAt": 1796851999172,
+      "storyAt": 1796849164000
+    },
+    "a6759709564cd603": {
+      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "postedAt": 1796851999172,
+      "storyAt": 1796849164000
     }
   },
   "topics": [
     {
       "w": [
-        "bring",
-        "broker-dealer",
-        "crypto",
-        "one",
-        "overhaul",
-        "proposes",
-        "roof",
-        "sec",
-        "securities"
+        "2026",
+        "december",
+        "dot",
+        "economic",
+        "fomc",
+        "plot",
+        "projections"
       ],
-      "at": 1796766103808
+      "at": 1796851855349
     },
     {
       "w": [
-        "ban",
-        "kucoin",
-        "proposes",
-        "report",
-        "russia",
-        "sanctions",
-        "transaction"
+        "2027",
+        "early",
+        "enters",
+        "ethereum",
+        "eyes",
+        "foundation",
+        "mode",
+        "quantum",
+        "threat",
+        "upgrade",
+        "war"
       ],
-      "at": 1796766178954
-    },
-    {
-      "w": [
-        "401",
-        "clears",
-        "concerns",
-        "crypto",
-        "department",
-        "despite",
-        "labor",
-        "path",
-        "regulatory",
-        "volatility"
-      ],
-      "at": 1796766262325
-    },
-    {
-      "w": [
-        "clients",
-        "crypto",
-        "etp",
-        "galaxy",
-        "move",
-        "shares",
-        "spot",
-        "taps",
-        "ubs",
-        "wealth"
-      ],
-      "at": 1796797163559
-    },
-    {
-      "w": [
-        "$340",
-        "back",
-        "bitcoin",
-        "boost",
-        "etfs",
-        "fidelity",
-        "green",
-        "million"
-      ],
-      "at": 1796797276563
-    },
-    {
-      "w": [
-        "$175",
-        "bitcoin",
-        "digital",
-        "entire",
-        "expansion",
-        "fund",
-        "ionic",
-        "million",
-        "sells",
-        "treasury"
-      ],
-      "at": 1796797352679
+      "at": 1796851999172
     }
   ],
   "linked": [
-    {
-      "w": [
-        "cash",
-        "ethereum",
-        "funds",
-        "researcher",
-        "top",
-        "tornado",
-        "urges",
-        "users",
-        "withdraw"
-      ],
-      "id": 2008,
-      "at": 1796585158022
-    },
-    {
-      "w": [
-        "crypto",
-        "happened",
-        "here",
-        "today"
-      ],
-      "id": 2009,
-      "at": 1796585158022
-    },
     {
       "w": [
         "ai-powered",
@@ -1128,6 +1067,36 @@
       ],
       "id": 2026,
       "at": 1796797123018
+    },
+    {
+      "w": [
+        "2026",
+        "december",
+        "dot",
+        "economic",
+        "fomc",
+        "plot",
+        "projections"
+      ],
+      "id": 2029,
+      "at": 1796851747179
+    },
+    {
+      "w": [
+        "2027",
+        "early",
+        "enters",
+        "ethereum",
+        "eyes",
+        "foundation",
+        "mode",
+        "quantum",
+        "threat",
+        "upgrade",
+        "war"
+      ],
+      "id": 2030,
+      "at": 1796851747179
     }
   ],
   "cal": {
@@ -1148,12 +1117,22 @@
       "expiry-weekly@2026-12-04:d1": 1796369283311,
       "nfp@2026-12-04:d1": 1796369283311,
       "cot@2026-12-04:d1": 1796401008539,
-      "fomc@2026-12-09:d1": 1796766003766
+      "fomc@2026-12-09:d1": 1796766003766,
+      "cpi@2026-12-10:d1": 1796851747179,
+      "jobless@2026-12-10:d1": 1796851747179
     },
     "posts": {
       "fomc@2026-12-09": {
         "messageId": 2019,
         "at": 1796766003766
+      },
+      "cpi@2026-12-10": {
+        "messageId": 2027,
+        "at": 1796851747179
+      },
+      "jobless@2026-12-10": {
+        "messageId": 2028,
+        "at": 1796851747179
       }
     },
     "digestWeek": "2026-12-06",
@@ -1180,12 +1159,6 @@
   ],
   "outcomeDigestWeek": "2026-12-06",
   "recentPosts": [
-    {
-      "id": 2012,
-      "headline": "FCA-ն և Bank of England-ը կվերափոխեն մեծածախ շուկաները tokenisation-ի միջոցով",
-      "importance": "HIGH",
-      "at": 1796638121219
-    },
     {
       "id": 2013,
       "headline": "BlackRock-ը և Coinbase-ը կաջակցեն BTC-ի քվանտային պաշտպանության ծրագրին",
@@ -1257,6 +1230,18 @@
       "headline": "Ionic Digital-ը վաճառել է ողջ BTC-ն 175 միլիոն դոլարով",
       "importance": "LOW",
       "at": 1796797123018
+    },
+    {
+      "id": 2029,
+      "headline": "FED-ը բարձրացրեց տոկոսադրույքը և վերանայեց 2027 թվականի կանխատեսումները",
+      "importance": "HIGH",
+      "at": 1796851747179
+    },
+    {
+      "id": 2030,
+      "headline": "Ethereum Foundation-ը արագացնում է քվանտային պաշտպանությամբ Hegotá թարմացումը",
+      "importance": "MEDIUM",
+      "at": 1796851747179
     }
   ],
   "morningDay": "2026-12-09",
