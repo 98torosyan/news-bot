@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:44:22.327Z",
+  "updatedAt": "2026-12-09T06:22:32.680Z",
   "posted": {
     "2e754db62122cc43": {
       "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
@@ -750,6 +750,46 @@
       "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
       "postedAt": 1796766262325,
       "storyAt": 1796758692000
+    },
+    "63ed671ab5d448f2": {
+      "title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
+      "postedAt": 1796797163559,
+      "storyAt": 1796740274000
+    },
+    "19f2515925d93e19": {
+      "title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
+      "postedAt": 1796797163559,
+      "storyAt": 1796740274000
+    },
+    "c3ebb210c8fd2c1f": {
+      "title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
+      "postedAt": 1796797163559,
+      "storyAt": 1796740274000
+    },
+    "476ca442a97ed377": {
+      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+      "postedAt": 1796797276563,
+      "storyAt": 1796718717000
+    },
+    "ad0cc02c96659407": {
+      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+      "postedAt": 1796797276563,
+      "storyAt": 1796718717000
+    },
+    "1e751f030255104e": {
+      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+      "postedAt": 1796797276563,
+      "storyAt": 1796718717000
+    },
+    "b83f989a6299b1f1": {
+      "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+      "postedAt": 1796797352679,
+      "storyAt": 1796725912000
+    },
+    "7e5bf50008daeef2": {
+      "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+      "postedAt": 1796797352679,
+      "storyAt": 1796725912000
     }
   },
   "topics": [
@@ -793,70 +833,52 @@
         "volatility"
       ],
       "at": 1796766262325
+    },
+    {
+      "w": [
+        "clients",
+        "crypto",
+        "etp",
+        "galaxy",
+        "move",
+        "shares",
+        "spot",
+        "taps",
+        "ubs",
+        "wealth"
+      ],
+      "at": 1796797163559
+    },
+    {
+      "w": [
+        "$340",
+        "back",
+        "bitcoin",
+        "boost",
+        "etfs",
+        "fidelity",
+        "green",
+        "million"
+      ],
+      "at": 1796797276563
+    },
+    {
+      "w": [
+        "$175",
+        "bitcoin",
+        "digital",
+        "entire",
+        "expansion",
+        "fund",
+        "ionic",
+        "million",
+        "sells",
+        "treasury"
+      ],
+      "at": 1796797352679
     }
   ],
   "linked": [
-    {
-      "w": [
-        "approval",
-        "bank",
-        "conditional",
-        "kraken",
-        "national",
-        "occ",
-        "parent",
-        "payward",
-        "trust",
-        "wins"
-      ],
-      "id": 2001,
-      "at": 1796507011036
-    },
-    {
-      "w": [
-        "ban",
-        "concerns",
-        "crypto",
-        "delays",
-        "exchange",
-        "fincen",
-        "laundering",
-        "mexc",
-        "money",
-        "transfer",
-        "u.s"
-      ],
-      "id": 2002,
-      "at": 1796507011036
-    },
-    {
-      "w": [
-        "ai-found",
-        "anthropic",
-        "encryption",
-        "flaws",
-        "immediate",
-        "openai",
-        "pose",
-        "say",
-        "threat"
-      ],
-      "id": 2003,
-      "at": 1796507011036
-    },
-    {
-      "w": [
-        "2009",
-        "bitcoin",
-        "btc",
-        "mined",
-        "moves",
-        "satoshi",
-        "wallet"
-      ],
-      "id": 2004,
-      "at": 1796525684482
-    },
     {
       "w": [
         "cash",
@@ -1060,6 +1082,52 @@
       ],
       "id": 2022,
       "at": 1796766003766
+    },
+    {
+      "w": [
+        "clients",
+        "crypto",
+        "etp",
+        "galaxy",
+        "move",
+        "shares",
+        "spot",
+        "taps",
+        "ubs",
+        "wealth"
+      ],
+      "id": 2024,
+      "at": 1796797123018
+    },
+    {
+      "w": [
+        "$340",
+        "back",
+        "bitcoin",
+        "boost",
+        "etfs",
+        "fidelity",
+        "green",
+        "million"
+      ],
+      "id": 2025,
+      "at": 1796797123018
+    },
+    {
+      "w": [
+        "$175",
+        "bitcoin",
+        "digital",
+        "entire",
+        "expansion",
+        "fund",
+        "ionic",
+        "million",
+        "sells",
+        "treasury"
+      ],
+      "id": 2026,
+      "at": 1796797123018
     }
   ],
   "cal": {
@@ -1095,14 +1163,6 @@
   "outcomeHistory": [
     {
       "symbol": "BTC",
-      "headline": "Bitcoin-ի նոյեմբերյան անկումը վատթարագույնն է 2022 թվականից ի վեր",
-      "pctChange": 3.919006076241556,
-      "postedAt": 1796078869626,
-      "id": 1967,
-      "resolvedAt": 1796124309711
-    },
-    {
-      "symbol": "BTC",
       "headline": "Hut 8-ը վտարման ծանուցում է ներկայացրել American Bitcoin-ին",
       "pctChange": -11.909530963111333,
       "postedAt": 1796202961832,
@@ -1120,18 +1180,6 @@
   ],
   "outcomeDigestWeek": "2026-12-06",
   "recentPosts": [
-    {
-      "id": 2010,
-      "headline": "NSA-ն սահմանափակում է AI-ով աշխատող կրիպտոգրաֆիայի հետազոտությունները",
-      "importance": "LOW",
-      "at": 1796606544156
-    },
-    {
-      "id": 2011,
-      "headline": "Anthropic-ը և OpenAI-ը AI-ի գտած խոցելիությունները «անմիջական սպառնալիք» չեն համարում",
-      "importance": "LOW",
-      "at": 1796606544156
-    },
     {
       "id": 2012,
       "headline": "FCA-ն և Bank of England-ը կվերափոխեն մեծածախ շուկաները tokenisation-ի միջոցով",
@@ -1191,9 +1239,27 @@
       "headline": "401(k) հաշիվներով Bitcoin-ում ներդրումներ անելու կարգը վերջնականացվել է",
       "importance": "MEDIUM",
       "at": 1796766003766
+    },
+    {
+      "id": 2024,
+      "headline": "UBS-ը Galaxy-ի միջոցով թույլ կտա կրիպտոն փոխարկել spot ETP-ների",
+      "importance": "MEDIUM",
+      "at": 1796797123018
+    },
+    {
+      "id": 2025,
+      "headline": "Fidelity-ի $340 մլն-ի ներհոսքը դուրս բերեց Bitcoin ETF-ները լճացումից",
+      "importance": "MEDIUM",
+      "at": 1796797123018
+    },
+    {
+      "id": 2026,
+      "headline": "Ionic Digital-ը վաճառել է ողջ BTC-ն 175 միլիոն դոլարով",
+      "importance": "LOW",
+      "at": 1796797123018
     }
   ],
-  "morningDay": "2026-12-08",
+  "morningDay": "2026-12-09",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348,
