@@ -1,36 +1,6 @@
 {
-  "updatedAt": "2026-12-09T21:33:19.173Z",
+  "updatedAt": "2026-12-10T09:56:02.416Z",
   "posted": {
-    "da69e73d942641b5": {
-      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
-      "postedAt": 1796030439073,
-      "storyAt": 1796015606000
-    },
-    "e198cbeebb8e3d32": {
-      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
-      "postedAt": 1796030439073,
-      "storyAt": 1796015606000
-    },
-    "e8dae3711f0b57d0": {
-      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
-      "postedAt": 1796030439073,
-      "storyAt": 1796015606000
-    },
-    "a46eacc85cf59042": {
-      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
-      "postedAt": 1796030439073,
-      "storyAt": 1796015606000
-    },
-    "78a23353eec7d847": {
-      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
-      "postedAt": 1796030439073,
-      "storyAt": 1796015606000
-    },
-    "0cb2b49201824fbc": {
-      "title": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
-      "postedAt": 1796030509834,
-      "storyAt": 1796000700000
-    },
     "80722f1565bc805f": {
       "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
       "postedAt": 1796078928698,
@@ -810,66 +780,90 @@
       "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
       "postedAt": 1796851999172,
       "storyAt": 1796849164000
+    },
+    "f267e598dcd807cd": {
+      "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
+      "postedAt": 1796896463396,
+      "storyAt": 1796895433000
+    },
+    "7475ded9f9dab83f": {
+      "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
+      "postedAt": 1796896463396,
+      "storyAt": 1796895433000
+    },
+    "8800b062d3e0167b": {
+      "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
+      "postedAt": 1796896463396,
+      "storyAt": 1796895433000
+    },
+    "5cd3bab08ab0151c": {
+      "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
+      "postedAt": 1796896517834,
+      "storyAt": 1796831812000
+    },
+    "53801d50950cf254": {
+      "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
+      "postedAt": 1796896517834,
+      "storyAt": 1796831812000
+    },
+    "85cc0d97e53af4c3": {
+      "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
+      "postedAt": 1796896517834,
+      "storyAt": 1796831812000
+    },
+    "d9de8d02350a65ed": {
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "postedAt": 1796896562415,
+      "storyAt": 1796837400000
     }
   },
   "topics": [
     {
       "w": [
-        "2026",
-        "december",
-        "dot",
-        "economic",
-        "fomc",
-        "plot",
-        "projections"
+        "bill",
+        "break",
+        "crypto",
+        "family",
+        "funds",
+        "hong",
+        "kong",
+        "offices",
+        "passes",
+        "private",
+        "tax"
       ],
-      "at": 1796851855349
+      "at": 1796896463396
     },
     {
       "w": [
-        "2027",
-        "early",
-        "enters",
-        "ethereum",
-        "eyes",
-        "foundation",
-        "mode",
-        "quantum",
-        "threat",
-        "upgrade",
-        "war"
+        "5-year",
+        "coin",
+        "french",
+        "lawmakers",
+        "mixer",
+        "prison",
+        "privacy",
+        "propose",
+        "terms",
+        "use"
       ],
-      "at": 1796851999172
+      "at": 1796896517834
+    },
+    {
+      "w": [
+        "age",
+        "bank",
+        "cryptography",
+        "elderson",
+        "emerging",
+        "frank",
+        "resilience",
+        "risks"
+      ],
+      "at": 1796896562415
     }
   ],
   "linked": [
-    {
-      "w": [
-        "ai-powered",
-        "cryptography",
-        "mulls",
-        "nsa",
-        "research",
-        "restrictions",
-        "reuters"
-      ],
-      "id": 2010,
-      "at": 1796606544156
-    },
-    {
-      "w": [
-        "ai-found",
-        "anthropic",
-        "cryptography",
-        "immediate",
-        "openai",
-        "say",
-        "threat",
-        "weaknesses"
-      ],
-      "id": 2011,
-      "at": 1796606544156
-    },
     {
       "w": [
         "bank",
@@ -1097,11 +1091,57 @@
       ],
       "id": 2030,
       "at": 1796851747179
+    },
+    {
+      "w": [
+        "bill",
+        "break",
+        "crypto",
+        "family",
+        "funds",
+        "hong",
+        "kong",
+        "offices",
+        "passes",
+        "private",
+        "tax"
+      ],
+      "id": 2031,
+      "at": 1796896416743
+    },
+    {
+      "w": [
+        "5-year",
+        "coin",
+        "french",
+        "lawmakers",
+        "mixer",
+        "prison",
+        "privacy",
+        "propose",
+        "terms",
+        "use"
+      ],
+      "id": 2032,
+      "at": 1796896416743
+    },
+    {
+      "w": [
+        "age",
+        "bank",
+        "cryptography",
+        "elderson",
+        "emerging",
+        "frank",
+        "resilience",
+        "risks"
+      ],
+      "id": 2033,
+      "at": 1796896416743
     }
   ],
   "cal": {
     "warned": {
-      "cpi@2026-11-10:d1": 1794264583685,
       "cpi@2026-11-10:soon": 1794315176284,
       "jobless@2026-11-12:d1": 1794435027668,
       "h41@2026-11-12:d1": 1794511464526,
@@ -1142,14 +1182,6 @@
   "outcomeHistory": [
     {
       "symbol": "BTC",
-      "headline": "Hut 8-ը վտարման ծանուցում է ներկայացրել American Bitcoin-ին",
-      "pctChange": -11.909530963111333,
-      "postedAt": 1796202961832,
-      "id": 1974,
-      "resolvedAt": 1796298685792
-    },
-    {
-      "symbol": "BTC",
       "headline": "Strategy-ի և Strive-ի բաժնետոմսերը կրկին նվազել են",
       "pctChange": -5.84885434811738,
       "postedAt": 1796426673369,
@@ -1159,42 +1191,6 @@
   ],
   "outcomeDigestWeek": "2026-12-06",
   "recentPosts": [
-    {
-      "id": 2013,
-      "headline": "BlackRock-ը և Coinbase-ը կաջակցեն BTC-ի քվանտային պաշտպանության ծրագրին",
-      "importance": "MEDIUM",
-      "at": 1796687743873
-    },
-    {
-      "id": 2014,
-      "headline": "Strategy-ն գնել է 24 մլն դոլարի BTC",
-      "importance": "MEDIUM",
-      "at": 1796687743873
-    },
-    {
-      "id": 2015,
-      "headline": "FCA-ն և Bank of England-ը կձևափոխեն մեծածախ շուկաները tokenisation-ով",
-      "importance": "HIGH",
-      "at": 1796687743873
-    },
-    {
-      "id": 2016,
-      "headline": "Tesla-ի բաժնետոմսերը նվազել են SpaceX-ի հետ միաձուլման բանակցությունների չեղարկումից",
-      "importance": "MEDIUM",
-      "at": 1796722235258
-    },
-    {
-      "id": 2017,
-      "headline": "AI-ն Bitcoin-ի ծածկագրման ալգորիթմներում մաթեմատիկական թուլություն է հայտնաբերել",
-      "importance": "MEDIUM",
-      "at": 1796722235258
-    },
-    {
-      "id": 2018,
-      "headline": "BTC-ի վաղ մայները տեղաշարժել է 714 միլիոն դոլար",
-      "importance": "LOW",
-      "at": 1796722235258
-    },
     {
       "id": 2020,
       "headline": "SEC-ն առաջարկում է կանոններ կրիպտո ակտիվներով բրոքերների համար",
@@ -1242,9 +1238,27 @@
       "headline": "Ethereum Foundation-ը արագացնում է քվանտային պաշտպանությամբ Hegotá թարմացումը",
       "importance": "MEDIUM",
       "at": 1796851747179
+    },
+    {
+      "id": 2031,
+      "headline": "Hong Kong-ը հաստատել է կրիպտո հարկային արտոնությունների օրինագիծը",
+      "importance": "MEDIUM",
+      "at": 1796896416743
+    },
+    {
+      "id": 2032,
+      "headline": "Ֆրանսիայում առաջարկում են բանտարկություն Mixer-ների և privacy coin-ների համար",
+      "importance": "MEDIUM",
+      "at": 1796896416743
+    },
+    {
+      "id": 2033,
+      "headline": "Frank Elderson-ը՝ բանկերի դիմակայունության և AI-ի ռիսկերի մասին",
+      "importance": "HIGH",
+      "at": 1796896416743
     }
   ],
-  "morningDay": "2026-12-09",
+  "morningDay": "2026-12-10",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348,
