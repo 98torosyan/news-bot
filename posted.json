@@ -1,56 +1,6 @@
 {
-  "updatedAt": "2026-12-11T03:01:42.482Z",
+  "updatedAt": "2026-12-11T19:14:01.688Z",
   "posted": {
-    "f92b9c822cf2d54f": {
-      "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
-      "postedAt": 1796124359640,
-      "storyAt": 1796113507000
-    },
-    "b3d669561ef8fcbb": {
-      "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
-      "postedAt": 1796124359640,
-      "storyAt": 1796113507000
-    },
-    "2076120e3584d73b": {
-      "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
-      "postedAt": 1796124359640,
-      "storyAt": 1796113507000
-    },
-    "98d4d9947d5e1cbb": {
-      "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
-      "postedAt": 1796124359640,
-      "storyAt": 1796113507000
-    },
-    "795e7cc56af0ebcd": {
-      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-      "postedAt": 1796124400061,
-      "storyAt": 1796114980000
-    },
-    "c44267bae1500dac": {
-      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-      "postedAt": 1796124400061,
-      "storyAt": 1796114980000
-    },
-    "65a9b5b8885f470d": {
-      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-      "postedAt": 1796124400061,
-      "storyAt": 1796114980000
-    },
-    "8ef3d43ea994751b": {
-      "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
-      "postedAt": 1796124434569,
-      "storyAt": 1796057232000
-    },
-    "13ba8cf3b78055d6": {
-      "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
-      "postedAt": 1796124434569,
-      "storyAt": 1796057232000
-    },
-    "40223aae082768d1": {
-      "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
-      "postedAt": 1796124434570,
-      "storyAt": 1796057232000
-    },
     "c5455b5b329b8ed5": {
       "title": "Hut 8 serves 'removal notice' to Trump-linked American Bitcoin",
       "postedAt": 1796203036501,
@@ -790,92 +740,147 @@
       "title": "How is crypto’s post-quantum prepping going?",
       "postedAt": 1796958102481,
       "storyAt": 1796911927000
+    },
+    "c911118fac0ec930": {
+      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "postedAt": 1797016348750,
+      "storyAt": 1796994897000
+    },
+    "a24334e10de8aec3": {
+      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "postedAt": 1797016348750,
+      "storyAt": 1796994897000
+    },
+    "b5c40d9f0005cf9c": {
+      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "postedAt": 1797016348750,
+      "storyAt": 1796994897000
+    },
+    "7266b061b4c4a061": {
+      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "postedAt": 1797016348750,
+      "storyAt": 1796994897000
+    },
+    "30c9e24a5a69095f": {
+      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "postedAt": 1797016348750,
+      "storyAt": 1796994897000
+    },
+    "963d96ac48a55e37": {
+      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "postedAt": 1797016348750,
+      "storyAt": 1796994897000
+    },
+    "ae661cabd8af5ab4": {
+      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "postedAt": 1797016348750,
+      "storyAt": 1796994897000
+    },
+    "df110f830c445e47": {
+      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "postedAt": 1797016348750,
+      "storyAt": 1796994897000
+    },
+    "600e429b6f68b839": {
+      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+      "postedAt": 1797016408585,
+      "storyAt": 1797011482000
+    },
+    "6685384c44ef6401": {
+      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+      "postedAt": 1797016408585,
+      "storyAt": 1797011482000
+    },
+    "4bd97ab33d9259bf": {
+      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+      "postedAt": 1797016408585,
+      "storyAt": 1797011482000
+    },
+    "9c07f417a7fa80a9": {
+      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+      "postedAt": 1797016408585,
+      "storyAt": 1797011482000
+    },
+    "44d5555905f9109a": {
+      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+      "postedAt": 1797016408585,
+      "storyAt": 1797011482000
+    },
+    "7c1f68e3ca5a0e89": {
+      "title": "Washington state judge rules Coinbase staking is not a security",
+      "postedAt": 1797016441687,
+      "storyAt": 1796980493000
+    },
+    "353c8821d3a420b7": {
+      "title": "Washington state judge rules Coinbase staking is not a security",
+      "postedAt": 1797016441687,
+      "storyAt": 1796980493000
+    },
+    "053c9ee76389864b": {
+      "title": "Washington state judge rules Coinbase staking is not a security",
+      "postedAt": 1797016441687,
+      "storyAt": 1796980493000
+    },
+    "2df6d7c4ddb4e4b4": {
+      "title": "Washington state judge rules Coinbase staking is not a security",
+      "postedAt": 1797016441687,
+      "storyAt": 1796980493000
+    },
+    "5d508d68d2b6a238": {
+      "title": "Washington state judge rules Coinbase staking is not a security",
+      "postedAt": 1797016441687,
+      "storyAt": 1796980493000
     }
   },
   "topics": [
     {
       "w": [
-        "deal",
-        "digital",
-        "euro",
-        "landmark",
-        "nears",
-        "reality"
-      ],
-      "at": 1796958041849
-    },
-    {
-      "w": [
-        "alert",
+        "211",
+        "app",
         "bitcoin",
+        "btc",
+        "can",
+        "confirms",
+        "expose",
+        "flaw",
+        "galaxy",
+        "keys",
         "ledger",
+        "older",
         "risk",
-        "security",
-        "wallet",
-        "your"
+        "taproot"
       ],
-      "at": 1796958069531
+      "at": 1797016348750
     },
     {
       "w": [
-        "crypto",
-        "going",
-        "post-quantum",
-        "prepping"
+        "acquisition",
+        "bitcoin",
+        "drops",
+        "etf",
+        "goldman",
+        "income",
+        "neos",
+        "plans",
+        "premium",
+        "sachs"
       ],
-      "at": 1796958102481
+      "at": 1797016408585
+    },
+    {
+      "w": [
+        "coinbase",
+        "crypto",
+        "dispute",
+        "sides",
+        "staking",
+        "tribunal",
+        "washington"
+      ],
+      "at": 1797016441687
     }
   ],
   "linked": [
-    {
-      "w": [
-        "analyst",
-        "called",
-        "lining",
-        "merger",
-        "off",
-        "one",
-        "sees",
-        "silver",
-        "slides",
-        "spacex",
-        "stock",
-        "talks",
-        "tesla",
-        "x2018",
-        "x2019"
-      ],
-      "id": 2016,
-      "at": 1796722235258
-    },
-    {
-      "w": [
-        "bitcoin",
-        "break",
-        "can",
-        "computers",
-        "cryptography",
-        "quantum",
-        "without"
-      ],
-      "id": 2017,
-      "at": 1796722235258
-    },
-    {
-      "w": [
-        "$879",
-        "analysts",
-        "bitcoin",
-        "btc",
-        "million",
-        "miner",
-        "moves",
-        "onchain",
-        "pauses"
-      ],
-      "id": 2018,
-      "at": 1796722235258
-    },
     {
       "w": [
         "bring",
@@ -1077,6 +1082,42 @@
       ],
       "id": 2037,
       "at": 1796957951736
+    },
+    {
+      "w": [
+        "211",
+        "app",
+        "bitcoin",
+        "btc",
+        "can",
+        "confirms",
+        "expose",
+        "flaw",
+        "galaxy",
+        "keys",
+        "ledger",
+        "older",
+        "risk",
+        "taproot"
+      ],
+      "id": 2038,
+      "at": 1797016254866
+    },
+    {
+      "w": [
+        "acquisition",
+        "bitcoin",
+        "drops",
+        "etf",
+        "goldman",
+        "income",
+        "neos",
+        "plans",
+        "premium",
+        "sachs"
+      ],
+      "id": 2039,
+      "at": 1797016254866
     }
   ],
   "cal": {
@@ -1098,7 +1139,8 @@
       "fomc@2026-12-09:d1": 1796766003766,
       "cpi@2026-12-10:d1": 1796851747179,
       "jobless@2026-12-10:d1": 1796851747179,
-      "expiry-weekly@2026-12-11:d1": 1796957951736
+      "expiry-weekly@2026-12-11:d1": 1796957951736,
+      "cot@2026-12-11:d1": 1797016254866
     },
     "posts": {
       "fomc@2026-12-09": {
@@ -1117,7 +1159,18 @@
     "digestWeek": "2026-12-06",
     "expiryAt": 1796957951736
   },
-  "outcomes": [],
+  "outcomes": [
+    {
+      "id": 2038,
+      "chatId": "@AlphaTerminalNews",
+      "symbol": "BTC",
+      "coinId": "bitcoin",
+      "priceAtPost": 46799,
+      "postedAt": 1797016254866,
+      "dueAt": 1797045054866,
+      "headline": "Ledger-ը հաստատել է Taproot բանալիների խոցելիությունը՝ 1,211 BTC վտանգված է"
+    }
+  ],
   "outcomeHistory": [
     {
       "symbol": "BTC",
@@ -1130,24 +1183,6 @@
   ],
   "outcomeDigestWeek": "2026-12-06",
   "recentPosts": [
-    {
-      "id": 2024,
-      "headline": "UBS-ը Galaxy-ի միջոցով թույլ կտա կրիպտոն փոխարկել spot ETP-ների",
-      "importance": "MEDIUM",
-      "at": 1796797123018
-    },
-    {
-      "id": 2025,
-      "headline": "Fidelity-ի $340 մլն-ի ներհոսքը դուրս բերեց Bitcoin ETF-ները լճացումից",
-      "importance": "MEDIUM",
-      "at": 1796797123018
-    },
-    {
-      "id": 2026,
-      "headline": "Ionic Digital-ը վաճառել է ողջ BTC-ն 175 միլիոն դոլարով",
-      "importance": "LOW",
-      "at": 1796797123018
-    },
     {
       "id": 2029,
       "headline": "FED-ը բարձրացրեց տոկոսադրույքը և վերանայեց 2027 թվականի կանխատեսումները",
@@ -1195,16 +1230,34 @@
       "headline": "Կրիպտո նախագծերի պատրաստվածությունը հետքվանտային մարտահրավերներին",
       "importance": "LOW",
       "at": 1796957951736
+    },
+    {
+      "id": 2038,
+      "headline": "Ledger-ը հաստատել է Taproot բանալիների խոցելիությունը՝ 1,211 BTC վտանգված է",
+      "importance": "HIGH",
+      "at": 1797016254866
+    },
+    {
+      "id": 2039,
+      "headline": "Goldman Sachs-ը հետ է կանչել Bitcoin ETF-ի հայտը",
+      "importance": "MEDIUM",
+      "at": 1797016254866
+    },
+    {
+      "id": null,
+      "headline": "Coinbase-ը հաղթել է staking-ի վերաբերյալ 3.5-ամյա դատական վեճում",
+      "importance": "HIGH",
+      "at": 1797016254866
     }
   ],
-  "morningDay": "2026-12-10",
+  "morningDay": "2026-12-11",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348,
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
   },
-  "eveningDay": "2026-12-04",
+  "eveningDay": "2026-12-11",
   "numberRejects": {},
   "pulseWeek": "2026-12-06",
   "stableAlerts": {
