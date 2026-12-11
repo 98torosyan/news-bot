@@ -1,71 +1,6 @@
 {
-  "updatedAt": "2026-12-10T09:56:02.416Z",
+  "updatedAt": "2026-12-11T03:01:42.482Z",
   "posted": {
-    "80722f1565bc805f": {
-      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
-      "postedAt": 1796078928698,
-      "storyAt": 1796070362000
-    },
-    "df5e76caf34d69b2": {
-      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
-      "postedAt": 1796078928698,
-      "storyAt": 1796070362000
-    },
-    "6d7632a5fad46eae": {
-      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
-      "postedAt": 1796078928698,
-      "storyAt": 1796070362000
-    },
-    "815bb4aee538eb96": {
-      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
-      "postedAt": 1796078928698,
-      "storyAt": 1796070362000
-    },
-    "012eca91b94e2492": {
-      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
-      "postedAt": 1796078928698,
-      "storyAt": 1796070362000
-    },
-    "f695d8766a62f2b3": {
-      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
-      "postedAt": 1796078928698,
-      "storyAt": 1796070362000
-    },
-    "90ad8b9bbd0a3b04": {
-      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
-      "postedAt": 1796078971189,
-      "storyAt": 1796045879000
-    },
-    "a19035dba316a650": {
-      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
-      "postedAt": 1796078971189,
-      "storyAt": 1796045879000
-    },
-    "dde177501ab85f0b": {
-      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
-      "postedAt": 1796078971189,
-      "storyAt": 1796045879000
-    },
-    "716c8bb99d194ce2": {
-      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
-      "postedAt": 1796078971189,
-      "storyAt": 1796045879000
-    },
-    "57aeea91b3e1230c": {
-      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-      "postedAt": 1796078999457,
-      "storyAt": 1796071081000
-    },
-    "e25c3f8508a5ba88": {
-      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-      "postedAt": 1796078999457,
-      "storyAt": 1796071081000
-    },
-    "616b5dba296c73e3": {
-      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-      "postedAt": 1796078999457,
-      "storyAt": 1796071081000
-    },
     "f92b9c822cf2d54f": {
       "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
       "postedAt": 1796124359640,
@@ -815,114 +750,83 @@
       "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
       "postedAt": 1796896562415,
       "storyAt": 1796837400000
+    },
+    "e718bdcb1b549ef3": {
+      "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
+      "postedAt": 1796958041849,
+      "storyAt": 1796902917000
+    },
+    "768cfc54749b56bb": {
+      "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
+      "postedAt": 1796958041849,
+      "storyAt": 1796902917000
+    },
+    "9f6840ec04dca913": {
+      "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
+      "postedAt": 1796958041849,
+      "storyAt": 1796902917000
+    },
+    "295d3d9471218c1d": {
+      "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+      "postedAt": 1796958069531,
+      "storyAt": 1796947907000
+    },
+    "9facdaec16930185": {
+      "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+      "postedAt": 1796958069531,
+      "storyAt": 1796947907000
+    },
+    "cc39ea5eed1bc225": {
+      "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+      "postedAt": 1796958069531,
+      "storyAt": 1796947907000
+    },
+    "5ac769c45d085b30": {
+      "title": "How is crypto’s post-quantum prepping going?",
+      "postedAt": 1796958102481,
+      "storyAt": 1796911927000
+    },
+    "f88a416ff09f937c": {
+      "title": "How is crypto’s post-quantum prepping going?",
+      "postedAt": 1796958102481,
+      "storyAt": 1796911927000
     }
   },
   "topics": [
     {
       "w": [
-        "bill",
-        "break",
+        "deal",
+        "digital",
+        "euro",
+        "landmark",
+        "nears",
+        "reality"
+      ],
+      "at": 1796958041849
+    },
+    {
+      "w": [
+        "alert",
+        "bitcoin",
+        "ledger",
+        "risk",
+        "security",
+        "wallet",
+        "your"
+      ],
+      "at": 1796958069531
+    },
+    {
+      "w": [
         "crypto",
-        "family",
-        "funds",
-        "hong",
-        "kong",
-        "offices",
-        "passes",
-        "private",
-        "tax"
+        "going",
+        "post-quantum",
+        "prepping"
       ],
-      "at": 1796896463396
-    },
-    {
-      "w": [
-        "5-year",
-        "coin",
-        "french",
-        "lawmakers",
-        "mixer",
-        "prison",
-        "privacy",
-        "propose",
-        "terms",
-        "use"
-      ],
-      "at": 1796896517834
-    },
-    {
-      "w": [
-        "age",
-        "bank",
-        "cryptography",
-        "elderson",
-        "emerging",
-        "frank",
-        "resilience",
-        "risks"
-      ],
-      "at": 1796896562415
+      "at": 1796958102481
     }
   ],
   "linked": [
-    {
-      "w": [
-        "bank",
-        "england",
-        "fca",
-        "markets",
-        "path",
-        "set",
-        "through",
-        "tokenisation",
-        "tranform",
-        "wholesale"
-      ],
-      "id": 2012,
-      "at": 1796638121219
-    },
-    {
-      "w": [
-        "attacks",
-        "back",
-        "bitcoin",
-        "blackrock",
-        "fidelity",
-        "plan",
-        "quantum",
-        "shield"
-      ],
-      "id": 2013,
-      "at": 1796687743873
-    },
-    {
-      "w": [
-        "$24m",
-        "bitcoin",
-        "buys",
-        "fear",
-        "louder",
-        "strategy",
-        "threat"
-      ],
-      "id": 2014,
-      "at": 1796687743873
-    },
-    {
-      "w": [
-        "bank",
-        "england",
-        "fca",
-        "markets",
-        "path",
-        "set",
-        "through",
-        "tokenisation",
-        "transform",
-        "wholesale"
-      ],
-      "id": 2015,
-      "at": 1796687743873
-    },
     {
       "w": [
         "analyst",
@@ -1138,11 +1042,45 @@
       ],
       "id": 2033,
       "at": 1796896416743
+    },
+    {
+      "w": [
+        "deal",
+        "digital",
+        "euro",
+        "landmark",
+        "nears",
+        "reality"
+      ],
+      "id": 2035,
+      "at": 1796957951736
+    },
+    {
+      "w": [
+        "alert",
+        "bitcoin",
+        "ledger",
+        "risk",
+        "security",
+        "wallet",
+        "your"
+      ],
+      "id": 2036,
+      "at": 1796957951736
+    },
+    {
+      "w": [
+        "crypto",
+        "going",
+        "post-quantum",
+        "prepping"
+      ],
+      "id": 2037,
+      "at": 1796957951736
     }
   ],
   "cal": {
     "warned": {
-      "cpi@2026-11-10:soon": 1794315176284,
       "jobless@2026-11-12:d1": 1794435027668,
       "h41@2026-11-12:d1": 1794511464526,
       "expiry-weekly@2026-11-13:d1": 1794511464526,
@@ -1159,7 +1097,8 @@
       "cot@2026-12-04:d1": 1796401008539,
       "fomc@2026-12-09:d1": 1796766003766,
       "cpi@2026-12-10:d1": 1796851747179,
-      "jobless@2026-12-10:d1": 1796851747179
+      "jobless@2026-12-10:d1": 1796851747179,
+      "expiry-weekly@2026-12-11:d1": 1796957951736
     },
     "posts": {
       "fomc@2026-12-09": {
@@ -1176,7 +1115,7 @@
       }
     },
     "digestWeek": "2026-12-06",
-    "expiryAt": 1796298685792
+    "expiryAt": 1796957951736
   },
   "outcomes": [],
   "outcomeHistory": [
@@ -1191,24 +1130,6 @@
   ],
   "outcomeDigestWeek": "2026-12-06",
   "recentPosts": [
-    {
-      "id": 2020,
-      "headline": "SEC-ն առաջարկում է կանոններ կրիպտո ակտիվներով բրոքերների համար",
-      "importance": "HIGH",
-      "at": 1796766003766
-    },
-    {
-      "id": 2021,
-      "headline": "EU-ն առաջարկում է արգելել KuCoin-ի գործարքները Ռուսաստանի պատժամիջոցների ֆոնին",
-      "importance": "MEDIUM",
-      "at": 1796766003766
-    },
-    {
-      "id": 2022,
-      "headline": "401(k) հաշիվներով Bitcoin-ում ներդրումներ անելու կարգը վերջնականացվել է",
-      "importance": "MEDIUM",
-      "at": 1796766003766
-    },
     {
       "id": 2024,
       "headline": "UBS-ը Galaxy-ի միջոցով թույլ կտա կրիպտոն փոխարկել spot ETP-ների",
@@ -1256,13 +1177,32 @@
       "headline": "Frank Elderson-ը՝ բանկերի դիմակայունության և AI-ի ռիսկերի մասին",
       "importance": "HIGH",
       "at": 1796896416743
+    },
+    {
+      "id": 2035,
+      "headline": "EU-ն համաձայնեցրել է թվային եվրոյի ստեղծման և կանխիկի պահպանման կանոնները",
+      "importance": "MEDIUM",
+      "at": 1796957951736
+    },
+    {
+      "id": 2036,
+      "headline": "Ledger օգտատերերը զգուշացվում են Bitcoin Taproot-ի անվտանգության հնարավոր թերության մասին",
+      "importance": "MEDIUM",
+      "at": 1796957951736
+    },
+    {
+      "id": 2037,
+      "headline": "Կրիպտո նախագծերի պատրաստվածությունը հետքվանտային մարտահրավերներին",
+      "importance": "LOW",
+      "at": 1796957951736
     }
   ],
   "morningDay": "2026-12-10",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348,
-    "nfp@2026-12-04": 1796401008539
+    "nfp@2026-12-04": 1796401008539,
+    "cpi@2026-12-10": 1796957951736
   },
   "eveningDay": "2026-12-04",
   "numberRejects": {},
