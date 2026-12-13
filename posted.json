@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:13:26.206Z",
+  "updatedAt": "2026-12-13T02:08:51.258Z",
   "posted": {
     "8852192196d1cb80": {
       "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme",
@@ -776,36 +776,6 @@
   "linked": [
     {
       "w": [
-        "2026",
-        "december",
-        "dot",
-        "economic",
-        "fomc",
-        "plot",
-        "projections"
-      ],
-      "id": 2029,
-      "at": 1796851747179
-    },
-    {
-      "w": [
-        "2027",
-        "early",
-        "enters",
-        "ethereum",
-        "eyes",
-        "foundation",
-        "mode",
-        "quantum",
-        "threat",
-        "upgrade",
-        "war"
-      ],
-      "id": 2030,
-      "at": 1796851747179
-    },
-    {
-      "w": [
         "bill",
         "break",
         "crypto",
@@ -925,8 +895,6 @@
   ],
   "cal": {
     "warned": {
-      "h41@2026-11-12:d1": 1794511464526,
-      "expiry-weekly@2026-11-13:d1": 1794511464526,
       "jobless@2026-11-19:d1": 1795051295960,
       "h41@2026-11-19:d1": 1795112791128,
       "expiry-weekly@2026-11-20:d1": 1795112791128,
@@ -944,29 +912,12 @@
       "expiry-weekly@2026-12-11:d1": 1796957951736,
       "cot@2026-12-11:d1": 1797016254866
     },
-    "posts": {
-      "cpi@2026-12-10": {
-        "messageId": 2027,
-        "at": 1796851747179
-      },
-      "jobless@2026-12-10": {
-        "messageId": 2028,
-        "at": 1796851747179
-      }
-    },
+    "posts": {},
     "digestWeek": "2026-12-06",
     "expiryAt": 1796957951736
   },
   "outcomes": [],
   "outcomeHistory": [
-    {
-      "symbol": "BTC",
-      "headline": "Strategy-ի և Strive-ի բաժնետոմսերը կրկին նվազել են",
-      "pctChange": -5.84885434811738,
-      "postedAt": 1796426673369,
-      "id": 1990,
-      "resolvedAt": 1796479038217
-    },
     {
       "symbol": "BTC",
       "headline": "Ledger-ը հաստատել է Taproot բանալիների խոցելիությունը՝ 1,211 BTC վտանգված է",
