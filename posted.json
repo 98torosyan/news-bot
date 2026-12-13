@@ -1,51 +1,6 @@
 {
-  "updatedAt": "2026-12-13T02:08:51.258Z",
+  "updatedAt": "2026-12-13T16:21:40.244Z",
   "posted": {
-    "8852192196d1cb80": {
-      "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme",
-      "postedAt": 1796298753099,
-      "storyAt": 1796223314000
-    },
-    "090f40ed85710d2a": {
-      "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme",
-      "postedAt": 1796298753099,
-      "storyAt": 1796223314000
-    },
-    "12b7f82f6e59cf38": {
-      "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme",
-      "postedAt": 1796298753099,
-      "storyAt": 1796223314000
-    },
-    "59992c457164ce7d": {
-      "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme",
-      "postedAt": 1796298753099,
-      "storyAt": 1796223314000
-    },
-    "96b19756642718d4": {
-      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-      "postedAt": 1796298796705,
-      "storyAt": 1796286063000
-    },
-    "75ac893ea076e756": {
-      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-      "postedAt": 1796298796705,
-      "storyAt": 1796286063000
-    },
-    "4a2b5e9242e91775": {
-      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-      "postedAt": 1796298796705,
-      "storyAt": 1796286063000
-    },
-    "1267d2d5f4d020f7": {
-      "title": "B2C2 wins BitLicense for New York OTC crypto trading",
-      "postedAt": 1796298966627,
-      "storyAt": 1796234400000
-    },
-    "c8e7d7322e923dfe": {
-      "title": "B2C2 wins BitLicense for New York OTC crypto trading",
-      "postedAt": 1796298966627,
-      "storyAt": 1796234400000
-    },
     "2cf0d656185151fd": {
       "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
       "postedAt": 1796369378436,
@@ -776,53 +731,6 @@
   "linked": [
     {
       "w": [
-        "bill",
-        "break",
-        "crypto",
-        "family",
-        "funds",
-        "hong",
-        "kong",
-        "offices",
-        "passes",
-        "private",
-        "tax"
-      ],
-      "id": 2031,
-      "at": 1796896416743
-    },
-    {
-      "w": [
-        "5-year",
-        "coin",
-        "french",
-        "lawmakers",
-        "mixer",
-        "prison",
-        "privacy",
-        "propose",
-        "terms",
-        "use"
-      ],
-      "id": 2032,
-      "at": 1796896416743
-    },
-    {
-      "w": [
-        "age",
-        "bank",
-        "cryptography",
-        "elderson",
-        "emerging",
-        "frank",
-        "resilience",
-        "risks"
-      ],
-      "id": 2033,
-      "at": 1796896416743
-    },
-    {
-      "w": [
         "deal",
         "digital",
         "euro",
@@ -913,7 +821,7 @@
       "cot@2026-12-11:d1": 1797016254866
     },
     "posts": {},
-    "digestWeek": "2026-12-06",
+    "digestWeek": "2026-12-13",
     "expiryAt": 1796957951736
   },
   "outcomes": [],
@@ -927,26 +835,8 @@
       "resolvedAt": 1797070376775
     }
   ],
-  "outcomeDigestWeek": "2026-12-06",
+  "outcomeDigestWeek": "2026-12-13",
   "recentPosts": [
-    {
-      "id": 2035,
-      "headline": "EU-ն համաձայնեցրել է թվային եվրոյի ստեղծման և կանխիկի պահպանման կանոնները",
-      "importance": "MEDIUM",
-      "at": 1796957951736
-    },
-    {
-      "id": 2036,
-      "headline": "Ledger օգտատերերը զգուշացվում են Bitcoin Taproot-ի անվտանգության հնարավոր թերության մասին",
-      "importance": "MEDIUM",
-      "at": 1796957951736
-    },
-    {
-      "id": 2037,
-      "headline": "Կրիպտո նախագծերի պատրաստվածությունը հետքվանտային մարտահրավերներին",
-      "importance": "LOW",
-      "at": 1796957951736
-    },
     {
       "id": 2038,
       "headline": "Ledger-ը հաստատել է Taproot բանալիների խոցելիությունը՝ 1,211 BTC վտանգված է",
@@ -966,7 +856,7 @@
       "at": 1797016254866
     }
   ],
-  "morningDay": "2026-12-12",
+  "morningDay": "2026-12-13",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348,
@@ -975,7 +865,7 @@
   },
   "eveningDay": "2026-12-11",
   "numberRejects": {},
-  "pulseWeek": "2026-12-06",
+  "pulseWeek": "2026-12-13",
   "stableAlerts": {
     "USDC": 1796445298751,
     "USDT": 1794381952654
