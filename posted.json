@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:21:40.244Z",
+  "updatedAt": "2026-12-14T06:36:37.581Z",
   "posted": {
     "2cf0d656185151fd": {
       "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
@@ -731,41 +731,6 @@
   "linked": [
     {
       "w": [
-        "deal",
-        "digital",
-        "euro",
-        "landmark",
-        "nears",
-        "reality"
-      ],
-      "id": 2035,
-      "at": 1796957951736
-    },
-    {
-      "w": [
-        "alert",
-        "bitcoin",
-        "ledger",
-        "risk",
-        "security",
-        "wallet",
-        "your"
-      ],
-      "id": 2036,
-      "at": 1796957951736
-    },
-    {
-      "w": [
-        "crypto",
-        "going",
-        "post-quantum",
-        "prepping"
-      ],
-      "id": 2037,
-      "at": 1796957951736
-    },
-    {
-      "w": [
         "211",
         "app",
         "bitcoin",
@@ -836,27 +801,8 @@
     }
   ],
   "outcomeDigestWeek": "2026-12-13",
-  "recentPosts": [
-    {
-      "id": 2038,
-      "headline": "Ledger-ը հաստատել է Taproot բանալիների խոցելիությունը՝ 1,211 BTC վտանգված է",
-      "importance": "HIGH",
-      "at": 1797016254866
-    },
-    {
-      "id": 2039,
-      "headline": "Goldman Sachs-ը հետ է կանչել Bitcoin ETF-ի հայտը",
-      "importance": "MEDIUM",
-      "at": 1797016254866
-    },
-    {
-      "id": null,
-      "headline": "Coinbase-ը հաղթել է staking-ի վերաբերյալ 3.5-ամյա դատական վեճում",
-      "importance": "HIGH",
-      "at": 1797016254866
-    }
-  ],
-  "morningDay": "2026-12-13",
+  "recentPosts": [],
+  "morningDay": "2026-12-14",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348,
