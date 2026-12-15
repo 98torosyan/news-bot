@@ -1,111 +1,6 @@
 {
-  "updatedAt": "2026-12-15T03:05:04.740Z",
+  "updatedAt": "2026-12-15T23:37:34.710Z",
   "posted": {
-    "9a82d70ca9084418": {
-      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-      "postedAt": 1796445319810,
-      "storyAt": 1796418303000
-    },
-    "d950dce2a9d5b454": {
-      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-      "postedAt": 1796445319810,
-      "storyAt": 1796418303000
-    },
-    "f869317ff2983dbe": {
-      "title": "CFTC sets out public-interest test for prediction markets",
-      "postedAt": 1796445334639,
-      "storyAt": 1796406529000
-    },
-    "ca36d55ce97410cf": {
-      "title": "CFTC sets out public-interest test for prediction markets",
-      "postedAt": 1796445334639,
-      "storyAt": 1796406529000
-    },
-    "de3e52740cd03cf7": {
-      "title": "All the times Jensen Huang lied about China",
-      "postedAt": 1796445348355,
-      "storyAt": 1796405980000
-    },
-    "acd5c916ed79c31a": {
-      "title": "All the times Jensen Huang lied about China",
-      "postedAt": 1796445348355,
-      "storyAt": 1796405980000
-    },
-    "7bcf54a6183f4c60": {
-      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-      "postedAt": 1796479162414,
-      "storyAt": 1796408147000
-    },
-    "a34aad4e7bab8656": {
-      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-      "postedAt": 1796479162415,
-      "storyAt": 1796408147000
-    },
-    "a1d74f65eef9dc4e": {
-      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-      "postedAt": 1796479162415,
-      "storyAt": 1796408147000
-    },
-    "9c65c554438c65d9": {
-      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-      "postedAt": 1796479162415,
-      "storyAt": 1796408147000
-    },
-    "26f5c53422b93d99": {
-      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
-      "postedAt": 1796479213513,
-      "storyAt": 1796424641000
-    },
-    "1330a3b3900ea765": {
-      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
-      "postedAt": 1796479213513,
-      "storyAt": 1796424641000
-    },
-    "ea9de0ce583c76cd": {
-      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
-      "postedAt": 1796479213513,
-      "storyAt": 1796424641000
-    },
-    "c827c06bbc187ddb": {
-      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-      "postedAt": 1796479292289,
-      "storyAt": 1796424366000
-    },
-    "e454a7c2f92480c7": {
-      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-      "postedAt": 1796479292289,
-      "storyAt": 1796424366000
-    },
-    "4a420c30ffb46788": {
-      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
-      "postedAt": 1796507071912,
-      "storyAt": 1796489196000
-    },
-    "2681d1c6836227c7": {
-      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
-      "postedAt": 1796507071912,
-      "storyAt": 1796489196000
-    },
-    "dec0076c0a222fcb": {
-      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-      "postedAt": 1796507116509,
-      "storyAt": 1796480931000
-    },
-    "bef8c130b6429c55": {
-      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-      "postedAt": 1796507116509,
-      "storyAt": 1796480931000
-    },
-    "4a1cdb52a7cec526": {
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-      "postedAt": 1796507145572,
-      "storyAt": 1796493360000
-    },
-    "c26f2d5ca79bc66b": {
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-      "postedAt": 1796507145572,
-      "storyAt": 1796493360000
-    },
     "81a2cf729addf642": {
       "title": "“Not Satoshi” – Bitcoin wallet moves 50 BTC mined in 2009",
       "postedAt": 1796525716344,
@@ -605,53 +500,105 @@
       "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
       "postedAt": 1797303904739,
       "storyAt": 1797265392000
+    },
+    "fd83a6c11058020a": {
+      "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+      "postedAt": 1797377776552,
+      "storyAt": 1797350049000
+    },
+    "9cfa98c07991cb6f": {
+      "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+      "postedAt": 1797377776552,
+      "storyAt": 1797350049000
+    },
+    "eeba1ec236c85ef1": {
+      "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+      "postedAt": 1797377776552,
+      "storyAt": 1797350049000
+    },
+    "75d83ee60dc0f9bf": {
+      "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+      "postedAt": 1797377776552,
+      "storyAt": 1797350049000
+    },
+    "dcad10e749483d14": {
+      "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+      "postedAt": 1797377814731,
+      "storyAt": 1797335446000
+    },
+    "521915aaa17372c1": {
+      "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+      "postedAt": 1797377814731,
+      "storyAt": 1797335446000
+    },
+    "98745cc69934d5e7": {
+      "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+      "postedAt": 1797377814731,
+      "storyAt": 1797335446000
+    },
+    "54ec3c7074b68542": {
+      "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+      "postedAt": 1797377814731,
+      "storyAt": 1797335446000
+    },
+    "e7fb3ba3bbefb3e1": {
+      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+      "postedAt": 1797377854709,
+      "storyAt": 1797371260000
+    },
+    "4b1f56e3d3e40aed": {
+      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+      "postedAt": 1797377854709,
+      "storyAt": 1797371260000
+    },
+    "79a8dbef4900040b": {
+      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+      "postedAt": 1797377854709,
+      "storyAt": 1797371260000
     }
   },
   "topics": [
     {
       "w": [
-        "$365",
-        "500",
+        "affecting",
+        "apps",
         "bitcoin",
-        "buys",
-        "million",
-        "sells",
-        "stock",
-        "strategy"
+        "bug",
+        "eight",
+        "flaw",
+        "key",
+        "ledger",
+        "randomness",
+        "taproot",
+        "traces"
       ],
-      "at": 1797303850055
+      "at": 1797377776552
     },
     {
       "w": [
-        "act",
-        "beat",
-        "deadline",
-        "doors",
-        "five",
-        "genius",
-        "issuers",
-        "occ",
-        "opens",
-        "stablecoin",
-        "weeks"
+        "160-bit",
+        "buterin",
+        "ethereum",
+        "looms",
+        "move",
+        "security",
+        "should",
+        "threat",
+        "vitalik"
       ],
-      "at": 1797303875975
+      "at": 1797377814731
     },
     {
       "w": [
-        "$186",
-        "bitcoin",
-        "dormant",
-        "keep",
-        "million",
-        "moves",
-        "six",
-        "waking",
-        "wallets",
-        "whale",
-        "years"
+        "etf",
+        "relief",
+        "sec",
+        "secures",
+        "shares",
+        "tokenized",
+        "wisdomtree"
       ],
-      "at": 1797303904739
+      "at": 1797377854709
     }
   ],
   "linked": [
@@ -702,6 +649,51 @@
       ],
       "id": 2045,
       "at": 1797303825724
+    },
+    {
+      "w": [
+        "affecting",
+        "apps",
+        "bitcoin",
+        "bug",
+        "eight",
+        "flaw",
+        "key",
+        "ledger",
+        "randomness",
+        "taproot",
+        "traces"
+      ],
+      "id": 2047,
+      "at": 1797377682694
+    },
+    {
+      "w": [
+        "160-bit",
+        "buterin",
+        "ethereum",
+        "looms",
+        "move",
+        "security",
+        "should",
+        "threat",
+        "vitalik"
+      ],
+      "id": 2048,
+      "at": 1797377682694
+    },
+    {
+      "w": [
+        "etf",
+        "relief",
+        "sec",
+        "secures",
+        "shares",
+        "tokenized",
+        "wisdomtree"
+      ],
+      "id": 2049,
+      "at": 1797377682694
     }
   ],
   "cal": {
@@ -757,6 +749,30 @@
       "headline": "Վեց տարի անց փոխանցվել է 186 միլիոն դոլարի BTC",
       "importance": "LOW",
       "at": 1797303825724
+    },
+    {
+      "id": 2046,
+      "headline": "USDC-ի շրջանառությունը նվազեց 24 ժամում",
+      "importance": "MEDIUM",
+      "at": 1797377682694
+    },
+    {
+      "id": 2047,
+      "headline": "Ledger-ը հայտնաբերել է Bitcoin Taproot-ի սխալի պատճառը",
+      "importance": "MEDIUM",
+      "at": 1797377682694
+    },
+    {
+      "id": 2048,
+      "headline": "Vitalik Buterin-ն առաջարկում է Ethereum-ում կիրառել 160-bit անվտանգություն",
+      "importance": "MEDIUM",
+      "at": 1797377682694
+    },
+    {
+      "id": 2049,
+      "headline": "WisdomTree-ն SEC-ից ստացել է արտոնություն թոքենացված ETF-ների համար",
+      "importance": "MEDIUM",
+      "at": 1797377682694
     }
   ],
   "morningDay": "2026-12-14",
@@ -770,7 +786,7 @@
   "numberRejects": {},
   "pulseWeek": "2026-12-13",
   "stableAlerts": {
-    "USDC": 1796445298751,
+    "USDC": 1797377682694,
     "USDT": 1794381952654
   }
 }
