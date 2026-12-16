@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-15T23:37:34.710Z",
+  "updatedAt": "2026-12-16T10:48:56.570Z",
   "posted": {
-    "81a2cf729addf642": {
-      "title": "“Not Satoshi” – Bitcoin wallet moves 50 BTC mined in 2009",
-      "postedAt": 1796525716344,
-      "storyAt": 1796511049000
-    },
-    "04e395bb17789cf5": {
-      "title": "“Not Satoshi” – Bitcoin wallet moves 50 BTC mined in 2009",
-      "postedAt": 1796525716344,
-      "storyAt": 1796511049000
-    },
-    "c95e76535fe13d6e": {
-      "title": "“Not Satoshi” – Bitcoin wallet moves 50 BTC mined in 2009",
-      "postedAt": 1796525716344,
-      "storyAt": 1796511049000
-    },
     "6c2c44e57dfdd893": {
       "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
       "postedAt": 1796585260983,
@@ -555,6 +540,41 @@
       "title": "WisdomTree secures SEC relief for tokenized ETF shares",
       "postedAt": 1797377854709,
       "storyAt": 1797371260000
+    },
+    "90bb01a336f4d6f3": {
+      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "postedAt": 1797418020448,
+      "storyAt": 1797408449000
+    },
+    "6e1bf0181f1525b2": {
+      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "postedAt": 1797418020448,
+      "storyAt": 1797408449000
+    },
+    "2b2f12d72019fca5": {
+      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "postedAt": 1797418020448,
+      "storyAt": 1797408449000
+    },
+    "c7e2a85bfa1c0ed2": {
+      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "postedAt": 1797418058815,
+      "storyAt": 1797415534000
+    },
+    "8b394c4e00014641": {
+      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "postedAt": 1797418058815,
+      "storyAt": 1797415534000
+    },
+    "2e554b05e92618e1": {
+      "title": "Bank of England lays out final terms for sterling stablecoins",
+      "postedAt": 1797418136569,
+      "storyAt": 1797367488000
+    },
+    "e1fbf1b713c692ed": {
+      "title": "Bank of England lays out final terms for sterling stablecoins",
+      "postedAt": 1797418136569,
+      "storyAt": 1797367488000
     }
   },
   "topics": [
@@ -599,6 +619,44 @@
         "wisdomtree"
       ],
       "at": 1797377854709
+    },
+    {
+      "w": [
+        "clears",
+        "hurdle",
+        "key",
+        "payments",
+        "quantum-resistant",
+        "updates",
+        "zcash",
+        "zebra"
+      ],
+      "at": 1797418020448
+    },
+    {
+      "w": [
+        "admits",
+        "bitcoin",
+        "cash",
+        "downturns",
+        "eyes",
+        "overissuance",
+        "strategy",
+        "strc"
+      ],
+      "at": 1797418058815
+    },
+    {
+      "w": [
+        "bank",
+        "england",
+        "final",
+        "lays",
+        "stablecoins",
+        "sterling",
+        "terms"
+      ],
+      "at": 1797418136569
     }
   ],
   "linked": [
@@ -694,6 +752,47 @@
       ],
       "id": 2049,
       "at": 1797377682694
+    },
+    {
+      "w": [
+        "clears",
+        "hurdle",
+        "key",
+        "payments",
+        "quantum-resistant",
+        "updates",
+        "zcash",
+        "zebra"
+      ],
+      "id": 2050,
+      "at": 1797417963143
+    },
+    {
+      "w": [
+        "admits",
+        "bitcoin",
+        "cash",
+        "downturns",
+        "eyes",
+        "overissuance",
+        "strategy",
+        "strc"
+      ],
+      "id": 2051,
+      "at": 1797417963143
+    },
+    {
+      "w": [
+        "bank",
+        "england",
+        "final",
+        "lays",
+        "stablecoins",
+        "sterling",
+        "terms"
+      ],
+      "id": 2052,
+      "at": 1797417963143
     }
   ],
   "cal": {
@@ -773,9 +872,27 @@
       "headline": "WisdomTree-ն SEC-ից ստացել է արտոնություն թոքենացված ETF-ների համար",
       "importance": "MEDIUM",
       "at": 1797377682694
+    },
+    {
+      "id": 2050,
+      "headline": "Zcash-ը պատրաստվում է քվանտային դիմակայունության Zebra 8.0.0 թարմացմամբ",
+      "importance": "MEDIUM",
+      "at": 1797417963143
+    },
+    {
+      "id": 2051,
+      "headline": "Strategy-ն ընդունել է STRC-ի գերթողարկումը՝ BTC գնելու նպատակով",
+      "importance": "LOW",
+      "at": 1797417963143
+    },
+    {
+      "id": 2052,
+      "headline": "Bank of England-ը սահմանել է սթեյբլքոյնների թողարկման վերջնական պայմանները",
+      "importance": "LOW",
+      "at": 1797417963143
     }
   ],
-  "morningDay": "2026-12-14",
+  "morningDay": "2026-12-16",
   "releases": {
     "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348,
