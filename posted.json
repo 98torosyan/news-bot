@@ -1,41 +1,6 @@
 {
-  "updatedAt": "2026-12-16T10:48:56.570Z",
+  "updatedAt": "2026-12-16T20:09:49.149Z",
   "posted": {
-    "6c2c44e57dfdd893": {
-      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-      "postedAt": 1796585260983,
-      "storyAt": 1796577284000
-    },
-    "fa341dda6d90a0c5": {
-      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-      "postedAt": 1796585260983,
-      "storyAt": 1796577284000
-    },
-    "b1c742d19ca93df8": {
-      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-      "postedAt": 1796585260983,
-      "storyAt": 1796577284000
-    },
-    "1df99f1e0e49262a": {
-      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-      "postedAt": 1796585260983,
-      "storyAt": 1796577284000
-    },
-    "3a85e8d51646c436": {
-      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-      "postedAt": 1796585260983,
-      "storyAt": 1796577284000
-    },
-    "22769e96f76a4a21": {
-      "title": "Here’s what happened in crypto today",
-      "postedAt": 1796585474294,
-      "storyAt": 1796566800000
-    },
-    "d27358a0159de7b5": {
-      "title": "Here’s what happened in crypto today",
-      "postedAt": 1796585474294,
-      "storyAt": 1796566800000
-    },
     "db0167570038346e": {
       "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
       "postedAt": 1796606593406,
@@ -575,51 +540,49 @@
       "title": "Bank of England lays out final terms for sterling stablecoins",
       "postedAt": 1797418136569,
       "storyAt": 1797367488000
+    },
+    "b7c5972eb5917155": {
+      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+      "postedAt": 1797451667342,
+      "storyAt": 1797426062000
+    },
+    "48a2bf3c07db11bf": {
+      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+      "postedAt": 1797451667342,
+      "storyAt": 1797426062000
+    },
+    "7c0496aa6ad8aa8f": {
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "postedAt": 1797451741330,
+      "storyAt": 1797448632000
+    },
+    "be419fb5ea079a65": {
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "postedAt": 1797451741330,
+      "storyAt": 1797448632000
+    },
+    "c2a423117d704e05": {
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "postedAt": 1797451741330,
+      "storyAt": 1797448632000
+    },
+    "ffac50351178ca6a": {
+      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+      "postedAt": 1797451789149,
+      "storyAt": 1797445045000
+    },
+    "b5451bad96f7242c": {
+      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+      "postedAt": 1797451789149,
+      "storyAt": 1797445045000
+    },
+    "f926c8b6d8de66b3": {
+      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+      "postedAt": 1797451789149,
+      "storyAt": 1797445045000
     }
   },
   "topics": [
-    {
-      "w": [
-        "affecting",
-        "apps",
-        "bitcoin",
-        "bug",
-        "eight",
-        "flaw",
-        "key",
-        "ledger",
-        "randomness",
-        "taproot",
-        "traces"
-      ],
-      "at": 1797377776552
-    },
-    {
-      "w": [
-        "160-bit",
-        "buterin",
-        "ethereum",
-        "looms",
-        "move",
-        "security",
-        "should",
-        "threat",
-        "vitalik"
-      ],
-      "at": 1797377814731
-    },
-    {
-      "w": [
-        "etf",
-        "relief",
-        "sec",
-        "secures",
-        "shares",
-        "tokenized",
-        "wisdomtree"
-      ],
-      "at": 1797377854709
-    },
     {
       "w": [
         "clears",
@@ -657,6 +620,53 @@
         "terms"
       ],
       "at": 1797418136569
+    },
+    {
+      "w": [
+        "base",
+        "blackrock",
+        "coinbase",
+        "etfs",
+        "ibit",
+        "ishares",
+        "launches",
+        "other",
+        "tokens",
+        "tracking"
+      ],
+      "at": 1797451667342
+    },
+    {
+      "w": [
+        "$16m",
+        "adds",
+        "again",
+        "ark",
+        "buys",
+        "cathie",
+        "circle",
+        "coinbase",
+        "dip",
+        "lows",
+        "one-year",
+        "wood"
+      ],
+      "at": 1797451741330
+    },
+    {
+      "w": [
+        "crypto",
+        "dutch",
+        "gains",
+        "keeps",
+        "passes",
+        "reform",
+        "senate",
+        "subject",
+        "tax",
+        "unrealized"
+      ],
+      "at": 1797451789149
     }
   ],
   "linked": [
@@ -793,6 +803,56 @@
       ],
       "id": 2052,
       "at": 1797417963143
+    },
+    {
+      "w": [
+        "base",
+        "blackrock",
+        "coinbase",
+        "etfs",
+        "ibit",
+        "ishares",
+        "launches",
+        "other",
+        "tokens",
+        "tracking"
+      ],
+      "id": 2054,
+      "at": 1797451625261
+    },
+    {
+      "w": [
+        "$16m",
+        "adds",
+        "again",
+        "ark",
+        "buys",
+        "cathie",
+        "circle",
+        "coinbase",
+        "dip",
+        "lows",
+        "one-year",
+        "wood"
+      ],
+      "id": 2055,
+      "at": 1797451625261
+    },
+    {
+      "w": [
+        "crypto",
+        "dutch",
+        "gains",
+        "keeps",
+        "passes",
+        "reform",
+        "senate",
+        "subject",
+        "tax",
+        "unrealized"
+      ],
+      "id": 2056,
+      "at": 1797451625261
     }
   ],
   "cal": {
@@ -812,9 +872,16 @@
       "cpi@2026-12-10:d1": 1796851747179,
       "jobless@2026-12-10:d1": 1796851747179,
       "expiry-weekly@2026-12-11:d1": 1796957951736,
-      "cot@2026-12-11:d1": 1797016254866
+      "cot@2026-12-11:d1": 1797016254866,
+      "ecb@2026-12-17:d1": 1797451625261,
+      "jobless@2026-12-17:d1": 1797451625261
     },
-    "posts": {},
+    "posts": {
+      "ecb@2026-12-17": {
+        "messageId": 2053,
+        "at": 1797451625261
+      }
+    },
     "digestWeek": "2026-12-13",
     "expiryAt": 1796957951736
   },
@@ -890,11 +957,28 @@
       "headline": "Bank of England-ը սահմանել է սթեյբլքոյնների թողարկման վերջնական պայմանները",
       "importance": "LOW",
       "at": 1797417963143
+    },
+    {
+      "id": 2054,
+      "headline": "Coinbase-ը BlackRock-ի 11 ETF-ներ կավելացնի Base ցանցում",
+      "importance": "MEDIUM",
+      "at": 1797451625261
+    },
+    {
+      "id": 2055,
+      "headline": "Cathie Wood-ի ARK-ը 16,2 մլն դոլարի Coinbase և Circle է գնել",
+      "importance": "MEDIUM",
+      "at": 1797451625261
+    },
+    {
+      "id": 2056,
+      "headline": "Նիդերլանդների Սենատը 2029-ից կհարկի BTC-ի չիրացված շահույթը",
+      "importance": "MEDIUM",
+      "at": 1797451625261
     }
   ],
   "morningDay": "2026-12-16",
   "releases": {
-    "nfp@2026-11-06": 1793981121816,
     "cpi@2026-11-10": 1794340677348,
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
