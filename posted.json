@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:31:44.854Z",
+  "updatedAt": "2026-12-17T07:42:02.012Z",
   "posted": {
     "a57eaed8a263cdee": {
       "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
@@ -590,6 +590,16 @@
       "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
       "postedAt": 1797471104853,
       "storyAt": 1797445169000
+    },
+    "ce1af0dc8ba8599f": {
+      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+      "postedAt": 1797493322011,
+      "storyAt": 1797426334000
+    },
+    "4d6f0a170b6df5f8": {
+      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+      "postedAt": 1797493322011,
+      "storyAt": 1797426334000
     }
   },
   "topics": [
@@ -680,6 +690,23 @@
         "wave"
       ],
       "at": 1797471104853
+    },
+    {
+      "w": [
+        "ai-built",
+        "author",
+        "bitcoin",
+        "claims",
+        "curve",
+        "elliptic",
+        "keys",
+        "method",
+        "paper",
+        "practical",
+        "sees",
+        "threat"
+      ],
+      "at": 1797493322011
     }
   ],
   "linked": [
@@ -910,6 +937,24 @@
       ],
       "id": 2059,
       "at": 1797470987297
+    },
+    {
+      "w": [
+        "ai-built",
+        "author",
+        "bitcoin",
+        "claims",
+        "curve",
+        "elliptic",
+        "keys",
+        "method",
+        "paper",
+        "practical",
+        "sees",
+        "threat"
+      ],
+      "id": 2061,
+      "at": 1797493245804
     }
   ],
   "cal": {
@@ -955,24 +1000,6 @@
   ],
   "outcomeDigestWeek": "2026-12-13",
   "recentPosts": [
-    {
-      "id": 2043,
-      "headline": "Strategy-ն գնել է 500 BTC և հետ գնել STRC բաժնետոմսեր",
-      "importance": "MEDIUM",
-      "at": 1797303825724
-    },
-    {
-      "id": 2044,
-      "headline": "OCC-ն սկսել է ընդունել stablecoin-ների արտոնագրման հայտերը",
-      "importance": "LOW",
-      "at": 1797303825724
-    },
-    {
-      "id": 2045,
-      "headline": "Վեց տարի անց փոխանցվել է 186 միլիոն դոլարի BTC",
-      "importance": "LOW",
-      "at": 1797303825724
-    },
     {
       "id": 2046,
       "headline": "USDC-ի շրջանառությունը նվազեց 24 ժամում",
@@ -1050,9 +1077,15 @@
       "headline": "AI-ով զինված հաքերները հարձակվել են US Justice Department-ի վրա",
       "importance": "LOW",
       "at": 1797470987297
+    },
+    {
+      "id": 2061,
+      "headline": "Bitcoin-ի ծածկագրման նոր մեթոդը գործնական սպառնալիք չի ներկայացնում",
+      "importance": "LOW",
+      "at": 1797493245804
     }
   ],
-  "morningDay": "2026-12-16",
+  "morningDay": "2026-12-17",
   "releases": {
     "cpi@2026-11-10": 1794340677348,
     "nfp@2026-12-04": 1796401008539,
