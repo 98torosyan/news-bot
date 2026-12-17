@@ -1,26 +1,6 @@
 {
-  "updatedAt": "2026-12-16T20:09:49.149Z",
+  "updatedAt": "2026-12-17T01:31:44.854Z",
   "posted": {
-    "db0167570038346e": {
-      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-      "postedAt": 1796606593406,
-      "storyAt": 1796605020000
-    },
-    "1f5318bce2be0262": {
-      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-      "postedAt": 1796606593406,
-      "storyAt": 1796605020000
-    },
-    "b1ec905f594d41e5": {
-      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-      "postedAt": 1796606657165,
-      "storyAt": 1796557078000
-    },
-    "f5e08067dda02c5b": {
-      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-      "postedAt": 1796606657165,
-      "storyAt": 1796557078000
-    },
     "a57eaed8a263cdee": {
       "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
       "postedAt": 1796638172187,
@@ -580,47 +560,39 @@
       "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
       "postedAt": 1797451789149,
       "storyAt": 1797445045000
+    },
+    "c3dd42a6781e7005": {
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "postedAt": 1797471040357,
+      "storyAt": 1797468255000
+    },
+    "e4ab81f727828c41": {
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "postedAt": 1797471040357,
+      "storyAt": 1797468255000
+    },
+    "6a8930ca3cd91cc1": {
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "postedAt": 1797471073095,
+      "storyAt": 1797465263000
+    },
+    "cbc0883d37a19232": {
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "postedAt": 1797471073095,
+      "storyAt": 1797465263000
+    },
+    "c39f0b67c9c7f606": {
+      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+      "postedAt": 1797471104853,
+      "storyAt": 1797445169000
+    },
+    "28debe95b971fc52": {
+      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+      "postedAt": 1797471104853,
+      "storyAt": 1797445169000
     }
   },
   "topics": [
-    {
-      "w": [
-        "clears",
-        "hurdle",
-        "key",
-        "payments",
-        "quantum-resistant",
-        "updates",
-        "zcash",
-        "zebra"
-      ],
-      "at": 1797418020448
-    },
-    {
-      "w": [
-        "admits",
-        "bitcoin",
-        "cash",
-        "downturns",
-        "eyes",
-        "overissuance",
-        "strategy",
-        "strc"
-      ],
-      "at": 1797418058815
-    },
-    {
-      "w": [
-        "bank",
-        "england",
-        "final",
-        "lays",
-        "stablecoins",
-        "sterling",
-        "terms"
-      ],
-      "at": 1797418136569
-    },
     {
       "w": [
         "base",
@@ -667,6 +639,47 @@
         "unrealized"
       ],
       "at": 1797451789149
+    },
+    {
+      "w": [
+        "activities",
+        "certain",
+        "defi",
+        "don",
+        "lending",
+        "registration",
+        "require",
+        "sec",
+        "staff"
+      ],
+      "at": 1797471040357
+    },
+    {
+      "w": [
+        "bank",
+        "charters",
+        "crypto",
+        "firms",
+        "joins",
+        "national",
+        "robinhood",
+        "seeking"
+      ],
+      "at": 1797471073095
+    },
+    {
+      "w": [
+        "ai-powered",
+        "alert",
+        "cyberattack",
+        "department",
+        "emergency",
+        "hit",
+        "justice",
+        "system",
+        "wave"
+      ],
+      "at": 1797471104853
     }
   ],
   "linked": [
@@ -853,6 +866,50 @@
       ],
       "id": 2056,
       "at": 1797451625261
+    },
+    {
+      "w": [
+        "activities",
+        "certain",
+        "defi",
+        "don",
+        "lending",
+        "registration",
+        "require",
+        "sec",
+        "staff"
+      ],
+      "id": 2057,
+      "at": 1797470987297
+    },
+    {
+      "w": [
+        "bank",
+        "charters",
+        "crypto",
+        "firms",
+        "joins",
+        "national",
+        "robinhood",
+        "seeking"
+      ],
+      "id": 2058,
+      "at": 1797470987297
+    },
+    {
+      "w": [
+        "ai-powered",
+        "alert",
+        "cyberattack",
+        "department",
+        "emergency",
+        "hit",
+        "justice",
+        "system",
+        "wave"
+      ],
+      "id": 2059,
+      "at": 1797470987297
     }
   ],
   "cal": {
@@ -975,6 +1032,24 @@
       "headline": "Նիդերլանդների Սենատը 2029-ից կհարկի BTC-ի չիրացված շահույթը",
       "importance": "MEDIUM",
       "at": 1797451625261
+    },
+    {
+      "id": 2057,
+      "headline": "SEC-ի համաձայն DeFi վարկավորման որոշ տեսակներ գրանցում չեն պահանջում",
+      "importance": "LOW",
+      "at": 1797470987297
+    },
+    {
+      "id": 2058,
+      "headline": "Robinhood-ը ԱՄՆ ազգային բանկի կարգավիճակ ստանալու հայտ է ներկայացրել",
+      "importance": "LOW",
+      "at": 1797470987297
+    },
+    {
+      "id": 2059,
+      "headline": "AI-ով զինված հաքերները հարձակվել են US Justice Department-ի վրա",
+      "importance": "LOW",
+      "at": 1797470987297
     }
   ],
   "morningDay": "2026-12-16",
