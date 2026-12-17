@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:31:46.402Z",
+  "updatedAt": "2026-12-17T23:01:50.680Z",
   "posted": {
     "5341380255cf115f": {
       "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
@@ -650,26 +650,39 @@
       "title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
       "postedAt": 1797535906401,
       "storyAt": 1797523295000
+    },
+    "6aafc716c0c34d21": {
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "postedAt": 1797548437008,
+      "storyAt": 1797508800000
+    },
+    "9411716ca3f2e78e": {
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "postedAt": 1797548437008,
+      "storyAt": 1797508800000
+    },
+    "22f4927022c407f3": {
+      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+      "postedAt": 1797548510679,
+      "storyAt": 1797533163000
+    },
+    "bbe1839c367677eb": {
+      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+      "postedAt": 1797548510679,
+      "storyAt": 1797533163000
+    },
+    "238df39319ffeb8b": {
+      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+      "postedAt": 1797548510679,
+      "storyAt": 1797533163000
+    },
+    "c6f917ce09f83614": {
+      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+      "postedAt": 1797548510679,
+      "storyAt": 1797533163000
     }
   },
   "topics": [
-    {
-      "w": [
-        "ai-built",
-        "author",
-        "bitcoin",
-        "claims",
-        "curve",
-        "elliptic",
-        "keys",
-        "method",
-        "paper",
-        "practical",
-        "sees",
-        "threat"
-      ],
-      "at": 1797493322011
-    },
     {
       "w": [
         "2028",
@@ -751,6 +764,33 @@
         "texas"
       ],
       "at": 1797535906401
+    },
+    {
+      "w": [
+        "2026",
+        "asia",
+        "bank",
+        "calendar",
+        "december",
+        "economic",
+        "expected",
+        "hike",
+        "japan",
+        "rate"
+      ],
+      "at": 1797548437008
+    },
+    {
+      "w": [
+        "certain",
+        "clarifies",
+        "defi",
+        "lending",
+        "pools",
+        "sec",
+        "securities"
+      ],
+      "at": 1797548510679
     }
   ],
   "linked": [
@@ -1087,6 +1127,35 @@
       ],
       "id": 2068,
       "at": 1797535771396
+    },
+    {
+      "w": [
+        "2026",
+        "asia",
+        "bank",
+        "calendar",
+        "december",
+        "economic",
+        "expected",
+        "hike",
+        "japan",
+        "rate"
+      ],
+      "id": 2069,
+      "at": 1797548331557
+    },
+    {
+      "w": [
+        "certain",
+        "clarifies",
+        "defi",
+        "lending",
+        "pools",
+        "sec",
+        "securities"
+      ],
+      "id": 2070,
+      "at": 1797548331557
     }
   ],
   "cal": {
@@ -1261,6 +1330,18 @@
       "headline": "CleanSpark-ը վաճառել է 7,442 BTC Տեխասի տվյալների կենտրոնների համար",
       "importance": "LOW",
       "at": 1797535771396
+    },
+    {
+      "id": 2069,
+      "headline": "Ճապոնիայի բանկը կարող է բարձրացնել տոկոսադրույքը մինչև 1.50%",
+      "importance": "HIGH",
+      "at": 1797548331557
+    },
+    {
+      "id": 2070,
+      "headline": "SEC-ը հավանություն է տվել DeFi վարկավորմանը՝ առանց նոր կանոնների",
+      "importance": "MEDIUM",
+      "at": 1797548331557
     }
   ],
   "morningDay": "2026-12-17",
