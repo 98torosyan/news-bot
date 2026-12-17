@@ -1,11 +1,6 @@
 {
-  "updatedAt": "2026-12-17T07:42:02.012Z",
+  "updatedAt": "2026-12-17T14:50:06.326Z",
   "posted": {
-    "a57eaed8a263cdee": {
-      "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
-      "postedAt": 1796638172187,
-      "storyAt": 1796632200000
-    },
     "5341380255cf115f": {
       "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
       "postedAt": 1796687839418,
@@ -600,97 +595,34 @@
       "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
       "postedAt": 1797493322011,
       "storyAt": 1797426334000
+    },
+    "071d2e965c0130bc": {
+      "title": "Monetary Policy Committee dates for 2028",
+      "postedAt": 1797518896438,
+      "storyAt": 1797508800000
+    },
+    "cc7545ef73f48b9f": {
+      "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
+      "postedAt": 1797518926678,
+      "storyAt": 1797505737000
+    },
+    "a00b41a5c3df1eb7": {
+      "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
+      "postedAt": 1797518926678,
+      "storyAt": 1797505737000
+    },
+    "9df42190d9c84ab0": {
+      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+      "postedAt": 1797519006325,
+      "storyAt": 1797495455000
+    },
+    "d781632e70bf6843": {
+      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+      "postedAt": 1797519006325,
+      "storyAt": 1797495455000
     }
   },
   "topics": [
-    {
-      "w": [
-        "base",
-        "blackrock",
-        "coinbase",
-        "etfs",
-        "ibit",
-        "ishares",
-        "launches",
-        "other",
-        "tokens",
-        "tracking"
-      ],
-      "at": 1797451667342
-    },
-    {
-      "w": [
-        "$16m",
-        "adds",
-        "again",
-        "ark",
-        "buys",
-        "cathie",
-        "circle",
-        "coinbase",
-        "dip",
-        "lows",
-        "one-year",
-        "wood"
-      ],
-      "at": 1797451741330
-    },
-    {
-      "w": [
-        "crypto",
-        "dutch",
-        "gains",
-        "keeps",
-        "passes",
-        "reform",
-        "senate",
-        "subject",
-        "tax",
-        "unrealized"
-      ],
-      "at": 1797451789149
-    },
-    {
-      "w": [
-        "activities",
-        "certain",
-        "defi",
-        "don",
-        "lending",
-        "registration",
-        "require",
-        "sec",
-        "staff"
-      ],
-      "at": 1797471040357
-    },
-    {
-      "w": [
-        "bank",
-        "charters",
-        "crypto",
-        "firms",
-        "joins",
-        "national",
-        "robinhood",
-        "seeking"
-      ],
-      "at": 1797471073095
-    },
-    {
-      "w": [
-        "ai-powered",
-        "alert",
-        "cyberattack",
-        "department",
-        "emergency",
-        "hit",
-        "justice",
-        "system",
-        "wave"
-      ],
-      "at": 1797471104853
-    },
     {
       "w": [
         "ai-built",
@@ -707,6 +639,48 @@
         "threat"
       ],
       "at": 1797493322011
+    },
+    {
+      "w": [
+        "2028",
+        "committee",
+        "dates",
+        "monetary",
+        "policy"
+      ],
+      "at": 1797518896438
+    },
+    {
+      "w": [
+        "addresses",
+        "ahead",
+        "launches",
+        "planned",
+        "quantum-resistant",
+        "shielded",
+        "transactions",
+        "transparent",
+        "upgrade",
+        "zcash"
+      ],
+      "at": 1797518926678
+    },
+    {
+      "w": [
+        "$42",
+        "$45",
+        "450",
+        "800",
+        "bitcoin",
+        "chip",
+        "low",
+        "price",
+        "rally",
+        "rebounds",
+        "stocks",
+        "wednesday"
+      ],
+      "at": 1797519006325
     }
   ],
   "linked": [
@@ -955,6 +929,51 @@
       ],
       "id": 2061,
       "at": 1797493245804
+    },
+    {
+      "w": [
+        "2028",
+        "committee",
+        "dates",
+        "monetary",
+        "policy"
+      ],
+      "id": 2062,
+      "at": 1797518843487
+    },
+    {
+      "w": [
+        "addresses",
+        "ahead",
+        "launches",
+        "planned",
+        "quantum-resistant",
+        "shielded",
+        "transactions",
+        "transparent",
+        "upgrade",
+        "zcash"
+      ],
+      "id": 2063,
+      "at": 1797518843487
+    },
+    {
+      "w": [
+        "$42",
+        "$45",
+        "450",
+        "800",
+        "bitcoin",
+        "chip",
+        "low",
+        "price",
+        "rally",
+        "rebounds",
+        "stocks",
+        "wednesday"
+      ],
+      "id": 2064,
+      "at": 1797518843487
     }
   ],
   "cal": {
@@ -1083,6 +1102,24 @@
       "headline": "Bitcoin-ի ծածկագրման նոր մեթոդը գործնական սպառնալիք չի ներկայացնում",
       "importance": "LOW",
       "at": 1797493245804
+    },
+    {
+      "id": 2062,
+      "headline": "Bank of England-ը հաստատել է 2028 թվականի MPC նիստերի ժամանակացույցը",
+      "importance": "HIGH",
+      "at": 1797518843487
+    },
+    {
+      "id": 2063,
+      "headline": "Zcash-ը ներդրել է քվանտային դիմացկունություն ունեցող թափանցիկ հասցեներ",
+      "importance": "LOW",
+      "at": 1797518843487
+    },
+    {
+      "id": 2064,
+      "headline": "BTC-ի գինը վերականգնվել է մինչև 45,800 դոլար չիպերի շուկայի աճով",
+      "importance": "LOW",
+      "at": 1797518843487
     }
   ],
   "morningDay": "2026-12-17",
