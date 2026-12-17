@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:50:06.326Z",
+  "updatedAt": "2026-12-17T19:31:46.402Z",
   "posted": {
     "5341380255cf115f": {
       "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
@@ -620,6 +620,36 @@
       "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
       "postedAt": 1797519006325,
       "storyAt": 1797495455000
+    },
+    "6cdea4605d56a85c": {
+      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+      "postedAt": 1797535816994,
+      "storyAt": 1797527165000
+    },
+    "8ca249dbac65ddbb": {
+      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+      "postedAt": 1797535816994,
+      "storyAt": 1797527165000
+    },
+    "5cf1c579dd3f327f": {
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "postedAt": 1797535872112,
+      "storyAt": 1797524818000
+    },
+    "692f87951c7cf7b0": {
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "postedAt": 1797535872112,
+      "storyAt": 1797524818000
+    },
+    "4587408753a375d8": {
+      "title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
+      "postedAt": 1797535906401,
+      "storyAt": 1797523295000
+    },
+    "95aa12d5a50b4b42": {
+      "title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
+      "postedAt": 1797535906401,
+      "storyAt": 1797523295000
     }
   },
   "topics": [
@@ -681,6 +711,46 @@
         "wednesday"
       ],
       "at": 1797519006325
+    },
+    {
+      "w": [
+        "buy",
+        "companies",
+        "ipo",
+        "kraken",
+        "parent",
+        "private",
+        "they",
+        "unveils",
+        "way"
+      ],
+      "at": 1797535816994
+    },
+    {
+      "w": [
+        "attack",
+        "bitcoin",
+        "cryptography",
+        "devastating",
+        "ethereum",
+        "found",
+        "foundation",
+        "much"
+      ],
+      "at": 1797535872112
+    },
+    {
+      "w": [
+        "442",
+        "585",
+        "btc",
+        "cleanspark",
+        "ercot",
+        "secures",
+        "sells",
+        "texas"
+      ],
+      "at": 1797535906401
     }
   ],
   "linked": [
@@ -974,6 +1044,49 @@
       ],
       "id": 2064,
       "at": 1797518843487
+    },
+    {
+      "w": [
+        "buy",
+        "companies",
+        "ipo",
+        "kraken",
+        "parent",
+        "private",
+        "they",
+        "unveils",
+        "way"
+      ],
+      "id": 2066,
+      "at": 1797535771396
+    },
+    {
+      "w": [
+        "attack",
+        "bitcoin",
+        "cryptography",
+        "devastating",
+        "ethereum",
+        "found",
+        "foundation",
+        "much"
+      ],
+      "id": 2067,
+      "at": 1797535771396
+    },
+    {
+      "w": [
+        "442",
+        "585",
+        "btc",
+        "cleanspark",
+        "ercot",
+        "secures",
+        "sells",
+        "texas"
+      ],
+      "id": 2068,
+      "at": 1797535771396
     }
   ],
   "cal": {
@@ -995,12 +1108,22 @@
       "expiry-weekly@2026-12-11:d1": 1796957951736,
       "cot@2026-12-11:d1": 1797016254866,
       "ecb@2026-12-17:d1": 1797451625261,
-      "jobless@2026-12-17:d1": 1797451625261
+      "jobless@2026-12-17:d1": 1797451625261,
+      "h41@2026-12-17:d1": 1797535771396,
+      "expiry-weekly@2026-12-18:d1": 1797535771396
     },
     "posts": {
       "ecb@2026-12-17": {
         "messageId": 2053,
         "at": 1797451625261
+      },
+      "h41@2026-12-17": {
+        "messageId": 2065,
+        "at": 1797535771396
+      },
+      "expiry-weekly@2026-12-18": {
+        "messageId": 2065,
+        "at": 1797535771396
       }
     },
     "digestWeek": "2026-12-13",
@@ -1120,6 +1243,24 @@
       "headline": "BTC-ի գինը վերականգնվել է մինչև 45,800 դոլար չիպերի շուկայի աճով",
       "importance": "LOW",
       "at": 1797518843487
+    },
+    {
+      "id": 2066,
+      "headline": "Kraken-ի մայր ընկերությունը կթողարկի նախա-IPO ընկերությունների թոքեններ",
+      "importance": "LOW",
+      "at": 1797535771396
+    },
+    {
+      "id": 2067,
+      "headline": "Ethereum Foundation-ը Bitcoin-ի կրիպտոգրաֆիայի վրա կործանարար հարձակում է հայտնաբերել",
+      "importance": "LOW",
+      "at": 1797535771396
+    },
+    {
+      "id": 2068,
+      "headline": "CleanSpark-ը վաճառել է 7,442 BTC Տեխասի տվյալների կենտրոնների համար",
+      "importance": "LOW",
+      "at": 1797535771396
     }
   ],
   "morningDay": "2026-12-17",
@@ -1128,7 +1269,7 @@
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
   },
-  "eveningDay": "2026-12-11",
+  "eveningDay": "2026-12-17",
   "numberRejects": {},
   "pulseWeek": "2026-12-13",
   "stableAlerts": {
