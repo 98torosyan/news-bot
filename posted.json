@@ -1,51 +1,6 @@
 {
-  "updatedAt": "2026-12-18T19:31:52.963Z",
+  "updatedAt": "2026-12-18T23:00:14.824Z",
   "posted": {
-    "c062708e8c130822": {
-      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-      "postedAt": 1796766103808,
-      "storyAt": 1796738793000
-    },
-    "f6f914a859bffbe6": {
-      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-      "postedAt": 1796766103808,
-      "storyAt": 1796738793000
-    },
-    "ff3b1394bc29f547": {
-      "title": "EU proposes KuCoin transaction ban amid Russia sanctions, report",
-      "postedAt": 1796766178954,
-      "storyAt": 1796737394000
-    },
-    "fcef244b62a2e76b": {
-      "title": "EU proposes KuCoin transaction ban amid Russia sanctions, report",
-      "postedAt": 1796766178954,
-      "storyAt": 1796737394000
-    },
-    "0c5d311705757a7e": {
-      "title": "EU proposes KuCoin transaction ban amid Russia sanctions, report",
-      "postedAt": 1796766178954,
-      "storyAt": 1796737394000
-    },
-    "a2e00f2b30f1f3bc": {
-      "title": "EU proposes KuCoin transaction ban amid Russia sanctions, report",
-      "postedAt": 1796766178954,
-      "storyAt": 1796737394000
-    },
-    "cca13ad67477629b": {
-      "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
-      "postedAt": 1796766262325,
-      "storyAt": 1796758692000
-    },
-    "9440e7c8278d5b6e": {
-      "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
-      "postedAt": 1796766262325,
-      "storyAt": 1796758692000
-    },
-    "21a6f839de650819": {
-      "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
-      "postedAt": 1796766262325,
-      "storyAt": 1796758692000
-    },
     "63ed671ab5d448f2": {
       "title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
       "postedAt": 1796797163559,
@@ -685,6 +640,26 @@
       "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
       "postedAt": 1797622312962,
       "storyAt": 1797616323000
+    },
+    "9ec3a4701298ffc1": {
+      "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+      "postedAt": 1797634738727,
+      "storyAt": 1797631749000
+    },
+    "4bfab3ae31bac406": {
+      "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+      "postedAt": 1797634738727,
+      "storyAt": 1797631749000
+    },
+    "3d207be5cb1f915c": {
+      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+      "postedAt": 1797634814823,
+      "storyAt": 1797629481000
+    },
+    "f3d95453789f3069": {
+      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+      "postedAt": 1797634814823,
+      "storyAt": 1797629481000
     }
   },
   "topics": [
@@ -761,6 +736,34 @@
         "verification"
       ],
       "at": 1797622312962
+    },
+    {
+      "w": [
+        "bullish",
+        "convert",
+        "equiniti",
+        "issues",
+        "letter",
+        "letting",
+        "no-action",
+        "sec",
+        "shares",
+        "staff",
+        "tokens"
+      ],
+      "at": 1797634738727
+    },
+    {
+      "w": [
+        "bittensor",
+        "emergency",
+        "kill",
+        "quantum-resistant",
+        "signatures",
+        "switch",
+        "upgrades"
+      ],
+      "at": 1797634814823
     }
   ],
   "linked": [
@@ -1155,6 +1158,36 @@
       ],
       "id": 2078,
       "at": 1797621934182
+    },
+    {
+      "w": [
+        "bullish",
+        "convert",
+        "equiniti",
+        "issues",
+        "letter",
+        "letting",
+        "no-action",
+        "sec",
+        "shares",
+        "staff",
+        "tokens"
+      ],
+      "id": 2079,
+      "at": 1797634648039
+    },
+    {
+      "w": [
+        "bittensor",
+        "emergency",
+        "kill",
+        "quantum-resistant",
+        "signatures",
+        "switch",
+        "upgrades"
+      ],
+      "id": 2080,
+      "at": 1797634648039
     }
   ],
   "cal": {
@@ -1215,24 +1248,6 @@
   ],
   "outcomeDigestWeek": "2026-12-13",
   "recentPosts": [
-    {
-      "id": 2054,
-      "headline": "Coinbase-ը BlackRock-ի 11 ETF-ներ կավելացնի Base ցանցում",
-      "importance": "MEDIUM",
-      "at": 1797451625261
-    },
-    {
-      "id": 2055,
-      "headline": "Cathie Wood-ի ARK-ը 16,2 մլն դոլարի Coinbase և Circle է գնել",
-      "importance": "MEDIUM",
-      "at": 1797451625261
-    },
-    {
-      "id": 2056,
-      "headline": "Նիդերլանդների Սենատը 2029-ից կհարկի BTC-ի չիրացված շահույթը",
-      "importance": "MEDIUM",
-      "at": 1797451625261
-    },
     {
       "id": 2057,
       "headline": "SEC-ի համաձայն DeFi վարկավորման որոշ տեսակներ գրանցում չեն պահանջում",
@@ -1340,6 +1355,18 @@
       "headline": "Coinbase-ը դադարեցրել է աշխատանքը նույնականացման մատակարարի հետ տվյալների արտահոսքից հետո",
       "importance": "MEDIUM",
       "at": 1797621934182
+    },
+    {
+      "id": 2079,
+      "headline": "SEC-ը թույլատրել է Equiniti-ին և Bullish-ին թոքենացնել բաժնետոմսերը",
+      "importance": "LOW",
+      "at": 1797634648039
+    },
+    {
+      "id": 2080,
+      "headline": "Bittensor-ն անցել է քվանտակայուն ստորագրությունների և ներդրել kill switch",
+      "importance": "LOW",
+      "at": 1797634648039
     }
   ],
   "morningDay": "2026-12-18",
