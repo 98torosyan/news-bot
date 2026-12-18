@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-18T07:53:05.189Z",
+  "updatedAt": "2026-12-18T14:40:20.917Z",
   "posted": {
-    "9661486a65e4156f": {
-      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-      "postedAt": 1796722309439,
-      "storyAt": 1796663855000
-    },
-    "3323cfb496f8a163": {
-      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-      "postedAt": 1796722309439,
-      "storyAt": 1796663855000
-    },
-    "ce4cbe26735f7fbb": {
-      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-      "postedAt": 1796722309439,
-      "storyAt": 1796663855000
-    },
-    "e2f38d7e95c023f8": {
-      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-      "postedAt": 1796722406527,
-      "storyAt": 1796709430000
-    },
-    "cbaff062a64d5fa8": {
-      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-      "postedAt": 1796722406527,
-      "storyAt": 1796709430000
-    },
-    "f3bdab7ec16f3036": {
-      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-      "postedAt": 1796722406527,
-      "storyAt": 1796709430000
-    },
-    "9e435da084693243": {
-      "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
-      "postedAt": 1796722434789,
-      "storyAt": 1796715505000
-    },
-    "3835b6bc685d2606": {
-      "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
-      "postedAt": 1796722434789,
-      "storyAt": 1796715505000
-    },
     "c062708e8c130822": {
       "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
       "postedAt": 1796766103808,
@@ -645,49 +605,79 @@
       "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
       "postedAt": 1797559185650,
       "storyAt": 1797553082000
+    },
+    "a9e0859580020d5a": {
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+      "postedAt": 1797604624239,
+      "storyAt": 1797594030000
+    },
+    "cf11a16dd5477ae5": {
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+      "postedAt": 1797604624239,
+      "storyAt": 1797594030000
+    },
+    "c90d1981ec86950d": {
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+      "postedAt": 1797604624239,
+      "storyAt": 1797594030000
+    },
+    "0379f630b8013c84": {
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+      "postedAt": 1797604624239,
+      "storyAt": 1797594030000
+    },
+    "395e01697322b0ae": {
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "postedAt": 1797604785293,
+      "storyAt": 1797602400000
+    },
+    "4090ce6cd3375197": {
+      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+      "postedAt": 1797604820916,
+      "storyAt": 1797572400000
+    },
+    "f2af4731f06e82da": {
+      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+      "postedAt": 1797604820916,
+      "storyAt": 1797572400000
+    },
+    "6d3180a62ff2f663": {
+      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+      "postedAt": 1797604820916,
+      "storyAt": 1797572400000
     }
   },
   "topics": [
     {
       "w": [
-        "2026",
-        "asia",
-        "bank",
-        "calendar",
-        "december",
-        "economic",
-        "expected",
-        "hike",
-        "japan",
-        "rate"
+        "bitcoin",
+        "developers",
+        "drop",
+        "dubbed",
+        "plan",
+        "quantum-era",
+        "revised",
+        "tripwire",
+        "upgrade",
+        "waystone"
       ],
-      "at": 1797548437008
+      "at": 1797604624239
     },
     {
       "w": [
-        "certain",
-        "clarifies",
-        "defi",
-        "lending",
-        "pools",
-        "sec",
-        "securities"
+        "bearish",
+        "bitcoin",
+        "dimon",
+        "fears",
+        "jpmorgan",
+        "july",
+        "positioning",
+        "quantum",
+        "sets",
+        "target",
+        "turns"
       ],
-      "at": 1797548510679
-    },
-    {
-      "w": [
-        "$964m",
-        "agrees",
-        "anti-money",
-        "app",
-        "block",
-        "cash",
-        "failures",
-        "laundering",
-        "penalty"
-      ],
-      "at": 1797559185650
+      "at": 1797604820916
     }
   ],
   "linked": [
@@ -1020,6 +1010,22 @@
       ],
       "id": 2071,
       "at": 1797559138856
+    },
+    {
+      "w": [
+        "bitcoin",
+        "developers",
+        "drop",
+        "dubbed",
+        "plan",
+        "quantum-era",
+        "revised",
+        "tripwire",
+        "upgrade",
+        "waystone"
+      ],
+      "id": 2074,
+      "at": 1797604564965
     }
   ],
   "cal": {
@@ -1075,24 +1081,6 @@
   ],
   "outcomeDigestWeek": "2026-12-13",
   "recentPosts": [
-    {
-      "id": 2050,
-      "headline": "Zcash-ը պատրաստվում է քվանտային դիմակայունության Zebra 8.0.0 թարմացմամբ",
-      "importance": "MEDIUM",
-      "at": 1797417963143
-    },
-    {
-      "id": 2051,
-      "headline": "Strategy-ն ընդունել է STRC-ի գերթողարկումը՝ BTC գնելու նպատակով",
-      "importance": "LOW",
-      "at": 1797417963143
-    },
-    {
-      "id": 2052,
-      "headline": "Bank of England-ը սահմանել է սթեյբլքոյնների թողարկման վերջնական պայմանները",
-      "importance": "LOW",
-      "at": 1797417963143
-    },
     {
       "id": 2054,
       "headline": "Coinbase-ը BlackRock-ի 11 ETF-ներ կավելացնի Base ցանցում",
@@ -1188,6 +1176,18 @@
       "headline": "Block-ը կվճարի 964 միլիոն դոլար Cash App-ի թերացումների համար",
       "importance": "LOW",
       "at": 1797559138856
+    },
+    {
+      "id": 2074,
+      "headline": "Bitcoin-ի մշակողները թարմացրել են քվանտային դարաշրջանի Waystone նախագիծը",
+      "importance": "MEDIUM",
+      "at": 1797604564965
+    },
+    {
+      "id": null,
+      "headline": "JPMorgan. Bitcoin-ի դիրքավորումը ռեկորդային նվազել է քվանտային մտավախությունների պատճառով",
+      "importance": "LOW",
+      "at": 1797604564965
     }
   ],
   "morningDay": "2026-12-18",
