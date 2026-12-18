@@ -1,51 +1,6 @@
 {
-  "updatedAt": "2026-12-17T23:01:50.680Z",
+  "updatedAt": "2026-12-18T01:59:45.651Z",
   "posted": {
-    "5341380255cf115f": {
-      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-      "postedAt": 1796687839418,
-      "storyAt": 1796673378000
-    },
-    "133aa3888fea3f54": {
-      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-      "postedAt": 1796687839418,
-      "storyAt": 1796673378000
-    },
-    "d3a30579918ae18c": {
-      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-      "postedAt": 1796687839418,
-      "storyAt": 1796673378000
-    },
-    "cba009e5250b8786": {
-      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-      "postedAt": 1796687839418,
-      "storyAt": 1796673378000
-    },
-    "43366c9d812e1941": {
-      "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-      "postedAt": 1796687912971,
-      "storyAt": 1796651501000
-    },
-    "3199a77d56c464e2": {
-      "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-      "postedAt": 1796687912971,
-      "storyAt": 1796651501000
-    },
-    "8bbd889fcdbe85b6": {
-      "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-      "postedAt": 1796687912972,
-      "storyAt": 1796651501000
-    },
-    "1f8283ad029d5ba5": {
-      "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-      "postedAt": 1796687912972,
-      "storyAt": 1796651501000
-    },
-    "938b2aa88876be27": {
-      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-      "postedAt": 1796687990788,
-      "storyAt": 1796632200000
-    },
     "9661486a65e4156f": {
       "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
       "postedAt": 1796722309439,
@@ -680,6 +635,16 @@
       "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
       "postedAt": 1797548510679,
       "storyAt": 1797533163000
+    },
+    "af7aa8b0b0b2b8ca": {
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "postedAt": 1797559185650,
+      "storyAt": 1797553082000
+    },
+    "f694e5cb3d1f2f1c": {
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "postedAt": 1797559185650,
+      "storyAt": 1797553082000
     }
   },
   "topics": [
@@ -791,6 +756,20 @@
         "securities"
       ],
       "at": 1797548510679
+    },
+    {
+      "w": [
+        "$964m",
+        "agrees",
+        "anti-money",
+        "app",
+        "block",
+        "cash",
+        "failures",
+        "laundering",
+        "penalty"
+      ],
+      "at": 1797559185650
     }
   ],
   "linked": [
@@ -1156,6 +1135,21 @@
       ],
       "id": 2070,
       "at": 1797548331557
+    },
+    {
+      "w": [
+        "$964m",
+        "agrees",
+        "anti-money",
+        "app",
+        "block",
+        "cash",
+        "failures",
+        "laundering",
+        "penalty"
+      ],
+      "id": 2071,
+      "at": 1797559138856
     }
   ],
   "cal": {
@@ -1211,30 +1205,6 @@
   ],
   "outcomeDigestWeek": "2026-12-13",
   "recentPosts": [
-    {
-      "id": 2046,
-      "headline": "USDC-ի շրջանառությունը նվազեց 24 ժամում",
-      "importance": "MEDIUM",
-      "at": 1797377682694
-    },
-    {
-      "id": 2047,
-      "headline": "Ledger-ը հայտնաբերել է Bitcoin Taproot-ի սխալի պատճառը",
-      "importance": "MEDIUM",
-      "at": 1797377682694
-    },
-    {
-      "id": 2048,
-      "headline": "Vitalik Buterin-ն առաջարկում է Ethereum-ում կիրառել 160-bit անվտանգություն",
-      "importance": "MEDIUM",
-      "at": 1797377682694
-    },
-    {
-      "id": 2049,
-      "headline": "WisdomTree-ն SEC-ից ստացել է արտոնություն թոքենացված ETF-ների համար",
-      "importance": "MEDIUM",
-      "at": 1797377682694
-    },
     {
       "id": 2050,
       "headline": "Zcash-ը պատրաստվում է քվանտային դիմակայունության Zebra 8.0.0 թարմացմամբ",
@@ -1342,6 +1312,12 @@
       "headline": "SEC-ը հավանություն է տվել DeFi վարկավորմանը՝ առանց նոր կանոնների",
       "importance": "MEDIUM",
       "at": 1797548331557
+    },
+    {
+      "id": 2071,
+      "headline": "Block-ը կվճարի 964 միլիոն դոլար Cash App-ի թերացումների համար",
+      "importance": "LOW",
+      "at": 1797559138856
     }
   ],
   "morningDay": "2026-12-17",
