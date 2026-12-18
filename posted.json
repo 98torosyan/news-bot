@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:40:20.917Z",
+  "updatedAt": "2026-12-18T19:31:52.963Z",
   "posted": {
     "c062708e8c130822": {
       "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
@@ -645,6 +645,46 @@
       "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
       "postedAt": 1797604820916,
       "storyAt": 1797572400000
+    },
+    "3da00efa8444771e": {
+      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+      "postedAt": 1797621987048,
+      "storyAt": 1797615644000
+    },
+    "1249ce8ac92505bc": {
+      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+      "postedAt": 1797621987048,
+      "storyAt": 1797615644000
+    },
+    "9c46a6eb7ba05f63": {
+      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+      "postedAt": 1797621987048,
+      "storyAt": 1797615644000
+    },
+    "e2f62779921160ad": {
+      "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
+      "postedAt": 1797622034276,
+      "storyAt": 1797617172000
+    },
+    "112d8192711b67d6": {
+      "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
+      "postedAt": 1797622034276,
+      "storyAt": 1797617172000
+    },
+    "e9460a7e5be1de24": {
+      "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
+      "postedAt": 1797622034276,
+      "storyAt": 1797617172000
+    },
+    "57234f7c2df3a9bf": {
+      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+      "postedAt": 1797622312962,
+      "storyAt": 1797616323000
+    },
+    "a34987999683b78a": {
+      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+      "postedAt": 1797622312962,
+      "storyAt": 1797616323000
     }
   },
   "topics": [
@@ -678,6 +718,49 @@
         "turns"
       ],
       "at": 1797604820916
+    },
+    {
+      "w": [
+        "$45k",
+        "31-year",
+        "bitcoin",
+        "high",
+        "interest",
+        "japan",
+        "raises",
+        "rates",
+        "reclaims"
+      ],
+      "at": 1797621987048
+    },
+    {
+      "w": [
+        "back",
+        "ceo",
+        "hits",
+        "justin",
+        "liberty",
+        "safe",
+        "simply",
+        "sun",
+        "usd1",
+        "warns",
+        "world"
+      ],
+      "at": 1797622034276
+    },
+    {
+      "w": [
+        "breach",
+        "coinbase",
+        "customer",
+        "data",
+        "drops",
+        "identity",
+        "provider",
+        "verification"
+      ],
+      "at": 1797622312962
     }
   ],
   "linked": [
@@ -1026,6 +1109,52 @@
       ],
       "id": 2074,
       "at": 1797604564965
+    },
+    {
+      "w": [
+        "$45k",
+        "31-year",
+        "bitcoin",
+        "high",
+        "interest",
+        "japan",
+        "raises",
+        "rates",
+        "reclaims"
+      ],
+      "id": 2076,
+      "at": 1797621934182
+    },
+    {
+      "w": [
+        "back",
+        "ceo",
+        "hits",
+        "justin",
+        "liberty",
+        "safe",
+        "simply",
+        "sun",
+        "usd1",
+        "warns",
+        "world"
+      ],
+      "id": 2077,
+      "at": 1797621934182
+    },
+    {
+      "w": [
+        "breach",
+        "coinbase",
+        "customer",
+        "data",
+        "drops",
+        "identity",
+        "provider",
+        "verification"
+      ],
+      "id": 2078,
+      "at": 1797621934182
     }
   ],
   "cal": {
@@ -1049,7 +1178,8 @@
       "ecb@2026-12-17:d1": 1797451625261,
       "jobless@2026-12-17:d1": 1797451625261,
       "h41@2026-12-17:d1": 1797535771396,
-      "expiry-weekly@2026-12-18:d1": 1797535771396
+      "expiry-weekly@2026-12-18:d1": 1797535771396,
+      "cot@2026-12-18:d1": 1797621934182
     },
     "posts": {
       "ecb@2026-12-17": {
@@ -1063,6 +1193,10 @@
       "expiry-weekly@2026-12-18": {
         "messageId": 2065,
         "at": 1797535771396
+      },
+      "cot@2026-12-18": {
+        "messageId": 2075,
+        "at": 1797621934182
       }
     },
     "digestWeek": "2026-12-13",
@@ -1188,6 +1322,24 @@
       "headline": "JPMorgan. Bitcoin-ի դիրքավորումը ռեկորդային նվազել է քվանտային մտավախությունների պատճառով",
       "importance": "LOW",
       "at": 1797604564965
+    },
+    {
+      "id": 2076,
+      "headline": "Ճապոնիայում տոկոսադրույքը հասել է 1.5%-ի",
+      "importance": "MEDIUM",
+      "at": 1797621934182
+    },
+    {
+      "id": 2077,
+      "headline": "Justin Sun-ը զգուշացնում է չպահել USD1 սթեյբլքոինը",
+      "importance": "MEDIUM",
+      "at": 1797621934182
+    },
+    {
+      "id": 2078,
+      "headline": "Coinbase-ը դադարեցրել է աշխատանքը նույնականացման մատակարարի հետ տվյալների արտահոսքից հետո",
+      "importance": "MEDIUM",
+      "at": 1797621934182
     }
   ],
   "morningDay": "2026-12-18",
@@ -1196,7 +1348,7 @@
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
   },
-  "eveningDay": "2026-12-17",
+  "eveningDay": "2026-12-18",
   "numberRejects": {},
   "pulseWeek": "2026-12-13",
   "stableAlerts": {
