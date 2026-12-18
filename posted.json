@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:59:45.651Z",
+  "updatedAt": "2026-12-18T07:53:05.189Z",
   "posted": {
     "9661486a65e4156f": {
       "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
@@ -650,88 +650,6 @@
   "topics": [
     {
       "w": [
-        "2028",
-        "committee",
-        "dates",
-        "monetary",
-        "policy"
-      ],
-      "at": 1797518896438
-    },
-    {
-      "w": [
-        "addresses",
-        "ahead",
-        "launches",
-        "planned",
-        "quantum-resistant",
-        "shielded",
-        "transactions",
-        "transparent",
-        "upgrade",
-        "zcash"
-      ],
-      "at": 1797518926678
-    },
-    {
-      "w": [
-        "$42",
-        "$45",
-        "450",
-        "800",
-        "bitcoin",
-        "chip",
-        "low",
-        "price",
-        "rally",
-        "rebounds",
-        "stocks",
-        "wednesday"
-      ],
-      "at": 1797519006325
-    },
-    {
-      "w": [
-        "buy",
-        "companies",
-        "ipo",
-        "kraken",
-        "parent",
-        "private",
-        "they",
-        "unveils",
-        "way"
-      ],
-      "at": 1797535816994
-    },
-    {
-      "w": [
-        "attack",
-        "bitcoin",
-        "cryptography",
-        "devastating",
-        "ethereum",
-        "found",
-        "foundation",
-        "much"
-      ],
-      "at": 1797535872112
-    },
-    {
-      "w": [
-        "442",
-        "585",
-        "btc",
-        "cleanspark",
-        "ercot",
-        "secures",
-        "sells",
-        "texas"
-      ],
-      "at": 1797535906401
-    },
-    {
-      "w": [
         "2026",
         "asia",
         "bank",
@@ -773,54 +691,6 @@
     }
   ],
   "linked": [
-    {
-      "w": [
-        "$365",
-        "500",
-        "bitcoin",
-        "buys",
-        "million",
-        "sells",
-        "stock",
-        "strategy"
-      ],
-      "id": 2043,
-      "at": 1797303825724
-    },
-    {
-      "w": [
-        "act",
-        "beat",
-        "deadline",
-        "doors",
-        "five",
-        "genius",
-        "issuers",
-        "occ",
-        "opens",
-        "stablecoin",
-        "weeks"
-      ],
-      "id": 2044,
-      "at": 1797303825724
-    },
-    {
-      "w": [
-        "$186",
-        "bitcoin",
-        "dormant",
-        "keep",
-        "million",
-        "moves",
-        "six",
-        "waking",
-        "wallets",
-        "whale",
-        "years"
-      ],
-      "id": 2045,
-      "at": 1797303825724
-    },
     {
       "w": [
         "affecting",
@@ -1190,7 +1060,7 @@
       }
     },
     "digestWeek": "2026-12-13",
-    "expiryAt": 1796957951736
+    "expiryAt": 1797580380041
   },
   "outcomes": [],
   "outcomeHistory": [
@@ -1320,7 +1190,7 @@
       "at": 1797559138856
     }
   ],
-  "morningDay": "2026-12-17",
+  "morningDay": "2026-12-18",
   "releases": {
     "cpi@2026-11-10": 1794340677348,
     "nfp@2026-12-04": 1796401008539,
