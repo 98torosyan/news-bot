@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:27:36.967Z",
+  "updatedAt": "2026-12-19T17:46:37.490Z",
   "posted": {
     "650a9a0a324affa7": {
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
@@ -1019,24 +1019,6 @@
   "outcomeDigestWeek": "2026-12-13",
   "recentPosts": [
     {
-      "id": 2062,
-      "headline": "Bank of England-ը հաստատել է 2028 թվականի MPC նիստերի ժամանակացույցը",
-      "importance": "HIGH",
-      "at": 1797518843487
-    },
-    {
-      "id": 2063,
-      "headline": "Zcash-ը ներդրել է քվանտային դիմացկունություն ունեցող թափանցիկ հասցեներ",
-      "importance": "LOW",
-      "at": 1797518843487
-    },
-    {
-      "id": 2064,
-      "headline": "BTC-ի գինը վերականգնվել է մինչև 45,800 դոլար չիպերի շուկայի աճով",
-      "importance": "LOW",
-      "at": 1797518843487
-    },
-    {
       "id": 2066,
       "headline": "Kraken-ի մայր ընկերությունը կթողարկի նախա-IPO ընկերությունների թոքեններ",
       "importance": "LOW",
@@ -1127,7 +1109,7 @@
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
   },
-  "eveningDay": "2026-12-18",
+  "eveningDay": "2026-12-19",
   "numberRejects": {},
   "pulseWeek": "2026-12-13",
   "stableAlerts": {
