@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:00:14.824Z",
+  "updatedAt": "2026-12-19T01:54:23.803Z",
   "posted": {
     "63ed671ab5d448f2": {
       "title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
@@ -769,51 +769,6 @@
   "linked": [
     {
       "w": [
-        "affecting",
-        "apps",
-        "bitcoin",
-        "bug",
-        "eight",
-        "flaw",
-        "key",
-        "ledger",
-        "randomness",
-        "taproot",
-        "traces"
-      ],
-      "id": 2047,
-      "at": 1797377682694
-    },
-    {
-      "w": [
-        "160-bit",
-        "buterin",
-        "ethereum",
-        "looms",
-        "move",
-        "security",
-        "should",
-        "threat",
-        "vitalik"
-      ],
-      "id": 2048,
-      "at": 1797377682694
-    },
-    {
-      "w": [
-        "etf",
-        "relief",
-        "sec",
-        "secures",
-        "shares",
-        "tokenized",
-        "wisdomtree"
-      ],
-      "id": 2049,
-      "at": 1797377682694
-    },
-    {
-      "w": [
         "clears",
         "hurdle",
         "key",
@@ -1192,7 +1147,6 @@
   ],
   "cal": {
     "warned": {
-      "jobless@2026-11-19:d1": 1795051295960,
       "h41@2026-11-19:d1": 1795112791128,
       "expiry-weekly@2026-11-20:d1": 1795112791128,
       "cot@2026-11-20:d1": 1795193114577,
@@ -1248,24 +1202,6 @@
   ],
   "outcomeDigestWeek": "2026-12-13",
   "recentPosts": [
-    {
-      "id": 2057,
-      "headline": "SEC-ի համաձայն DeFi վարկավորման որոշ տեսակներ գրանցում չեն պահանջում",
-      "importance": "LOW",
-      "at": 1797470987297
-    },
-    {
-      "id": 2058,
-      "headline": "Robinhood-ը ԱՄՆ ազգային բանկի կարգավիճակ ստանալու հայտ է ներկայացրել",
-      "importance": "LOW",
-      "at": 1797470987297
-    },
-    {
-      "id": 2059,
-      "headline": "AI-ով զինված հաքերները հարձակվել են US Justice Department-ի վրա",
-      "importance": "LOW",
-      "at": 1797470987297
-    },
     {
       "id": 2061,
       "headline": "Bitcoin-ի ծածկագրման նոր մեթոդը գործնական սպառնալիք չի ներկայացնում",
@@ -1367,6 +1303,12 @@
       "headline": "Bittensor-ն անցել է քվանտակայուն ստորագրությունների և ներդրել kill switch",
       "importance": "LOW",
       "at": 1797634648039
+    },
+    {
+      "id": 2081,
+      "headline": "USDT-ի շրջանառությունը նվազեց 24 ժամում",
+      "importance": "MEDIUM",
+      "at": 1797645260831
     }
   ],
   "morningDay": "2026-12-18",
@@ -1380,6 +1322,6 @@
   "pulseWeek": "2026-12-13",
   "stableAlerts": {
     "USDC": 1797377682694,
-    "USDT": 1794381952654
+    "USDT": 1797645260831
   }
 }
