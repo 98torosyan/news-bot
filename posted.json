@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:46:37.490Z",
+  "updatedAt": "2026-12-19T20:47:13.265Z",
   "posted": {
     "650a9a0a324affa7": {
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
@@ -626,56 +626,6 @@
   "linked": [
     {
       "w": [
-        "base",
-        "blackrock",
-        "coinbase",
-        "etfs",
-        "ibit",
-        "ishares",
-        "launches",
-        "other",
-        "tokens",
-        "tracking"
-      ],
-      "id": 2054,
-      "at": 1797451625261
-    },
-    {
-      "w": [
-        "$16m",
-        "adds",
-        "again",
-        "ark",
-        "buys",
-        "cathie",
-        "circle",
-        "coinbase",
-        "dip",
-        "lows",
-        "one-year",
-        "wood"
-      ],
-      "id": 2055,
-      "at": 1797451625261
-    },
-    {
-      "w": [
-        "crypto",
-        "dutch",
-        "gains",
-        "keeps",
-        "passes",
-        "reform",
-        "senate",
-        "subject",
-        "tax",
-        "unrealized"
-      ],
-      "id": 2056,
-      "at": 1797451625261
-    },
-    {
-      "w": [
         "activities",
         "certain",
         "defi",
@@ -963,8 +913,6 @@
   ],
   "cal": {
     "warned": {
-      "h41@2026-11-19:d1": 1795112791128,
-      "expiry-weekly@2026-11-20:d1": 1795112791128,
       "cot@2026-11-20:d1": 1795193114577,
       "jobless@2026-11-26:d1": 1795635689246,
       "h41@2026-11-26:d1": 1795726061881,
@@ -985,10 +933,6 @@
       "cot@2026-12-18:d1": 1797621934182
     },
     "posts": {
-      "ecb@2026-12-17": {
-        "messageId": 2053,
-        "at": 1797451625261
-      },
       "h41@2026-12-17": {
         "messageId": 2065,
         "at": 1797535771396
@@ -1006,36 +950,9 @@
     "expiryAt": 1797580380041
   },
   "outcomes": [],
-  "outcomeHistory": [
-    {
-      "symbol": "BTC",
-      "headline": "Ledger-ը հաստատել է Taproot բանալիների խոցելիությունը՝ 1,211 BTC վտանգված է",
-      "pctChange": 1.7842261586786041,
-      "postedAt": 1797016254866,
-      "id": 2038,
-      "resolvedAt": 1797070376775
-    }
-  ],
+  "outcomeHistory": [],
   "outcomeDigestWeek": "2026-12-13",
   "recentPosts": [
-    {
-      "id": 2066,
-      "headline": "Kraken-ի մայր ընկերությունը կթողարկի նախա-IPO ընկերությունների թոքեններ",
-      "importance": "LOW",
-      "at": 1797535771396
-    },
-    {
-      "id": 2067,
-      "headline": "Ethereum Foundation-ը Bitcoin-ի կրիպտոգրաֆիայի վրա կործանարար հարձակում է հայտնաբերել",
-      "importance": "LOW",
-      "at": 1797535771396
-    },
-    {
-      "id": 2068,
-      "headline": "CleanSpark-ը վաճառել է 7,442 BTC Տեխասի տվյալների կենտրոնների համար",
-      "importance": "LOW",
-      "at": 1797535771396
-    },
     {
       "id": 2069,
       "headline": "Ճապոնիայի բանկը կարող է բարձրացնել տոկոսադրույքը մինչև 1.50%",
