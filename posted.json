@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:18:08.347Z",
+  "updatedAt": "2026-12-19T13:27:36.967Z",
   "posted": {
     "650a9a0a324affa7": {
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
@@ -622,121 +622,8 @@
       "storyAt": 1797629481000
     }
   },
-  "topics": [
-    {
-      "w": [
-        "$45k",
-        "31-year",
-        "bitcoin",
-        "high",
-        "interest",
-        "japan",
-        "raises",
-        "rates",
-        "reclaims"
-      ],
-      "at": 1797621987048
-    },
-    {
-      "w": [
-        "back",
-        "ceo",
-        "hits",
-        "justin",
-        "liberty",
-        "safe",
-        "simply",
-        "sun",
-        "usd1",
-        "warns",
-        "world"
-      ],
-      "at": 1797622034276
-    },
-    {
-      "w": [
-        "breach",
-        "coinbase",
-        "customer",
-        "data",
-        "drops",
-        "identity",
-        "provider",
-        "verification"
-      ],
-      "at": 1797622312962
-    },
-    {
-      "w": [
-        "bullish",
-        "convert",
-        "equiniti",
-        "issues",
-        "letter",
-        "letting",
-        "no-action",
-        "sec",
-        "shares",
-        "staff",
-        "tokens"
-      ],
-      "at": 1797634738727
-    },
-    {
-      "w": [
-        "bittensor",
-        "emergency",
-        "kill",
-        "quantum-resistant",
-        "signatures",
-        "switch",
-        "upgrades"
-      ],
-      "at": 1797634814823
-    }
-  ],
+  "topics": [],
   "linked": [
-    {
-      "w": [
-        "clears",
-        "hurdle",
-        "key",
-        "payments",
-        "quantum-resistant",
-        "updates",
-        "zcash",
-        "zebra"
-      ],
-      "id": 2050,
-      "at": 1797417963143
-    },
-    {
-      "w": [
-        "admits",
-        "bitcoin",
-        "cash",
-        "downturns",
-        "eyes",
-        "overissuance",
-        "strategy",
-        "strc"
-      ],
-      "id": 2051,
-      "at": 1797417963143
-    },
-    {
-      "w": [
-        "bank",
-        "england",
-        "final",
-        "lays",
-        "stablecoins",
-        "sterling",
-        "terms"
-      ],
-      "id": 2052,
-      "at": 1797417963143
-    },
     {
       "w": [
         "base",
@@ -1131,12 +1018,6 @@
   ],
   "outcomeDigestWeek": "2026-12-13",
   "recentPosts": [
-    {
-      "id": 2061,
-      "headline": "Bitcoin-ի ծածկագրման նոր մեթոդը գործնական սպառնալիք չի ներկայացնում",
-      "importance": "LOW",
-      "at": 1797493245804
-    },
     {
       "id": 2062,
       "headline": "Bank of England-ը հաստատել է 2028 թվականի MPC նիստերի ժամանակացույցը",
