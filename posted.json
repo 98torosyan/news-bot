@@ -1,41 +1,6 @@
 {
-  "updatedAt": "2026-12-19T20:47:13.265Z",
+  "updatedAt": "2026-12-19T23:40:43.891Z",
   "posted": {
-    "650a9a0a324affa7": {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "postedAt": 1796851855349,
-      "storyAt": 1796842800000
-    },
-    "6d3cb32b003ef3ac": {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "postedAt": 1796851855349,
-      "storyAt": 1796842800000
-    },
-    "a28b7c4b6e136f4a": {
-      "title": "Federal Reserve issues FOMC statement",
-      "postedAt": 1796851899341,
-      "storyAt": 1796842800000
-    },
-    "1e1bb2987f589ea2": {
-      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-      "postedAt": 1796851999172,
-      "storyAt": 1796849164000
-    },
-    "ae5659cefcbbe4c9": {
-      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-      "postedAt": 1796851999172,
-      "storyAt": 1796849164000
-    },
-    "6e31f6651747c2f0": {
-      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-      "postedAt": 1796851999172,
-      "storyAt": 1796849164000
-    },
-    "a6759709564cd603": {
-      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-      "postedAt": 1796851999172,
-      "storyAt": 1796849164000
-    },
     "f267e598dcd807cd": {
       "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
       "postedAt": 1796896463396,
@@ -953,18 +918,6 @@
   "outcomeHistory": [],
   "outcomeDigestWeek": "2026-12-13",
   "recentPosts": [
-    {
-      "id": 2069,
-      "headline": "Ճապոնիայի բանկը կարող է բարձրացնել տոկոսադրույքը մինչև 1.50%",
-      "importance": "HIGH",
-      "at": 1797548331557
-    },
-    {
-      "id": 2070,
-      "headline": "SEC-ը հավանություն է տվել DeFi վարկավորմանը՝ առանց նոր կանոնների",
-      "importance": "MEDIUM",
-      "at": 1797548331557
-    },
     {
       "id": 2071,
       "headline": "Block-ը կվճարի 964 միլիոն դոլար Cash App-ի թերացումների համար",
