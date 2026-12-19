@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-19T01:54:23.803Z",
+  "updatedAt": "2026-12-19T07:18:08.347Z",
   "posted": {
-    "63ed671ab5d448f2": {
-      "title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
-      "postedAt": 1796797163559,
-      "storyAt": 1796740274000
-    },
-    "19f2515925d93e19": {
-      "title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
-      "postedAt": 1796797163559,
-      "storyAt": 1796740274000
-    },
-    "c3ebb210c8fd2c1f": {
-      "title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
-      "postedAt": 1796797163559,
-      "storyAt": 1796740274000
-    },
-    "476ca442a97ed377": {
-      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-      "postedAt": 1796797276563,
-      "storyAt": 1796718717000
-    },
-    "ad0cc02c96659407": {
-      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-      "postedAt": 1796797276563,
-      "storyAt": 1796718717000
-    },
-    "1e751f030255104e": {
-      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-      "postedAt": 1796797276563,
-      "storyAt": 1796718717000
-    },
-    "b83f989a6299b1f1": {
-      "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
-      "postedAt": 1796797352679,
-      "storyAt": 1796725912000
-    },
-    "7e5bf50008daeef2": {
-      "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
-      "postedAt": 1796797352679,
-      "storyAt": 1796725912000
-    },
     "650a9a0a324affa7": {
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "postedAt": 1796851855349,
@@ -665,37 +625,6 @@
   "topics": [
     {
       "w": [
-        "bitcoin",
-        "developers",
-        "drop",
-        "dubbed",
-        "plan",
-        "quantum-era",
-        "revised",
-        "tripwire",
-        "upgrade",
-        "waystone"
-      ],
-      "at": 1797604624239
-    },
-    {
-      "w": [
-        "bearish",
-        "bitcoin",
-        "dimon",
-        "fears",
-        "jpmorgan",
-        "july",
-        "positioning",
-        "quantum",
-        "sets",
-        "target",
-        "turns"
-      ],
-      "at": 1797604820916
-    },
-    {
-      "w": [
         "$45k",
         "31-year",
         "bitcoin",
@@ -1311,7 +1240,7 @@
       "at": 1797645260831
     }
   ],
-  "morningDay": "2026-12-18",
+  "morningDay": "2026-12-19",
   "releases": {
     "cpi@2026-11-10": 1794340677348,
     "nfp@2026-12-04": 1796401008539,
