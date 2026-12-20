@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:40:43.891Z",
+  "updatedAt": "2026-12-20T03:09:10.326Z",
   "posted": {
     "f267e598dcd807cd": {
       "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
@@ -591,50 +591,6 @@
   "linked": [
     {
       "w": [
-        "activities",
-        "certain",
-        "defi",
-        "don",
-        "lending",
-        "registration",
-        "require",
-        "sec",
-        "staff"
-      ],
-      "id": 2057,
-      "at": 1797470987297
-    },
-    {
-      "w": [
-        "bank",
-        "charters",
-        "crypto",
-        "firms",
-        "joins",
-        "national",
-        "robinhood",
-        "seeking"
-      ],
-      "id": 2058,
-      "at": 1797470987297
-    },
-    {
-      "w": [
-        "ai-powered",
-        "alert",
-        "cyberattack",
-        "department",
-        "emergency",
-        "hit",
-        "justice",
-        "system",
-        "wave"
-      ],
-      "id": 2059,
-      "at": 1797470987297
-    },
-    {
-      "w": [
         "ai-built",
         "author",
         "bitcoin",
@@ -918,12 +874,6 @@
   "outcomeHistory": [],
   "outcomeDigestWeek": "2026-12-13",
   "recentPosts": [
-    {
-      "id": 2071,
-      "headline": "Block-ը կվճարի 964 միլիոն դոլար Cash App-ի թերացումների համար",
-      "importance": "LOW",
-      "at": 1797559138856
-    },
     {
       "id": 2074,
       "headline": "Bitcoin-ի մշակողները թարմացրել են քվանտային դարաշրջանի Waystone նախագիծը",
