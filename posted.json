@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:09:10.326Z",
+  "updatedAt": "2026-12-20T09:37:49.436Z",
   "posted": {
     "f267e598dcd807cd": {
       "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
@@ -591,24 +591,6 @@
   "linked": [
     {
       "w": [
-        "ai-built",
-        "author",
-        "bitcoin",
-        "claims",
-        "curve",
-        "elliptic",
-        "keys",
-        "method",
-        "paper",
-        "practical",
-        "sees",
-        "threat"
-      ],
-      "id": 2061,
-      "at": 1797493245804
-    },
-    {
-      "w": [
         "2028",
         "committee",
         "dates",
@@ -923,7 +905,7 @@
       "at": 1797645260831
     }
   ],
-  "morningDay": "2026-12-19",
+  "morningDay": "2026-12-20",
   "releases": {
     "cpi@2026-11-10": 1794340677348,
     "nfp@2026-12-04": 1796401008539,
@@ -931,7 +913,7 @@
   },
   "eveningDay": "2026-12-19",
   "numberRejects": {},
-  "pulseWeek": "2026-12-13",
+  "pulseWeek": "2026-12-20",
   "stableAlerts": {
     "USDC": 1797377682694,
     "USDT": 1797645260831
