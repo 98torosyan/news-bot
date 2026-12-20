@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:29:40.602Z",
+  "updatedAt": "2026-12-20T19:30:48.512Z",
   "posted": {
     "e718bdcb1b549ef3": {
       "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
@@ -556,49 +556,6 @@
   "linked": [
     {
       "w": [
-        "buy",
-        "companies",
-        "ipo",
-        "kraken",
-        "parent",
-        "private",
-        "they",
-        "unveils",
-        "way"
-      ],
-      "id": 2066,
-      "at": 1797535771396
-    },
-    {
-      "w": [
-        "attack",
-        "bitcoin",
-        "cryptography",
-        "devastating",
-        "ethereum",
-        "found",
-        "foundation",
-        "much"
-      ],
-      "id": 2067,
-      "at": 1797535771396
-    },
-    {
-      "w": [
-        "442",
-        "585",
-        "btc",
-        "cleanspark",
-        "ercot",
-        "secures",
-        "sells",
-        "texas"
-      ],
-      "id": 2068,
-      "at": 1797535771396
-    },
-    {
-      "w": [
         "2026",
         "asia",
         "bank",
@@ -736,7 +693,6 @@
   ],
   "cal": {
     "warned": {
-      "cot@2026-11-20:d1": 1795193114577,
       "jobless@2026-11-26:d1": 1795635689246,
       "h41@2026-11-26:d1": 1795726061881,
       "expiry-monthly@2026-11-27:d1": 1795726061881,
@@ -756,44 +712,18 @@
       "cot@2026-12-18:d1": 1797621934182
     },
     "posts": {
-      "h41@2026-12-17": {
-        "messageId": 2065,
-        "at": 1797535771396
-      },
-      "expiry-weekly@2026-12-18": {
-        "messageId": 2065,
-        "at": 1797535771396
-      },
       "cot@2026-12-18": {
         "messageId": 2075,
         "at": 1797621934182
       }
     },
-    "digestWeek": "2026-12-13",
+    "digestWeek": "2026-12-20",
     "expiryAt": 1797580380041
   },
   "outcomes": [],
   "outcomeHistory": [],
-  "outcomeDigestWeek": "2026-12-13",
+  "outcomeDigestWeek": "2026-12-20",
   "recentPosts": [
-    {
-      "id": 2076,
-      "headline": "Ճապոնիայում տոկոսադրույքը հասել է 1.5%-ի",
-      "importance": "MEDIUM",
-      "at": 1797621934182
-    },
-    {
-      "id": 2077,
-      "headline": "Justin Sun-ը զգուշացնում է չպահել USD1 սթեյբլքոինը",
-      "importance": "MEDIUM",
-      "at": 1797621934182
-    },
-    {
-      "id": 2078,
-      "headline": "Coinbase-ը դադարեցրել է աշխատանքը նույնականացման մատակարարի հետ տվյալների արտահոսքից հետո",
-      "importance": "MEDIUM",
-      "at": 1797621934182
-    },
     {
       "id": 2079,
       "headline": "SEC-ը թույլատրել է Equiniti-ին և Bullish-ին թոքենացնել բաժնետոմսերը",
