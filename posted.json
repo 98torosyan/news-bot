@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:30:48.512Z",
+  "updatedAt": "2026-12-20T22:59:36.954Z",
   "posted": {
     "e718bdcb1b549ef3": {
       "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
@@ -556,35 +556,6 @@
   "linked": [
     {
       "w": [
-        "2026",
-        "asia",
-        "bank",
-        "calendar",
-        "december",
-        "economic",
-        "expected",
-        "hike",
-        "japan",
-        "rate"
-      ],
-      "id": 2069,
-      "at": 1797548331557
-    },
-    {
-      "w": [
-        "certain",
-        "clarifies",
-        "defi",
-        "lending",
-        "pools",
-        "sec",
-        "securities"
-      ],
-      "id": 2070,
-      "at": 1797548331557
-    },
-    {
-      "w": [
         "$964m",
         "agrees",
         "anti-money",
@@ -725,18 +696,6 @@
   "outcomeDigestWeek": "2026-12-20",
   "recentPosts": [
     {
-      "id": 2079,
-      "headline": "SEC-ը թույլատրել է Equiniti-ին և Bullish-ին թոքենացնել բաժնետոմսերը",
-      "importance": "LOW",
-      "at": 1797634648039
-    },
-    {
-      "id": 2080,
-      "headline": "Bittensor-ն անցել է քվանտակայուն ստորագրությունների և ներդրել kill switch",
-      "importance": "LOW",
-      "at": 1797634648039
-    },
-    {
       "id": 2081,
       "headline": "USDT-ի շրջանառությունը նվազեց 24 ժամում",
       "importance": "MEDIUM",
@@ -745,7 +704,6 @@
   ],
   "morningDay": "2026-12-20",
   "releases": {
-    "cpi@2026-11-10": 1794340677348,
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
   },
