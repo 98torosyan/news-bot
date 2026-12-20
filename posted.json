@@ -1,41 +1,6 @@
 {
-  "updatedAt": "2026-12-20T09:37:49.436Z",
+  "updatedAt": "2026-12-20T15:29:40.602Z",
   "posted": {
-    "f267e598dcd807cd": {
-      "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
-      "postedAt": 1796896463396,
-      "storyAt": 1796895433000
-    },
-    "7475ded9f9dab83f": {
-      "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
-      "postedAt": 1796896463396,
-      "storyAt": 1796895433000
-    },
-    "8800b062d3e0167b": {
-      "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
-      "postedAt": 1796896463396,
-      "storyAt": 1796895433000
-    },
-    "5cd3bab08ab0151c": {
-      "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
-      "postedAt": 1796896517834,
-      "storyAt": 1796831812000
-    },
-    "53801d50950cf254": {
-      "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
-      "postedAt": 1796896517834,
-      "storyAt": 1796831812000
-    },
-    "85cc0d97e53af4c3": {
-      "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
-      "postedAt": 1796896517834,
-      "storyAt": 1796831812000
-    },
-    "d9de8d02350a65ed": {
-      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-      "postedAt": 1796896562415,
-      "storyAt": 1796837400000
-    },
     "e718bdcb1b549ef3": {
       "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
       "postedAt": 1796958041849,
@@ -591,51 +556,6 @@
   "linked": [
     {
       "w": [
-        "2028",
-        "committee",
-        "dates",
-        "monetary",
-        "policy"
-      ],
-      "id": 2062,
-      "at": 1797518843487
-    },
-    {
-      "w": [
-        "addresses",
-        "ahead",
-        "launches",
-        "planned",
-        "quantum-resistant",
-        "shielded",
-        "transactions",
-        "transparent",
-        "upgrade",
-        "zcash"
-      ],
-      "id": 2063,
-      "at": 1797518843487
-    },
-    {
-      "w": [
-        "$42",
-        "$45",
-        "450",
-        "800",
-        "bitcoin",
-        "chip",
-        "low",
-        "price",
-        "rally",
-        "rebounds",
-        "stocks",
-        "wednesday"
-      ],
-      "id": 2064,
-      "at": 1797518843487
-    },
-    {
-      "w": [
         "buy",
         "companies",
         "ipo",
@@ -856,18 +776,6 @@
   "outcomeHistory": [],
   "outcomeDigestWeek": "2026-12-13",
   "recentPosts": [
-    {
-      "id": 2074,
-      "headline": "Bitcoin-ի մշակողները թարմացրել են քվանտային դարաշրջանի Waystone նախագիծը",
-      "importance": "MEDIUM",
-      "at": 1797604564965
-    },
-    {
-      "id": null,
-      "headline": "JPMorgan. Bitcoin-ի դիրքավորումը ռեկորդային նվազել է քվանտային մտավախությունների պատճառով",
-      "importance": "LOW",
-      "at": 1797604564965
-    },
     {
       "id": 2076,
       "headline": "Ճապոնիայում տոկոսադրույքը հասել է 1.5%-ի",
