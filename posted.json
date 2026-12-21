@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T08:15:04.757Z",
+  "updatedAt": "2026-12-21T18:05:44.615Z",
   "posted": {
     "c911118fac0ec930": {
       "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
@@ -510,26 +510,118 @@
       "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
       "postedAt": 1797634814823,
       "storyAt": 1797629481000
+    },
+    "5ebc3d30e40b0375": {
+      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+      "postedAt": 1797876273336,
+      "storyAt": 1797860136000
+    },
+    "643020c8f0c81bd0": {
+      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+      "postedAt": 1797876273336,
+      "storyAt": 1797860136000
+    },
+    "189736b527655a2b": {
+      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+      "postedAt": 1797876273336,
+      "storyAt": 1797860136000
+    },
+    "a0a540b520ba5c2b": {
+      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+      "postedAt": 1797876273336,
+      "storyAt": 1797860136000
+    },
+    "1db6cd69865525a8": {
+      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+      "postedAt": 1797876273336,
+      "storyAt": 1797860136000
+    },
+    "f164e68f04bf29a0": {
+      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+      "postedAt": 1797876273336,
+      "storyAt": 1797860136000
+    },
+    "6d4a9be699aaef4d": {
+      "title": "Coinbase chief Brian Armstrong calls crypto tokens 'noise and speculation'",
+      "postedAt": 1797876303715,
+      "storyAt": 1797871720000
+    },
+    "8ace571bf7f6701c": {
+      "title": "Coinbase chief Brian Armstrong calls crypto tokens 'noise and speculation'",
+      "postedAt": 1797876303715,
+      "storyAt": 1797871720000
+    },
+    "0f7ac83d659cf0ff": {
+      "title": "Coinbase chief Brian Armstrong calls crypto tokens 'noise and speculation'",
+      "postedAt": 1797876303715,
+      "storyAt": 1797871720000
+    },
+    "f0c82d8956959918": {
+      "title": "Coinbase chief Brian Armstrong calls crypto tokens 'noise and speculation'",
+      "postedAt": 1797876303715,
+      "storyAt": 1797871720000
+    },
+    "bc8b13d62ad8e018": {
+      "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
+      "postedAt": 1797876344614,
+      "storyAt": 1797870654000
+    },
+    "27c4aad9973a3baf": {
+      "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
+      "postedAt": 1797876344614,
+      "storyAt": 1797870654000
+    },
+    "38041e0507b23c25": {
+      "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
+      "postedAt": 1797876344614,
+      "storyAt": 1797870654000
     }
   },
-  "topics": [],
-  "linked": [
+  "topics": [
     {
       "w": [
+        "actually",
+        "adam",
+        "back",
         "bitcoin",
-        "developers",
-        "drop",
-        "dubbed",
-        "plan",
-        "quantum-era",
-        "revised",
-        "tripwire",
-        "upgrade",
-        "waystone"
+        "his",
+        "move",
+        "prove",
+        "satoshi",
+        "thinks"
       ],
-      "id": 2074,
-      "at": 1797604564965
+      "at": 1797876273336
     },
+    {
+      "w": [
+        "ceo",
+        "coinbase",
+        "crypto",
+        "noise",
+        "speculation",
+        "tokens",
+        "x2018",
+        "x2019"
+      ],
+      "at": 1797876303715
+    },
+    {
+      "w": [
+        "brokers",
+        "crypto",
+        "falls",
+        "halt",
+        "hong",
+        "kong",
+        "security",
+        "short",
+        "told",
+        "withdrawals"
+      ],
+      "at": 1797876344614
+    }
+  ],
+  "linked": [
     {
       "w": [
         "$45k",
@@ -605,6 +697,51 @@
       ],
       "id": 2080,
       "at": 1797634648039
+    },
+    {
+      "w": [
+        "actually",
+        "adam",
+        "back",
+        "bitcoin",
+        "his",
+        "move",
+        "prove",
+        "satoshi",
+        "thinks"
+      ],
+      "id": 2088,
+      "at": 1797876201798
+    },
+    {
+      "w": [
+        "ceo",
+        "coinbase",
+        "crypto",
+        "noise",
+        "speculation",
+        "tokens",
+        "x2018",
+        "x2019"
+      ],
+      "id": 2089,
+      "at": 1797876201798
+    },
+    {
+      "w": [
+        "brokers",
+        "crypto",
+        "falls",
+        "halt",
+        "hong",
+        "kong",
+        "security",
+        "short",
+        "told",
+        "withdrawals"
+      ],
+      "id": 2090,
+      "at": 1797876201798
     }
   ],
   "cal": {
@@ -636,16 +773,46 @@
     "digestWeek": "2026-12-20",
     "expiryAt": 1797580380041
   },
-  "outcomes": [],
+  "outcomes": [
+    {
+      "id": 2088,
+      "chatId": "@AlphaTerminalNews",
+      "symbol": "BTC",
+      "coinId": "bitcoin",
+      "priceAtPost": 44846,
+      "postedAt": 1797876201798,
+      "dueAt": 1797905001798,
+      "headline": "Adam Back-ը կարծում է, որ Satoshi-ն կտեղաշարժի իր BTC-ն"
+    }
+  ],
   "outcomeHistory": [],
   "outcomeDigestWeek": "2026-12-20",
-  "recentPosts": [],
+  "recentPosts": [
+    {
+      "id": 2088,
+      "headline": "Adam Back-ը կարծում է, որ Satoshi-ն կտեղաշարժի իր BTC-ն",
+      "importance": "HIGH",
+      "at": 1797876201798
+    },
+    {
+      "id": 2089,
+      "headline": "Coinbase-ի Brian Armstrong-ը թոքեններն անվանել է «աղմուկ և սպեկուլյացիա»",
+      "importance": "MEDIUM",
+      "at": 1797876201798
+    },
+    {
+      "id": 2090,
+      "headline": "Հոնկոնգում կրիպտոբրոքերներին կարգադրել են կասեցնել ելքագրումները անվտանգության թերությունների դեպքում",
+      "importance": "MEDIUM",
+      "at": 1797876201798
+    }
+  ],
   "morningDay": "2026-12-21",
   "releases": {
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
   },
-  "eveningDay": "2026-12-19",
+  "eveningDay": "2026-12-21",
   "numberRejects": {},
   "pulseWeek": "2026-12-20",
   "stableAlerts": {
