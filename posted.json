@@ -1,96 +1,6 @@
 {
-  "updatedAt": "2026-12-21T18:05:44.615Z",
+  "updatedAt": "2026-12-22T00:56:37.983Z",
   "posted": {
-    "c911118fac0ec930": {
-      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-      "postedAt": 1797016348750,
-      "storyAt": 1796994897000
-    },
-    "a24334e10de8aec3": {
-      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-      "postedAt": 1797016348750,
-      "storyAt": 1796994897000
-    },
-    "b5c40d9f0005cf9c": {
-      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-      "postedAt": 1797016348750,
-      "storyAt": 1796994897000
-    },
-    "7266b061b4c4a061": {
-      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-      "postedAt": 1797016348750,
-      "storyAt": 1796994897000
-    },
-    "30c9e24a5a69095f": {
-      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-      "postedAt": 1797016348750,
-      "storyAt": 1796994897000
-    },
-    "963d96ac48a55e37": {
-      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-      "postedAt": 1797016348750,
-      "storyAt": 1796994897000
-    },
-    "ae661cabd8af5ab4": {
-      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-      "postedAt": 1797016348750,
-      "storyAt": 1796994897000
-    },
-    "df110f830c445e47": {
-      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-      "postedAt": 1797016348750,
-      "storyAt": 1796994897000
-    },
-    "600e429b6f68b839": {
-      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-      "postedAt": 1797016408585,
-      "storyAt": 1797011482000
-    },
-    "6685384c44ef6401": {
-      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-      "postedAt": 1797016408585,
-      "storyAt": 1797011482000
-    },
-    "4bd97ab33d9259bf": {
-      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-      "postedAt": 1797016408585,
-      "storyAt": 1797011482000
-    },
-    "9c07f417a7fa80a9": {
-      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-      "postedAt": 1797016408585,
-      "storyAt": 1797011482000
-    },
-    "44d5555905f9109a": {
-      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-      "postedAt": 1797016408585,
-      "storyAt": 1797011482000
-    },
-    "7c1f68e3ca5a0e89": {
-      "title": "Washington state judge rules Coinbase staking is not a security",
-      "postedAt": 1797016441687,
-      "storyAt": 1796980493000
-    },
-    "353c8821d3a420b7": {
-      "title": "Washington state judge rules Coinbase staking is not a security",
-      "postedAt": 1797016441687,
-      "storyAt": 1796980493000
-    },
-    "053c9ee76389864b": {
-      "title": "Washington state judge rules Coinbase staking is not a security",
-      "postedAt": 1797016441687,
-      "storyAt": 1796980493000
-    },
-    "2df6d7c4ddb4e4b4": {
-      "title": "Washington state judge rules Coinbase staking is not a security",
-      "postedAt": 1797016441687,
-      "storyAt": 1796980493000
-    },
-    "5d508d68d2b6a238": {
-      "title": "Washington state judge rules Coinbase staking is not a security",
-      "postedAt": 1797016441687,
-      "storyAt": 1796980493000
-    },
     "59a0d385fd694b34": {
       "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
       "postedAt": 1797070406206,
@@ -575,6 +485,56 @@
       "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
       "postedAt": 1797876344614,
       "storyAt": 1797870654000
+    },
+    "b162bde61277ad20": {
+      "title": "US Congress passes bill to ban prediction market bets on war, death",
+      "postedAt": 1797900944951,
+      "storyAt": 1797889233000
+    },
+    "d9973f643a1e957f": {
+      "title": "US Congress passes bill to ban prediction market bets on war, death",
+      "postedAt": 1797900944951,
+      "storyAt": 1797889233000
+    },
+    "94abae8a2e3bdf55": {
+      "title": "US Congress passes bill to ban prediction market bets on war, death",
+      "postedAt": 1797900944951,
+      "storyAt": 1797889233000
+    },
+    "f5fa8a6f62958723": {
+      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+      "postedAt": 1797900972423,
+      "storyAt": 1797855292000
+    },
+    "185713035648793b": {
+      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+      "postedAt": 1797900972423,
+      "storyAt": 1797855292000
+    },
+    "94bef59980439b63": {
+      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+      "postedAt": 1797900972423,
+      "storyAt": 1797855292000
+    },
+    "8695e0e50c55dcf6": {
+      "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
+      "postedAt": 1797900997982,
+      "storyAt": 1797868655000
+    },
+    "02189a3e64b096c2": {
+      "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
+      "postedAt": 1797900997982,
+      "storyAt": 1797868655000
+    },
+    "f42f4d4e28cab155": {
+      "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
+      "postedAt": 1797900997982,
+      "storyAt": 1797868655000
+    },
+    "e3d9259cdeaf6099": {
+      "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
+      "postedAt": 1797900997982,
+      "storyAt": 1797868655000
     }
   },
   "topics": [
@@ -619,85 +579,52 @@
         "withdrawals"
       ],
       "at": 1797876344614
+    },
+    {
+      "w": [
+        "ban",
+        "bets",
+        "bill",
+        "congress",
+        "death",
+        "market",
+        "passes",
+        "prediction",
+        "war"
+      ],
+      "at": 1797900944951
+    },
+    {
+      "w": [
+        "business",
+        "coinbase",
+        "kakao",
+        "korean",
+        "partner",
+        "pay",
+        "stablecoin",
+        "won"
+      ],
+      "at": 1797900972423
+    },
+    {
+      "w": [
+        "$68",
+        "000",
+        "300",
+        "500",
+        "accumulating",
+        "bitcoin",
+        "boosts",
+        "btc",
+        "purchases",
+        "strategy",
+        "weekly"
+      ],
+      "at": 1797900997982
     }
   ],
   "linked": [
-    {
-      "w": [
-        "$45k",
-        "31-year",
-        "bitcoin",
-        "high",
-        "interest",
-        "japan",
-        "raises",
-        "rates",
-        "reclaims"
-      ],
-      "id": 2076,
-      "at": 1797621934182
-    },
-    {
-      "w": [
-        "back",
-        "ceo",
-        "hits",
-        "justin",
-        "liberty",
-        "safe",
-        "simply",
-        "sun",
-        "usd1",
-        "warns",
-        "world"
-      ],
-      "id": 2077,
-      "at": 1797621934182
-    },
-    {
-      "w": [
-        "breach",
-        "coinbase",
-        "customer",
-        "data",
-        "drops",
-        "identity",
-        "provider",
-        "verification"
-      ],
-      "id": 2078,
-      "at": 1797621934182
-    },
-    {
-      "w": [
-        "bullish",
-        "convert",
-        "equiniti",
-        "issues",
-        "letter",
-        "letting",
-        "no-action",
-        "sec",
-        "shares",
-        "staff",
-        "tokens"
-      ],
-      "id": 2079,
-      "at": 1797634648039
-    },
-    {
-      "w": [
-        "bittensor",
-        "emergency",
-        "kill",
-        "quantum-resistant",
-        "signatures",
-        "switch",
-        "upgrades"
-      ],
-      "id": 2080,
-      "at": 1797634648039
-    },
     {
       "w": [
         "actually",
@@ -742,6 +669,52 @@
       ],
       "id": 2090,
       "at": 1797876201798
+    },
+    {
+      "w": [
+        "ban",
+        "bets",
+        "bill",
+        "congress",
+        "death",
+        "market",
+        "passes",
+        "prediction",
+        "war"
+      ],
+      "id": 2091,
+      "at": 1797900901942
+    },
+    {
+      "w": [
+        "business",
+        "coinbase",
+        "kakao",
+        "korean",
+        "partner",
+        "pay",
+        "stablecoin",
+        "won"
+      ],
+      "id": 2092,
+      "at": 1797900901942
+    },
+    {
+      "w": [
+        "$68",
+        "000",
+        "300",
+        "500",
+        "accumulating",
+        "bitcoin",
+        "boosts",
+        "btc",
+        "purchases",
+        "strategy",
+        "weekly"
+      ],
+      "id": 2093,
+      "at": 1797900901942
     }
   ],
   "cal": {
@@ -764,12 +737,7 @@
       "expiry-weekly@2026-12-18:d1": 1797535771396,
       "cot@2026-12-18:d1": 1797621934182
     },
-    "posts": {
-      "cot@2026-12-18": {
-        "messageId": 2075,
-        "at": 1797621934182
-      }
-    },
+    "posts": {},
     "digestWeek": "2026-12-20",
     "expiryAt": 1797580380041
   },
@@ -805,6 +773,24 @@
       "headline": "Հոնկոնգում կրիպտոբրոքերներին կարգադրել են կասեցնել ելքագրումները անվտանգության թերությունների դեպքում",
       "importance": "MEDIUM",
       "at": 1797876201798
+    },
+    {
+      "id": 2091,
+      "headline": "ԱՄՆ Կոնգրեսն արգելում է մահվան և պատերազմի վերաբերյալ prediction markets-ը",
+      "importance": "MEDIUM",
+      "at": 1797900901942
+    },
+    {
+      "id": 2092,
+      "headline": "Coinbase-ը և Kakao Pay-ը կստեղծեն կորեական վոնով ապահովված stablecoin",
+      "importance": "MEDIUM",
+      "at": 1797900901942
+    },
+    {
+      "id": 2093,
+      "headline": "Strategy-ն գնել է 1,500 BTC՝ հասցնելով պահուստները 855,000-ի",
+      "importance": "MEDIUM",
+      "at": 1797900901942
     }
   ],
   "morningDay": "2026-12-21",
