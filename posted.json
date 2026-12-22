@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:13:43.716Z",
+  "updatedAt": "2026-12-22T20:57:39.848Z",
   "posted": {
     "6aa9e76c94054315": {
       "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
@@ -600,46 +600,54 @@
       "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
       "postedAt": 1797952423715,
       "storyAt": 1797939644000
+    },
+    "0010a2e4b194399f": {
+      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+      "postedAt": 1797973010514,
+      "storyAt": 1797952693000
+    },
+    "4ccfc3d8678d065b": {
+      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+      "postedAt": 1797973010514,
+      "storyAt": 1797952693000
+    },
+    "c885914caa43b260": {
+      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+      "postedAt": 1797973010514,
+      "storyAt": 1797952693000
+    },
+    "dbba3fdf1b7bec12": {
+      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+      "postedAt": 1797973038766,
+      "storyAt": 1797933907000
+    },
+    "6c79819dd6a38bb3": {
+      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+      "postedAt": 1797973038766,
+      "storyAt": 1797933907000
+    },
+    "cf0d5b4d1aa5f913": {
+      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+      "postedAt": 1797973038766,
+      "storyAt": 1797933907000
+    },
+    "f61b5d08a3fb85b3": {
+      "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
+      "postedAt": 1797973059848,
+      "storyAt": 1797956612000
+    },
+    "53dad42e6211bf0a": {
+      "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
+      "postedAt": 1797973059848,
+      "storyAt": 1797956612000
+    },
+    "d1e0a8134dc969a8": {
+      "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
+      "postedAt": 1797973059848,
+      "storyAt": 1797956612000
     }
   },
   "topics": [
-    {
-      "w": [
-        "all",
-        "bitmine",
-        "controls",
-        "eth",
-        "ethereum",
-        "lee",
-        "tom"
-      ],
-      "at": 1797923698582
-    },
-    {
-      "w": [
-        "admits",
-        "app",
-        "bitcoin",
-        "boosting",
-        "cash",
-        "fraud",
-        "head"
-      ],
-      "at": 1797923868907
-    },
-    {
-      "w": [
-        "bipartisan",
-        "cftc",
-        "commissioners",
-        "confirms",
-        "overnight",
-        "sec",
-        "senate",
-        "vote"
-      ],
-      "at": 1797923897729
-    },
     {
       "w": [
         "$1.2b",
@@ -679,6 +687,47 @@
         "treasury"
       ],
       "at": 1797952423715
+    },
+    {
+      "w": [
+        "$45k",
+        "bitcoin",
+        "holds",
+        "left",
+        "leverage",
+        "market",
+        "near"
+      ],
+      "at": 1797973010514
+    },
+    {
+      "w": [
+        "americans",
+        "crypto",
+        "doj",
+        "domains",
+        "ponzi",
+        "scheme",
+        "seizes",
+        "targeting",
+        "used",
+        "web"
+      ],
+      "at": 1797973038766
+    },
+    {
+      "w": [
+        "california",
+        "cftc",
+        "fight",
+        "kalshi",
+        "reaches",
+        "sports",
+        "states",
+        "sues",
+        "trading"
+      ],
+      "at": 1797973059848
     }
   ],
   "linked": [
@@ -855,6 +904,35 @@
       ],
       "id": 2101,
       "at": 1797952277805
+    },
+    {
+      "w": [
+        "$45k",
+        "bitcoin",
+        "holds",
+        "left",
+        "leverage",
+        "market",
+        "near"
+      ],
+      "id": 2102,
+      "at": 1797972963285
+    },
+    {
+      "w": [
+        "americans",
+        "crypto",
+        "doj",
+        "domains",
+        "ponzi",
+        "scheme",
+        "seizes",
+        "targeting",
+        "used",
+        "web"
+      ],
+      "id": 2103,
+      "at": 1797972963285
     }
   ],
   "cal": {
@@ -965,6 +1043,24 @@
       "headline": "Հարավկորեական Bitmax-ը կվաճառի իր բոլոր BTC պահուստները",
       "importance": "MEDIUM",
       "at": 1797952277805
+    },
+    {
+      "id": 2102,
+      "headline": "BTC-ի գինը $45,000-ի մոտ է՝ գրանցելով վատագույն եռամսյակը 2022-ից",
+      "importance": "MEDIUM",
+      "at": 1797972963285
+    },
+    {
+      "id": 2103,
+      "headline": "DOJ-ն առգրավել է կրիպտո Ponzi սխեմայի 48 դոմեյն",
+      "importance": "MEDIUM",
+      "at": 1797972963285
+    },
+    {
+      "id": null,
+      "headline": "CFTC-ն դատի է տվել California-ին Kalshi-ի պայմանագրերի պատճառով",
+      "importance": "MEDIUM",
+      "at": 1797972963285
     }
   ],
   "morningDay": "2026-12-22",
