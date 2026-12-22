@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:56:37.983Z",
+  "updatedAt": "2026-12-22T07:18:17.729Z",
   "posted": {
     "59a0d385fd694b34": {
       "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
@@ -535,51 +535,49 @@
       "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
       "postedAt": 1797900997982,
       "storyAt": 1797868655000
+    },
+    "e96befcfab9118c7": {
+      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+      "postedAt": 1797923698582,
+      "storyAt": 1797863321000
+    },
+    "3a1cbf6ff265ad00": {
+      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+      "postedAt": 1797923698582,
+      "storyAt": 1797863321000
+    },
+    "fcaac1b2947fa936": {
+      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+      "postedAt": 1797923698582,
+      "storyAt": 1797863321000
+    },
+    "0fdb73ff491ec51c": {
+      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+      "postedAt": 1797923698582,
+      "storyAt": 1797863321000
+    },
+    "3e9f71ff42ac9777": {
+      "title": "Cash App’s head of Bitcoin admits ‘FRAUD BOOSTING’",
+      "postedAt": 1797923868907,
+      "storyAt": 1797880561000
+    },
+    "6e69f95cd2d4bd10": {
+      "title": "Cash App’s head of Bitcoin admits ‘FRAUD BOOSTING’",
+      "postedAt": 1797923868907,
+      "storyAt": 1797880561000
+    },
+    "22c9283cb38e0474": {
+      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+      "postedAt": 1797923897729,
+      "storyAt": 1797857298000
+    },
+    "f020a9b2ded196fe": {
+      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+      "postedAt": 1797923897729,
+      "storyAt": 1797857298000
     }
   },
   "topics": [
-    {
-      "w": [
-        "actually",
-        "adam",
-        "back",
-        "bitcoin",
-        "his",
-        "move",
-        "prove",
-        "satoshi",
-        "thinks"
-      ],
-      "at": 1797876273336
-    },
-    {
-      "w": [
-        "ceo",
-        "coinbase",
-        "crypto",
-        "noise",
-        "speculation",
-        "tokens",
-        "x2018",
-        "x2019"
-      ],
-      "at": 1797876303715
-    },
-    {
-      "w": [
-        "brokers",
-        "crypto",
-        "falls",
-        "halt",
-        "hong",
-        "kong",
-        "security",
-        "short",
-        "told",
-        "withdrawals"
-      ],
-      "at": 1797876344614
-    },
     {
       "w": [
         "ban",
@@ -622,6 +620,43 @@
         "weekly"
       ],
       "at": 1797900997982
+    },
+    {
+      "w": [
+        "all",
+        "bitmine",
+        "controls",
+        "eth",
+        "ethereum",
+        "lee",
+        "tom"
+      ],
+      "at": 1797923698582
+    },
+    {
+      "w": [
+        "admits",
+        "app",
+        "bitcoin",
+        "boosting",
+        "cash",
+        "fraud",
+        "head"
+      ],
+      "at": 1797923868907
+    },
+    {
+      "w": [
+        "bipartisan",
+        "cftc",
+        "commissioners",
+        "confirms",
+        "overnight",
+        "sec",
+        "senate",
+        "vote"
+      ],
+      "at": 1797923897729
     }
   ],
   "linked": [
@@ -715,6 +750,46 @@
       ],
       "id": 2093,
       "at": 1797900901942
+    },
+    {
+      "w": [
+        "all",
+        "bitmine",
+        "controls",
+        "eth",
+        "ethereum",
+        "lee",
+        "tom"
+      ],
+      "id": 2096,
+      "at": 1797923644377
+    },
+    {
+      "w": [
+        "admits",
+        "app",
+        "bitcoin",
+        "boosting",
+        "cash",
+        "fraud",
+        "head"
+      ],
+      "id": 2097,
+      "at": 1797923644377
+    },
+    {
+      "w": [
+        "bipartisan",
+        "cftc",
+        "commissioners",
+        "confirms",
+        "overnight",
+        "sec",
+        "senate",
+        "vote"
+      ],
+      "id": 2098,
+      "at": 1797923644377
     }
   ],
   "cal": {
@@ -741,19 +816,17 @@
     "digestWeek": "2026-12-20",
     "expiryAt": 1797580380041
   },
-  "outcomes": [
+  "outcomes": [],
+  "outcomeHistory": [
     {
-      "id": 2088,
-      "chatId": "@AlphaTerminalNews",
       "symbol": "BTC",
-      "coinId": "bitcoin",
-      "priceAtPost": 44846,
+      "headline": "Adam Back-ը կարծում է, որ Satoshi-ն կտեղաշարժի իր BTC-ն",
+      "pctChange": -0.16946884894973913,
       "postedAt": 1797876201798,
-      "dueAt": 1797905001798,
-      "headline": "Adam Back-ը կարծում է, որ Satoshi-ն կտեղաշարժի իր BTC-ն"
+      "id": 2088,
+      "resolvedAt": 1797923644377
     }
   ],
-  "outcomeHistory": [],
   "outcomeDigestWeek": "2026-12-20",
   "recentPosts": [
     {
@@ -791,9 +864,27 @@
       "headline": "Strategy-ն գնել է 1,500 BTC՝ հասցնելով պահուստները 855,000-ի",
       "importance": "MEDIUM",
       "at": 1797900901942
+    },
+    {
+      "id": 2096,
+      "headline": "BitMine-ը տիրապետում է ամբողջ ETH-ի 5%-ին 17-ամսյա գնումներից հետո",
+      "importance": "MEDIUM",
+      "at": 1797923644377
+    },
+    {
+      "id": 2097,
+      "headline": "Cash App-ի բիթքոինի ղեկավարն ընդունել է խարդախության խթանումը",
+      "importance": "LOW",
+      "at": 1797923644377
+    },
+    {
+      "id": 2098,
+      "headline": "Սենատը հաստատել է SEC-ի և CFTC-ի նոր հանձնակատարներին",
+      "importance": "LOW",
+      "at": 1797923644377
     }
   ],
-  "morningDay": "2026-12-21",
+  "morningDay": "2026-12-22",
   "releases": {
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
