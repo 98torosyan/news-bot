@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-22T07:18:17.729Z",
+  "updatedAt": "2026-12-22T15:13:43.716Z",
   "posted": {
-    "59a0d385fd694b34": {
-      "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
-      "postedAt": 1797070406206,
-      "storyAt": 1797014361000
-    },
-    "5dd1c5cb98bb0195": {
-      "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
-      "postedAt": 1797070406206,
-      "storyAt": 1797014361000
-    },
-    "f55917c226f1d159": {
-      "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
-      "postedAt": 1797070406206,
-      "storyAt": 1797014361000
-    },
     "6aa9e76c94054315": {
       "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
       "postedAt": 1797303850055,
@@ -575,52 +560,49 @@
       "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
       "postedAt": 1797923897729,
       "storyAt": 1797857298000
+    },
+    "792ba21e8f41a81c": {
+      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+      "postedAt": 1797952353967,
+      "storyAt": 1797944217000
+    },
+    "f59ee0a8abd14be2": {
+      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+      "postedAt": 1797952353967,
+      "storyAt": 1797944217000
+    },
+    "020c816a4f520ad1": {
+      "title": "SoFi's stablecoin takes on Circle's USDC for institutional crypto settlement at EDX",
+      "postedAt": 1797952386076,
+      "storyAt": 1797914409000
+    },
+    "d9c6a0ff3be8a5a3": {
+      "title": "SoFi's stablecoin takes on Circle's USDC for institutional crypto settlement at EDX",
+      "postedAt": 1797952386076,
+      "storyAt": 1797914409000
+    },
+    "ac090f4237eca21f": {
+      "title": "SoFi's stablecoin takes on Circle's USDC for institutional crypto settlement at EDX",
+      "postedAt": 1797952386076,
+      "storyAt": 1797914409000
+    },
+    "e6679faa8317919a": {
+      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "postedAt": 1797952423715,
+      "storyAt": 1797939644000
+    },
+    "0ac852aac0d6515f": {
+      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "postedAt": 1797952423715,
+      "storyAt": 1797939644000
+    },
+    "c308616a8fefcaf4": {
+      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "postedAt": 1797952423715,
+      "storyAt": 1797939644000
     }
   },
   "topics": [
-    {
-      "w": [
-        "ban",
-        "bets",
-        "bill",
-        "congress",
-        "death",
-        "market",
-        "passes",
-        "prediction",
-        "war"
-      ],
-      "at": 1797900944951
-    },
-    {
-      "w": [
-        "business",
-        "coinbase",
-        "kakao",
-        "korean",
-        "partner",
-        "pay",
-        "stablecoin",
-        "won"
-      ],
-      "at": 1797900972423
-    },
-    {
-      "w": [
-        "$68",
-        "000",
-        "300",
-        "500",
-        "accumulating",
-        "bitcoin",
-        "boosts",
-        "btc",
-        "purchases",
-        "strategy",
-        "weekly"
-      ],
-      "at": 1797900997982
-    },
     {
       "w": [
         "all",
@@ -657,6 +639,46 @@
         "vote"
       ],
       "at": 1797923897729
+    },
+    {
+      "w": [
+        "$1.2b",
+        "$100m",
+        "bitgo",
+        "crypto",
+        "digital",
+        "galaxy",
+        "judge",
+        "merger",
+        "must",
+        "pay",
+        "rules",
+        "scrapping"
+      ],
+      "at": 1797952353967
+    },
+    {
+      "w": [
+        "crypto",
+        "off-exchange",
+        "settlement",
+        "works"
+      ],
+      "at": 1797952386076
+    },
+    {
+      "w": [
+        "all",
+        "bitcoin",
+        "firm",
+        "korea",
+        "plans",
+        "sell",
+        "south",
+        "top",
+        "treasury"
+      ],
+      "at": 1797952423715
     }
   ],
   "linked": [
@@ -790,6 +812,49 @@
       ],
       "id": 2098,
       "at": 1797923644377
+    },
+    {
+      "w": [
+        "$1.2b",
+        "$100m",
+        "bitgo",
+        "crypto",
+        "digital",
+        "galaxy",
+        "judge",
+        "merger",
+        "must",
+        "pay",
+        "rules",
+        "scrapping"
+      ],
+      "id": 2099,
+      "at": 1797952277805
+    },
+    {
+      "w": [
+        "crypto",
+        "off-exchange",
+        "settlement",
+        "works"
+      ],
+      "id": 2100,
+      "at": 1797952277805
+    },
+    {
+      "w": [
+        "all",
+        "bitcoin",
+        "firm",
+        "korea",
+        "plans",
+        "sell",
+        "south",
+        "top",
+        "treasury"
+      ],
+      "id": 2101,
+      "at": 1797952277805
     }
   ],
   "cal": {
@@ -882,6 +947,24 @@
       "headline": "Սենատը հաստատել է SEC-ի և CFTC-ի նոր հանձնակատարներին",
       "importance": "LOW",
       "at": 1797923644377
+    },
+    {
+      "id": 2099,
+      "headline": "Galaxy Digital-ը $100 մլն կվճարի BitGo-ին չեղարկված միաձուլման համար",
+      "importance": "LOW",
+      "at": 1797952277805
+    },
+    {
+      "id": 2100,
+      "headline": "SoFi-ի սթեյբլքոյնը EDX-ում կմրցի USDC-ի հետ ինստիտուցիոնալ հաշվարկների համար",
+      "importance": "MEDIUM",
+      "at": 1797952277805
+    },
+    {
+      "id": 2101,
+      "headline": "Հարավկորեական Bitmax-ը կվաճառի իր բոլոր BTC պահուստները",
+      "importance": "MEDIUM",
+      "at": 1797952277805
     }
   ],
   "morningDay": "2026-12-22",
