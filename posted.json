@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T06:55:37.581Z",
+  "updatedAt": "2026-12-23T14:36:51.209Z",
   "posted": {
     "6aa9e76c94054315": {
       "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
@@ -650,60 +650,65 @@
       "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
       "postedAt": 1797987555142,
       "storyAt": 1797983400000
+    },
+    "34d86deba10bfc97": {
+      "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+      "postedAt": 1798036562297,
+      "storyAt": 1798022630000
+    },
+    "6a03550cf439e1b4": {
+      "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+      "postedAt": 1798036562297,
+      "storyAt": 1798022630000
+    },
+    "45b766675b41e081": {
+      "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+      "postedAt": 1798036562297,
+      "storyAt": 1798022630000
+    },
+    "a9fc0cbdae402d6e": {
+      "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+      "postedAt": 1798036562297,
+      "storyAt": 1798022630000
+    },
+    "cc1664fff3bf41e7": {
+      "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+      "postedAt": 1798036611208,
+      "storyAt": 1798011107000
+    },
+    "9bbdba1b2a4ad3db": {
+      "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+      "postedAt": 1798036611208,
+      "storyAt": 1798011107000
     }
   },
   "topics": [
     {
       "w": [
-        "$45k",
+        "anthropic",
         "bitcoin",
-        "holds",
-        "left",
-        "leverage",
-        "market",
-        "near"
+        "cryptography",
+        "efforts",
+        "highlights",
+        "post-quantum",
+        "surge",
+        "zcash"
       ],
-      "at": 1797973010514
+      "at": 1798036562297
     },
     {
       "w": [
-        "americans",
         "crypto",
-        "doj",
-        "domains",
-        "ponzi",
-        "scheme",
-        "seizes",
-        "targeting",
-        "used",
-        "web"
+        "financial",
+        "firms",
+        "lawmakers",
+        "mission",
+        "no-fail",
+        "press",
+        "quantum",
+        "readiness"
       ],
-      "at": 1797973038766
-    },
-    {
-      "w": [
-        "california",
-        "cftc",
-        "fight",
-        "kalshi",
-        "reaches",
-        "sports",
-        "states",
-        "sues",
-        "trading"
-      ],
-      "at": 1797973059848
-    },
-    {
-      "w": [
-        "2026",
-        "meeting",
-        "minutes",
-        "monetary",
-        "october",
-        "policy"
-      ],
-      "at": 1797987555142
+      "at": 1798036611208
     }
   ],
   "linked": [
@@ -921,6 +926,35 @@
       ],
       "id": 2104,
       "at": 1797987498343
+    },
+    {
+      "w": [
+        "anthropic",
+        "bitcoin",
+        "cryptography",
+        "efforts",
+        "highlights",
+        "post-quantum",
+        "surge",
+        "zcash"
+      ],
+      "id": 2106,
+      "at": 1798036514528
+    },
+    {
+      "w": [
+        "crypto",
+        "financial",
+        "firms",
+        "lawmakers",
+        "mission",
+        "no-fail",
+        "press",
+        "quantum",
+        "readiness"
+      ],
+      "id": 2107,
+      "at": 1798036514528
     }
   ],
   "cal": {
@@ -1055,6 +1089,18 @@
       "headline": "Bank of Japan-ի 2026թ. հոկտեմբերյան նիստի արձանագրությունը",
       "importance": "HIGH",
       "at": 1797987498343
+    },
+    {
+      "id": 2106,
+      "headline": "Zcash և BTC գներն աճել են Anthropic-ի հայտարարության ֆոնին",
+      "importance": "MEDIUM",
+      "at": 1798036514528
+    },
+    {
+      "id": 2107,
+      "headline": "ԱՄՆ օրենսդիրները պահանջում են պատրաստվել քվանտային սպառնալիքներին",
+      "importance": "LOW",
+      "at": 1798036514528
     }
   ],
   "morningDay": "2026-12-23",
