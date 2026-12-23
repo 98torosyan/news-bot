@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:57:39.848Z",
+  "updatedAt": "2026-12-23T00:59:15.143Z",
   "posted": {
     "6aa9e76c94054315": {
       "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
@@ -645,6 +645,11 @@
       "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
       "postedAt": 1797973059848,
       "storyAt": 1797956612000
+    },
+    "d8ce2b91a1825ba5": {
+      "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
+      "postedAt": 1797987555142,
+      "storyAt": 1797983400000
     }
   },
   "topics": [
@@ -728,6 +733,17 @@
         "trading"
       ],
       "at": 1797973059848
+    },
+    {
+      "w": [
+        "2026",
+        "meeting",
+        "minutes",
+        "monetary",
+        "october",
+        "policy"
+      ],
+      "at": 1797987555142
     }
   ],
   "linked": [
@@ -933,6 +949,18 @@
       ],
       "id": 2103,
       "at": 1797972963285
+    },
+    {
+      "w": [
+        "2026",
+        "meeting",
+        "minutes",
+        "monetary",
+        "october",
+        "policy"
+      ],
+      "id": 2104,
+      "at": 1797987498343
     }
   ],
   "cal": {
@@ -1061,6 +1089,12 @@
       "headline": "CFTC-ն դատի է տվել California-ին Kalshi-ի պայմանագրերի պատճառով",
       "importance": "MEDIUM",
       "at": 1797972963285
+    },
+    {
+      "id": 2104,
+      "headline": "Bank of Japan-ի 2026թ. հոկտեմբերյան նիստի արձանագրությունը",
+      "importance": "HIGH",
+      "at": 1797987498343
     }
   ],
   "morningDay": "2026-12-22",
