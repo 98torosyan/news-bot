@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:36:51.209Z",
+  "updatedAt": "2026-12-23T20:23:05.471Z",
   "posted": {
     "6aa9e76c94054315": {
       "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
@@ -680,6 +680,26 @@
       "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
       "postedAt": 1798036611208,
       "storyAt": 1798011107000
+    },
+    "83a0bca42f49b691": {
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "postedAt": 1798057385470,
+      "storyAt": 1798049308000
+    },
+    "4bc6c6f6a9812c49": {
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "postedAt": 1798057385470,
+      "storyAt": 1798049308000
+    },
+    "278e6dfc68173030": {
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "postedAt": 1798057385470,
+      "storyAt": 1798049308000
+    },
+    "a821105c31832721": {
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "postedAt": 1798057385470,
+      "storyAt": 1798049308000
     }
   },
   "topics": [
@@ -709,6 +729,21 @@
         "readiness"
       ],
       "at": 1798036611208
+    },
+    {
+      "w": [
+        "crypto",
+        "holdings",
+        "law",
+        "older",
+        "signs",
+        "tax",
+        "two",
+        "ukraine",
+        "ways",
+        "zelenskyy"
+      ],
+      "at": 1798057385470
     }
   ],
   "linked": [
@@ -955,6 +990,22 @@
       ],
       "id": 2107,
       "at": 1798036514528
+    },
+    {
+      "w": [
+        "crypto",
+        "holdings",
+        "law",
+        "older",
+        "signs",
+        "tax",
+        "two",
+        "ukraine",
+        "ways",
+        "zelenskyy"
+      ],
+      "id": 2109,
+      "at": 1798057306362
     }
   ],
   "cal": {
@@ -975,9 +1026,15 @@
       "jobless@2026-12-17:d1": 1797451625261,
       "h41@2026-12-17:d1": 1797535771396,
       "expiry-weekly@2026-12-18:d1": 1797535771396,
-      "cot@2026-12-18:d1": 1797621934182
+      "cot@2026-12-18:d1": 1797621934182,
+      "jobless@2026-12-24:d1": 1798057306362
     },
-    "posts": {},
+    "posts": {
+      "jobless@2026-12-24": {
+        "messageId": 2108,
+        "at": 1798057306362
+      }
+    },
     "digestWeek": "2026-12-20",
     "expiryAt": 1797580380041
   },
@@ -994,24 +1051,6 @@
   ],
   "outcomeDigestWeek": "2026-12-20",
   "recentPosts": [
-    {
-      "id": 2088,
-      "headline": "Adam Back-ը կարծում է, որ Satoshi-ն կտեղաշարժի իր BTC-ն",
-      "importance": "HIGH",
-      "at": 1797876201798
-    },
-    {
-      "id": 2089,
-      "headline": "Coinbase-ի Brian Armstrong-ը թոքեններն անվանել է «աղմուկ և սպեկուլյացիա»",
-      "importance": "MEDIUM",
-      "at": 1797876201798
-    },
-    {
-      "id": 2090,
-      "headline": "Հոնկոնգում կրիպտոբրոքերներին կարգադրել են կասեցնել ելքագրումները անվտանգության թերությունների դեպքում",
-      "importance": "MEDIUM",
-      "at": 1797876201798
-    },
     {
       "id": 2091,
       "headline": "ԱՄՆ Կոնգրեսն արգելում է մահվան և պատերազմի վերաբերյալ prediction markets-ը",
@@ -1101,6 +1140,12 @@
       "headline": "ԱՄՆ օրենսդիրները պահանջում են պատրաստվել քվանտային սպառնալիքներին",
       "importance": "LOW",
       "at": 1798036514528
+    },
+    {
+      "id": 2109,
+      "headline": "Zelenskyy-ն ստորագրել է Ukraine-ի կրիպտո ոլորտի օրինականացման օրենքը",
+      "importance": "MEDIUM",
+      "at": 1798057306362
     }
   ],
   "morningDay": "2026-12-23",
