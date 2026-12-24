@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:36:13.585Z",
+  "updatedAt": "2026-12-24T06:58:46.785Z",
   "posted": {
     "6aa9e76c94054315": {
       "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
@@ -700,36 +700,24 @@
       "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
       "postedAt": 1798057385470,
       "storyAt": 1798049308000
+    },
+    "29248fcb60ea99d1": {
+      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "postedAt": 1798095526784,
+      "storyAt": 1798046091000
+    },
+    "b878435b1253c607": {
+      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "postedAt": 1798095526784,
+      "storyAt": 1798046091000
+    },
+    "4fe9f7c299a4cf61": {
+      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "postedAt": 1798095526784,
+      "storyAt": 1798046091000
     }
   },
   "topics": [
-    {
-      "w": [
-        "anthropic",
-        "bitcoin",
-        "cryptography",
-        "efforts",
-        "highlights",
-        "post-quantum",
-        "surge",
-        "zcash"
-      ],
-      "at": 1798036562297
-    },
-    {
-      "w": [
-        "crypto",
-        "financial",
-        "firms",
-        "lawmakers",
-        "mission",
-        "no-fail",
-        "press",
-        "quantum",
-        "readiness"
-      ],
-      "at": 1798036611208
-    },
     {
       "w": [
         "crypto",
@@ -744,6 +732,19 @@
         "zelenskyy"
       ],
       "at": 1798057385470
+    },
+    {
+      "w": [
+        "2027",
+        "act",
+        "ahead",
+        "finalizes",
+        "genius",
+        "january",
+        "rules",
+        "treasury"
+      ],
+      "at": 1798095526784
     }
   ],
   "linked": [
@@ -1006,6 +1007,20 @@
       ],
       "id": 2109,
       "at": 1798057306362
+    },
+    {
+      "w": [
+        "2027",
+        "act",
+        "ahead",
+        "finalizes",
+        "genius",
+        "january",
+        "rules",
+        "treasury"
+      ],
+      "id": 2111,
+      "at": 1798095422287
     }
   ],
   "cal": {
@@ -1051,24 +1066,6 @@
   ],
   "outcomeDigestWeek": "2026-12-20",
   "recentPosts": [
-    {
-      "id": 2091,
-      "headline": "ԱՄՆ Կոնգրեսն արգելում է մահվան և պատերազմի վերաբերյալ prediction markets-ը",
-      "importance": "MEDIUM",
-      "at": 1797900901942
-    },
-    {
-      "id": 2092,
-      "headline": "Coinbase-ը և Kakao Pay-ը կստեղծեն կորեական վոնով ապահովված stablecoin",
-      "importance": "MEDIUM",
-      "at": 1797900901942
-    },
-    {
-      "id": 2093,
-      "headline": "Strategy-ն գնել է 1,500 BTC՝ հասցնելով պահուստները 855,000-ի",
-      "importance": "MEDIUM",
-      "at": 1797900901942
-    },
     {
       "id": 2096,
       "headline": "BitMine-ը տիրապետում է ամբողջ ETH-ի 5%-ին 17-ամսյա գնումներից հետո",
@@ -1146,9 +1143,15 @@
       "headline": "Zelenskyy-ն ստորագրել է Ukraine-ի կրիպտո ոլորտի օրինականացման օրենքը",
       "importance": "MEDIUM",
       "at": 1798057306362
+    },
+    {
+      "id": 2111,
+      "headline": "ԱՄՆ ֆիննախը սահմանել է stablecoin թողարկողների համար արտոնյալ ժամկետ",
+      "importance": "MEDIUM",
+      "at": 1798095422287
     }
   ],
-  "morningDay": "2026-12-23",
+  "morningDay": "2026-12-24",
   "releases": {
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
