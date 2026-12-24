@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:39:40.281Z",
+  "updatedAt": "2026-12-24T20:26:01.979Z",
   "posted": {
     "6aa9e76c94054315": {
       "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
@@ -745,22 +745,24 @@
       "title": "Ripple brings forward XRP’s quantum security plans by a year",
       "postedAt": 1798123180280,
       "storyAt": 1798106458000
+    },
+    "006302865ef0c2ba": {
+      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "postedAt": 1798143961978,
+      "storyAt": 1798075706000
+    },
+    "b3c4b00789b60bad": {
+      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "postedAt": 1798143961978,
+      "storyAt": 1798075706000
+    },
+    "ddc0c3a463704521": {
+      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "postedAt": 1798143961978,
+      "storyAt": 1798075706000
     }
   },
   "topics": [
-    {
-      "w": [
-        "2027",
-        "act",
-        "ahead",
-        "finalizes",
-        "genius",
-        "january",
-        "rules",
-        "treasury"
-      ],
-      "at": 1798095526784
-    },
     {
       "w": [
         "bank",
@@ -785,54 +787,22 @@
         "year"
       ],
       "at": 1798123180280
+    },
+    {
+      "w": [
+        "developers",
+        "evernode",
+        "evr",
+        "hack",
+        "network",
+        "plan",
+        "token",
+        "update"
+      ],
+      "at": 1798143961978
     }
   ],
   "linked": [
-    {
-      "w": [
-        "actually",
-        "adam",
-        "back",
-        "bitcoin",
-        "his",
-        "move",
-        "prove",
-        "satoshi",
-        "thinks"
-      ],
-      "id": 2088,
-      "at": 1797876201798
-    },
-    {
-      "w": [
-        "ceo",
-        "coinbase",
-        "crypto",
-        "noise",
-        "speculation",
-        "tokens",
-        "x2018",
-        "x2019"
-      ],
-      "id": 2089,
-      "at": 1797876201798
-    },
-    {
-      "w": [
-        "brokers",
-        "crypto",
-        "falls",
-        "halt",
-        "hong",
-        "kong",
-        "security",
-        "short",
-        "told",
-        "withdrawals"
-      ],
-      "id": 2090,
-      "at": 1797876201798
-    },
     {
       "w": [
         "ban",
@@ -1088,6 +1058,20 @@
       ],
       "id": 2113,
       "at": 1798123104885
+    },
+    {
+      "w": [
+        "developers",
+        "evernode",
+        "evr",
+        "hack",
+        "network",
+        "plan",
+        "token",
+        "update"
+      ],
+      "id": 2117,
+      "at": 1798143903972
     }
   ],
   "cal": {
@@ -1109,12 +1093,22 @@
       "h41@2026-12-17:d1": 1797535771396,
       "expiry-weekly@2026-12-18:d1": 1797535771396,
       "cot@2026-12-18:d1": 1797621934182,
-      "jobless@2026-12-24:d1": 1798057306362
+      "jobless@2026-12-24:d1": 1798057306362,
+      "h41@2026-12-24:d1": 1798143903972,
+      "expiry-quarterly@2026-12-25:d1": 1798143903972
     },
     "posts": {
       "jobless@2026-12-24": {
         "messageId": 2108,
         "at": 1798057306362
+      },
+      "h41@2026-12-24": {
+        "messageId": 2114,
+        "at": 1798143903972
+      },
+      "expiry-quarterly@2026-12-25": {
+        "messageId": 2115,
+        "at": 1798143903972
       }
     },
     "digestWeek": "2026-12-20",
@@ -1133,24 +1127,6 @@
   ],
   "outcomeDigestWeek": "2026-12-20",
   "recentPosts": [
-    {
-      "id": 2099,
-      "headline": "Galaxy Digital-ը $100 մլն կվճարի BitGo-ին չեղարկված միաձուլման համար",
-      "importance": "LOW",
-      "at": 1797952277805
-    },
-    {
-      "id": 2100,
-      "headline": "SoFi-ի սթեյբլքոյնը EDX-ում կմրցի USDC-ի հետ ինստիտուցիոնալ հաշվարկների համար",
-      "importance": "MEDIUM",
-      "at": 1797952277805
-    },
-    {
-      "id": 2101,
-      "headline": "Հարավկորեական Bitmax-ը կվաճառի իր բոլոր BTC պահուստները",
-      "importance": "MEDIUM",
-      "at": 1797952277805
-    },
     {
       "id": 2102,
       "headline": "BTC-ի գինը $45,000-ի մոտ է՝ գրանցելով վատագույն եռամսյակը 2022-ից",
@@ -1210,6 +1186,18 @@
       "headline": "Ripple-ը մեկ տարով արագացնում է XRP-ի քվանտային անվտանգության անցումը",
       "importance": "MEDIUM",
       "at": 1798123104885
+    },
+    {
+      "id": 2116,
+      "headline": "USDC-ի շրջանառությունը աճեց 24 ժամում",
+      "importance": "MEDIUM",
+      "at": 1798143903972
+    },
+    {
+      "id": 2117,
+      "headline": "Evernode-ը հարձակումից հետո փակվում է և զգուշացնում չգնել EVR",
+      "importance": "MEDIUM",
+      "at": 1798143903972
     }
   ],
   "morningDay": "2026-12-24",
@@ -1221,7 +1209,7 @@
   "numberRejects": {},
   "pulseWeek": "2026-12-20",
   "stableAlerts": {
-    "USDC": 1797377682694,
+    "USDC": 1798143903972,
     "USDT": 1797645260831
   }
 }
