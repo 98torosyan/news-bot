@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:58:46.785Z",
+  "updatedAt": "2026-12-24T14:39:40.281Z",
   "posted": {
     "6aa9e76c94054315": {
       "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
@@ -715,24 +715,39 @@
       "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
       "postedAt": 1798095526784,
       "storyAt": 1798046091000
+    },
+    "448c64fbec7d80b0": {
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "postedAt": 1798123153933,
+      "storyAt": 1798115056000
+    },
+    "78f151f6034ab1c5": {
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "postedAt": 1798123153933,
+      "storyAt": 1798115056000
+    },
+    "dca0cb9d60100885": {
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "postedAt": 1798123153933,
+      "storyAt": 1798115056000
+    },
+    "0fa540a0dea2aa38": {
+      "title": "Ripple brings forward XRP’s quantum security plans by a year",
+      "postedAt": 1798123180280,
+      "storyAt": 1798106458000
+    },
+    "28b0bfe8e6e26d46": {
+      "title": "Ripple brings forward XRP’s quantum security plans by a year",
+      "postedAt": 1798123180280,
+      "storyAt": 1798106458000
+    },
+    "6673dc2a9729b1f3": {
+      "title": "Ripple brings forward XRP’s quantum security plans by a year",
+      "postedAt": 1798123180280,
+      "storyAt": 1798106458000
     }
   },
   "topics": [
-    {
-      "w": [
-        "crypto",
-        "holdings",
-        "law",
-        "older",
-        "signs",
-        "tax",
-        "two",
-        "ukraine",
-        "ways",
-        "zelenskyy"
-      ],
-      "at": 1798057385470
-    },
     {
       "w": [
         "2027",
@@ -745,6 +760,31 @@
         "treasury"
       ],
       "at": 1798095526784
+    },
+    {
+      "w": [
+        "bank",
+        "crypto",
+        "largest",
+        "rolls",
+        "russia",
+        "sberbank",
+        "trading"
+      ],
+      "at": 1798123153933
+    },
+    {
+      "w": [
+        "brings",
+        "forward",
+        "plans",
+        "quantum",
+        "ripple",
+        "security",
+        "xrp",
+        "year"
+      ],
+      "at": 1798123180280
     }
   ],
   "linked": [
@@ -1021,6 +1061,33 @@
       ],
       "id": 2111,
       "at": 1798095422287
+    },
+    {
+      "w": [
+        "bank",
+        "crypto",
+        "largest",
+        "rolls",
+        "russia",
+        "sberbank",
+        "trading"
+      ],
+      "id": 2112,
+      "at": 1798123104885
+    },
+    {
+      "w": [
+        "brings",
+        "forward",
+        "plans",
+        "quantum",
+        "ripple",
+        "security",
+        "xrp",
+        "year"
+      ],
+      "id": 2113,
+      "at": 1798123104885
     }
   ],
   "cal": {
@@ -1066,24 +1133,6 @@
   ],
   "outcomeDigestWeek": "2026-12-20",
   "recentPosts": [
-    {
-      "id": 2096,
-      "headline": "BitMine-ը տիրապետում է ամբողջ ETH-ի 5%-ին 17-ամսյա գնումներից հետո",
-      "importance": "MEDIUM",
-      "at": 1797923644377
-    },
-    {
-      "id": 2097,
-      "headline": "Cash App-ի բիթքոինի ղեկավարն ընդունել է խարդախության խթանումը",
-      "importance": "LOW",
-      "at": 1797923644377
-    },
-    {
-      "id": 2098,
-      "headline": "Սենատը հաստատել է SEC-ի և CFTC-ի նոր հանձնակատարներին",
-      "importance": "LOW",
-      "at": 1797923644377
-    },
     {
       "id": 2099,
       "headline": "Galaxy Digital-ը $100 մլն կվճարի BitGo-ին չեղարկված միաձուլման համար",
@@ -1149,6 +1198,18 @@
       "headline": "ԱՄՆ ֆիննախը սահմանել է stablecoin թողարկողների համար արտոնյալ ժամկետ",
       "importance": "MEDIUM",
       "at": 1798095422287
+    },
+    {
+      "id": 2112,
+      "headline": "Sberbank-ը գործարկել է BTC և ETH առևտուր իր հավելվածում",
+      "importance": "MEDIUM",
+      "at": 1798123104885
+    },
+    {
+      "id": 2113,
+      "headline": "Ripple-ը մեկ տարով արագացնում է XRP-ի քվանտային անվտանգության անցումը",
+      "importance": "MEDIUM",
+      "at": 1798123104885
     }
   ],
   "morningDay": "2026-12-24",
