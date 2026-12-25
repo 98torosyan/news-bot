@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:29:04.826Z",
+  "updatedAt": "2026-12-25T20:00:50.029Z",
   "posted": {
     "fd83a6c11058020a": {
       "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
@@ -775,6 +775,16 @@
       "title": "Coinbase confirms exploit on Christmas, says user funds safe",
       "postedAt": 1798208944825,
       "storyAt": 1798205501000
+    },
+    "9f18b15d5959cf80": {
+      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "postedAt": 1798228850028,
+      "storyAt": 1798225262000
+    },
+    "193522d0d011c306": {
+      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "postedAt": 1798228850028,
+      "storyAt": 1798225262000
     }
   },
   "topics": [
@@ -789,52 +799,30 @@
         "user"
       ],
       "at": 1798208944825
+    },
+    {
+      "w": [
+        "$6.3",
+        "2026",
+        "bear",
+        "biggest",
+        "billion",
+        "binance",
+        "bitcoin",
+        "btc",
+        "crypto",
+        "hack",
+        "market",
+        "sales",
+        "stocks",
+        "stories",
+        "strategy",
+        "tokenized"
+      ],
+      "at": 1798228850028
     }
   ],
   "linked": [
-    {
-      "w": [
-        "$1.2b",
-        "$100m",
-        "bitgo",
-        "crypto",
-        "digital",
-        "galaxy",
-        "judge",
-        "merger",
-        "must",
-        "pay",
-        "rules",
-        "scrapping"
-      ],
-      "id": 2099,
-      "at": 1797952277805
-    },
-    {
-      "w": [
-        "crypto",
-        "off-exchange",
-        "settlement",
-        "works"
-      ],
-      "id": 2100,
-      "at": 1797952277805
-    },
-    {
-      "w": [
-        "all",
-        "bitcoin",
-        "firm",
-        "korea",
-        "plans",
-        "sell",
-        "south",
-        "top",
-        "treasury"
-      ],
-      "id": 2101,
-      "at": 1797952277805
-    },
     {
       "w": [
         "$45k",
@@ -988,11 +976,32 @@
       ],
       "id": 2120,
       "at": 1798208863147
+    },
+    {
+      "w": [
+        "$6.3",
+        "2026",
+        "bear",
+        "biggest",
+        "billion",
+        "binance",
+        "bitcoin",
+        "btc",
+        "crypto",
+        "hack",
+        "market",
+        "sales",
+        "stocks",
+        "stories",
+        "strategy",
+        "tokenized"
+      ],
+      "id": 2122,
+      "at": 1798228793310
     }
   ],
   "cal": {
     "warned": {
-      "jobless@2026-11-26:d1": 1795635689246,
       "h41@2026-11-26:d1": 1795726061881,
       "expiry-monthly@2026-11-27:d1": 1795726061881,
       "jobless@2026-12-03:d1": 1796298685792,
@@ -1011,7 +1020,8 @@
       "cot@2026-12-18:d1": 1797621934182,
       "jobless@2026-12-24:d1": 1798057306362,
       "h41@2026-12-24:d1": 1798143903972,
-      "expiry-quarterly@2026-12-25:d1": 1798143903972
+      "expiry-quarterly@2026-12-25:d1": 1798143903972,
+      "cot@2026-12-25:d1": 1798228793310
     },
     "posts": {
       "jobless@2026-12-24": {
@@ -1025,6 +1035,10 @@
       "expiry-quarterly@2026-12-25": {
         "messageId": 2115,
         "at": 1798143903972
+      },
+      "cot@2026-12-25": {
+        "messageId": 2121,
+        "at": 1798228793310
       }
     },
     "digestWeek": "2026-12-20",
@@ -1043,18 +1057,6 @@
   ],
   "outcomeDigestWeek": "2026-12-20",
   "recentPosts": [
-    {
-      "id": 2106,
-      "headline": "Zcash և BTC գներն աճել են Anthropic-ի հայտարարության ֆոնին",
-      "importance": "MEDIUM",
-      "at": 1798036514528
-    },
-    {
-      "id": 2107,
-      "headline": "ԱՄՆ օրենսդիրները պահանջում են պատրաստվել քվանտային սպառնալիքներին",
-      "importance": "LOW",
-      "at": 1798036514528
-    },
     {
       "id": 2109,
       "headline": "Zelenskyy-ն ստորագրել է Ukraine-ի կրիպտո ոլորտի օրինականացման օրենքը",
@@ -1096,6 +1098,12 @@
       "headline": "Coinbase-ը հաստատել է exploit-ը. օգտատերերի միջոցները ապահով են",
       "importance": "MEDIUM",
       "at": 1798208863147
+    },
+    {
+      "id": 2122,
+      "headline": "2026 թվականի կրիպտո ոլորտի 12 գլխավոր իրադարձությունները",
+      "importance": "LOW",
+      "at": 1798228793310
     }
   ],
   "morningDay": "2026-12-25",
@@ -1103,7 +1111,7 @@
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
   },
-  "eveningDay": "2026-12-21",
+  "eveningDay": "2026-12-25",
   "numberRejects": {},
   "pulseWeek": "2026-12-20",
   "stableAlerts": {
