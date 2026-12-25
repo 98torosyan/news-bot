@@ -1,61 +1,6 @@
 {
-  "updatedAt": "2026-12-25T20:00:50.029Z",
+  "updatedAt": "2026-12-25T23:49:11.773Z",
   "posted": {
-    "fd83a6c11058020a": {
-      "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-      "postedAt": 1797377776552,
-      "storyAt": 1797350049000
-    },
-    "9cfa98c07991cb6f": {
-      "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-      "postedAt": 1797377776552,
-      "storyAt": 1797350049000
-    },
-    "eeba1ec236c85ef1": {
-      "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-      "postedAt": 1797377776552,
-      "storyAt": 1797350049000
-    },
-    "75d83ee60dc0f9bf": {
-      "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-      "postedAt": 1797377776552,
-      "storyAt": 1797350049000
-    },
-    "dcad10e749483d14": {
-      "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-      "postedAt": 1797377814731,
-      "storyAt": 1797335446000
-    },
-    "521915aaa17372c1": {
-      "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-      "postedAt": 1797377814731,
-      "storyAt": 1797335446000
-    },
-    "98745cc69934d5e7": {
-      "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-      "postedAt": 1797377814731,
-      "storyAt": 1797335446000
-    },
-    "54ec3c7074b68542": {
-      "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-      "postedAt": 1797377814731,
-      "storyAt": 1797335446000
-    },
-    "e7fb3ba3bbefb3e1": {
-      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "postedAt": 1797377854709,
-      "storyAt": 1797371260000
-    },
-    "4b1f56e3d3e40aed": {
-      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "postedAt": 1797377854709,
-      "storyAt": 1797371260000
-    },
-    "79a8dbef4900040b": {
-      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "postedAt": 1797377854709,
-      "storyAt": 1797371260000
-    },
     "90bb01a336f4d6f3": {
       "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
       "postedAt": 1797418020448,
@@ -825,35 +770,6 @@
   "linked": [
     {
       "w": [
-        "$45k",
-        "bitcoin",
-        "holds",
-        "left",
-        "leverage",
-        "market",
-        "near"
-      ],
-      "id": 2102,
-      "at": 1797972963285
-    },
-    {
-      "w": [
-        "americans",
-        "crypto",
-        "doj",
-        "domains",
-        "ponzi",
-        "scheme",
-        "seizes",
-        "targeting",
-        "used",
-        "web"
-      ],
-      "id": 2103,
-      "at": 1797972963285
-    },
-    {
-      "w": [
         "2026",
         "meeting",
         "minutes",
@@ -1057,12 +973,6 @@
   ],
   "outcomeDigestWeek": "2026-12-20",
   "recentPosts": [
-    {
-      "id": 2109,
-      "headline": "Zelenskyy-ն ստորագրել է Ukraine-ի կրիպտո ոլորտի օրինականացման օրենքը",
-      "importance": "MEDIUM",
-      "at": 1798057306362
-    },
     {
       "id": 2111,
       "headline": "ԱՄՆ ֆիննախը սահմանել է stablecoin թողարկողների համար արտոնյալ ժամկետ",
