@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-25T00:29:18.617Z",
+  "updatedAt": "2026-12-25T06:48:10.499Z",
   "posted": {
-    "6aa9e76c94054315": {
-      "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-      "postedAt": 1797303850055,
-      "storyAt": 1797254916000
-    },
-    "c81b626cba4db1c0": {
-      "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-      "postedAt": 1797303850055,
-      "storyAt": 1797254916000
-    },
-    "3fafc44dd2ea0ed2": {
-      "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-      "postedAt": 1797303850055,
-      "storyAt": 1797254916000
-    },
-    "e11e738d712991dc": {
-      "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-      "postedAt": 1797303850055,
-      "storyAt": 1797254916000
-    },
-    "bd24757223412ce9": {
-      "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-      "postedAt": 1797303875975,
-      "storyAt": 1797286184000
-    },
-    "8b635edbdb415822": {
-      "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-      "postedAt": 1797303875975,
-      "storyAt": 1797286184000
-    },
-    "484f31d1410ffa39": {
-      "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-      "postedAt": 1797303904739,
-      "storyAt": 1797265392000
-    },
-    "a72ff3ecba772ebb": {
-      "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-      "postedAt": 1797303904739,
-      "storyAt": 1797265392000
-    },
     "fd83a6c11058020a": {
       "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
       "postedAt": 1797377776552,
@@ -765,31 +725,6 @@
   "topics": [
     {
       "w": [
-        "bank",
-        "crypto",
-        "largest",
-        "rolls",
-        "russia",
-        "sberbank",
-        "trading"
-      ],
-      "at": 1798123153933
-    },
-    {
-      "w": [
-        "brings",
-        "forward",
-        "plans",
-        "quantum",
-        "ripple",
-        "security",
-        "xrp",
-        "year"
-      ],
-      "at": 1798123180280
-    },
-    {
-      "w": [
         "developers",
         "evernode",
         "evr",
@@ -803,52 +738,6 @@
     }
   ],
   "linked": [
-    {
-      "w": [
-        "ban",
-        "bets",
-        "bill",
-        "congress",
-        "death",
-        "market",
-        "passes",
-        "prediction",
-        "war"
-      ],
-      "id": 2091,
-      "at": 1797900901942
-    },
-    {
-      "w": [
-        "business",
-        "coinbase",
-        "kakao",
-        "korean",
-        "partner",
-        "pay",
-        "stablecoin",
-        "won"
-      ],
-      "id": 2092,
-      "at": 1797900901942
-    },
-    {
-      "w": [
-        "$68",
-        "000",
-        "300",
-        "500",
-        "accumulating",
-        "bitcoin",
-        "boosts",
-        "btc",
-        "purchases",
-        "strategy",
-        "weekly"
-      ],
-      "id": 2093,
-      "at": 1797900901942
-    },
     {
       "w": [
         "all",
@@ -1128,12 +1017,6 @@
   "outcomeDigestWeek": "2026-12-20",
   "recentPosts": [
     {
-      "id": 2104,
-      "headline": "Bank of Japan-ի 2026թ. հոկտեմբերյան նիստի արձանագրությունը",
-      "importance": "HIGH",
-      "at": 1797987498343
-    },
-    {
       "id": 2106,
       "headline": "Zcash և BTC գներն աճել են Anthropic-ի հայտարարության ֆոնին",
       "importance": "MEDIUM",
@@ -1182,7 +1065,7 @@
       "at": 1798143903972
     }
   ],
-  "morningDay": "2026-12-24",
+  "morningDay": "2026-12-25",
   "releases": {
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
