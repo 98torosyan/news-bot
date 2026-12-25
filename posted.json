@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:48:10.499Z",
+  "updatedAt": "2026-12-25T14:29:04.826Z",
   "posted": {
     "fd83a6c11058020a": {
       "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
@@ -720,64 +720,78 @@
       "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
       "postedAt": 1798143961978,
       "storyAt": 1798075706000
+    },
+    "2b57a5ce971c78c5": {
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "postedAt": 1798208893833,
+      "storyAt": 1798188247000
+    },
+    "093ff7133ae77788": {
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "postedAt": 1798208893833,
+      "storyAt": 1798188247000
+    },
+    "3c1217ae3334b56c": {
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "postedAt": 1798208893833,
+      "storyAt": 1798188247000
+    },
+    "6f59f76b432d37d7": {
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "postedAt": 1798208893833,
+      "storyAt": 1798188247000
+    },
+    "704ac13989289a2b": {
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "postedAt": 1798208893833,
+      "storyAt": 1798188247000
+    },
+    "61131d09d5e64b86": {
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "postedAt": 1798208893833,
+      "storyAt": 1798188247000
+    },
+    "d997c8b2ee337dd3": {
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "postedAt": 1798208893833,
+      "storyAt": 1798188247000
+    },
+    "74ebdcdb710d2e3e": {
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "postedAt": 1798208893833,
+      "storyAt": 1798188247000
+    },
+    "155593268c2b52ae": {
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "postedAt": 1798208944825,
+      "storyAt": 1798205501000
+    },
+    "c895c24e2833cfac": {
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "postedAt": 1798208944825,
+      "storyAt": 1798205501000
+    },
+    "4d4b75f12d7e3666": {
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "postedAt": 1798208944825,
+      "storyAt": 1798205501000
     }
   },
   "topics": [
     {
       "w": [
-        "developers",
-        "evernode",
-        "evr",
-        "hack",
-        "network",
-        "plan",
-        "token",
-        "update"
+        "christmas",
+        "coinbase",
+        "confirms",
+        "exploit",
+        "funds",
+        "safe",
+        "user"
       ],
-      "at": 1798143961978
+      "at": 1798208944825
     }
   ],
   "linked": [
-    {
-      "w": [
-        "all",
-        "bitmine",
-        "controls",
-        "eth",
-        "ethereum",
-        "lee",
-        "tom"
-      ],
-      "id": 2096,
-      "at": 1797923644377
-    },
-    {
-      "w": [
-        "admits",
-        "app",
-        "bitcoin",
-        "boosting",
-        "cash",
-        "fraud",
-        "head"
-      ],
-      "id": 2097,
-      "at": 1797923644377
-    },
-    {
-      "w": [
-        "bipartisan",
-        "cftc",
-        "commissioners",
-        "confirms",
-        "overnight",
-        "sec",
-        "senate",
-        "vote"
-      ],
-      "id": 2098,
-      "at": 1797923644377
-    },
     {
       "w": [
         "$1.2b",
@@ -961,6 +975,19 @@
       ],
       "id": 2117,
       "at": 1798143903972
+    },
+    {
+      "w": [
+        "christmas",
+        "coinbase",
+        "confirms",
+        "exploit",
+        "funds",
+        "safe",
+        "user"
+      ],
+      "id": 2120,
+      "at": 1798208863147
     }
   ],
   "cal": {
@@ -1001,7 +1028,7 @@
       }
     },
     "digestWeek": "2026-12-20",
-    "expiryAt": 1797580380041
+    "expiryAt": 1798208863147
   },
   "outcomes": [],
   "outcomeHistory": [
@@ -1063,6 +1090,12 @@
       "headline": "Evernode-ը հարձակումից հետո փակվում է և զգուշացնում չգնել EVR",
       "importance": "MEDIUM",
       "at": 1798143903972
+    },
+    {
+      "id": 2120,
+      "headline": "Coinbase-ը հաստատել է exploit-ը. օգտատերերի միջոցները ապահով են",
+      "importance": "MEDIUM",
+      "at": 1798208863147
     }
   ],
   "morningDay": "2026-12-25",
