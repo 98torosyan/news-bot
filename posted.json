@@ -1,41 +1,6 @@
 {
-  "updatedAt": "2026-12-26T04:06:11.954Z",
+  "updatedAt": "2026-12-26T11:10:56.181Z",
   "posted": {
-    "90bb01a336f4d6f3": {
-      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-      "postedAt": 1797418020448,
-      "storyAt": 1797408449000
-    },
-    "6e1bf0181f1525b2": {
-      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-      "postedAt": 1797418020448,
-      "storyAt": 1797408449000
-    },
-    "2b2f12d72019fca5": {
-      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-      "postedAt": 1797418020448,
-      "storyAt": 1797408449000
-    },
-    "c7e2a85bfa1c0ed2": {
-      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-      "postedAt": 1797418058815,
-      "storyAt": 1797415534000
-    },
-    "8b394c4e00014641": {
-      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-      "postedAt": 1797418058815,
-      "storyAt": 1797415534000
-    },
-    "2e554b05e92618e1": {
-      "title": "Bank of England lays out final terms for sterling stablecoins",
-      "postedAt": 1797418136569,
-      "storyAt": 1797367488000
-    },
-    "e1fbf1b713c692ed": {
-      "title": "Bank of England lays out final terms for sterling stablecoins",
-      "postedAt": 1797418136569,
-      "storyAt": 1797367488000
-    },
     "b7c5972eb5917155": {
       "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
       "postedAt": 1797451667342,
@@ -732,29 +697,7 @@
       "storyAt": 1798225262000
     }
   },
-  "topics": [
-    {
-      "w": [
-        "$6.3",
-        "2026",
-        "bear",
-        "biggest",
-        "billion",
-        "binance",
-        "bitcoin",
-        "btc",
-        "crypto",
-        "hack",
-        "market",
-        "sales",
-        "stocks",
-        "stories",
-        "strategy",
-        "tokenized"
-      ],
-      "at": 1798228850028
-    }
-  ],
+  "topics": [],
   "linked": [
     {
       "w": [
@@ -950,12 +893,6 @@
   "outcomeDigestWeek": "2026-12-20",
   "recentPosts": [
     {
-      "id": 2111,
-      "headline": "ԱՄՆ ֆիննախը սահմանել է stablecoin թողարկողների համար արտոնյալ ժամկետ",
-      "importance": "MEDIUM",
-      "at": 1798095422287
-    },
-    {
       "id": 2112,
       "headline": "Sberbank-ը գործարկել է BTC և ETH առևտուր իր հավելվածում",
       "importance": "MEDIUM",
@@ -992,7 +929,7 @@
       "at": 1798228793310
     }
   ],
-  "morningDay": "2026-12-25",
+  "morningDay": "2026-12-26",
   "releases": {
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
