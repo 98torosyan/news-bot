@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-26T16:55:46.017Z",
+  "updatedAt": "2026-12-26T20:37:11.858Z",
   "posted": {
-    "b7c5972eb5917155": {
-      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-      "postedAt": 1797451667342,
-      "storyAt": 1797426062000
-    },
-    "48a2bf3c07db11bf": {
-      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-      "postedAt": 1797451667342,
-      "storyAt": 1797426062000
-    },
-    "7c0496aa6ad8aa8f": {
-      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-      "postedAt": 1797451741330,
-      "storyAt": 1797448632000
-    },
-    "be419fb5ea079a65": {
-      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-      "postedAt": 1797451741330,
-      "storyAt": 1797448632000
-    },
-    "c2a423117d704e05": {
-      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-      "postedAt": 1797451741330,
-      "storyAt": 1797448632000
-    },
-    "ffac50351178ca6a": {
-      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-      "postedAt": 1797451789149,
-      "storyAt": 1797445045000
-    },
-    "b5451bad96f7242c": {
-      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-      "postedAt": 1797451789149,
-      "storyAt": 1797445045000
-    },
-    "f926c8b6d8de66b3": {
-      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-      "postedAt": 1797451789149,
-      "storyAt": 1797445045000
-    },
     "c3dd42a6781e7005": {
       "title": "SEC staff says certain DeFi lending activities don’t require registration",
       "postedAt": 1797471040357,
@@ -701,22 +661,6 @@
   "linked": [
     {
       "w": [
-        "crypto",
-        "holdings",
-        "law",
-        "older",
-        "signs",
-        "tax",
-        "two",
-        "ukraine",
-        "ways",
-        "zelenskyy"
-      ],
-      "id": 2109,
-      "at": 1798057306362
-    },
-    {
-      "w": [
         "2027",
         "act",
         "ahead",
@@ -830,10 +774,6 @@
       "cot@2026-12-25:d1": 1798228793310
     },
     "posts": {
-      "jobless@2026-12-24": {
-        "messageId": 2108,
-        "at": 1798057306362
-      },
       "h41@2026-12-24": {
         "messageId": 2114,
         "at": 1798143903972
@@ -863,18 +803,6 @@
   ],
   "outcomeDigestWeek": "2026-12-20",
   "recentPosts": [
-    {
-      "id": 2116,
-      "headline": "USDC-ի շրջանառությունը աճեց 24 ժամում",
-      "importance": "MEDIUM",
-      "at": 1798143903972
-    },
-    {
-      "id": 2117,
-      "headline": "Evernode-ը հարձակումից հետո փակվում է և զգուշացնում չգնել EVR",
-      "importance": "MEDIUM",
-      "at": 1798143903972
-    },
     {
       "id": 2120,
       "headline": "Coinbase-ը հաստատել է exploit-ը. օգտատերերի միջոցները ապահով են",
