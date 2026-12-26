@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:10:56.181Z",
+  "updatedAt": "2026-12-26T16:55:46.017Z",
   "posted": {
     "b7c5972eb5917155": {
       "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
@@ -701,35 +701,6 @@
   "linked": [
     {
       "w": [
-        "anthropic",
-        "bitcoin",
-        "cryptography",
-        "efforts",
-        "highlights",
-        "post-quantum",
-        "surge",
-        "zcash"
-      ],
-      "id": 2106,
-      "at": 1798036514528
-    },
-    {
-      "w": [
-        "crypto",
-        "financial",
-        "firms",
-        "lawmakers",
-        "mission",
-        "no-fail",
-        "press",
-        "quantum",
-        "readiness"
-      ],
-      "id": 2107,
-      "at": 1798036514528
-    },
-    {
-      "w": [
         "crypto",
         "holdings",
         "law",
@@ -893,18 +864,6 @@
   "outcomeDigestWeek": "2026-12-20",
   "recentPosts": [
     {
-      "id": 2112,
-      "headline": "Sberbank-ը գործարկել է BTC և ETH առևտուր իր հավելվածում",
-      "importance": "MEDIUM",
-      "at": 1798123104885
-    },
-    {
-      "id": 2113,
-      "headline": "Ripple-ը մեկ տարով արագացնում է XRP-ի քվանտային անվտանգության անցումը",
-      "importance": "MEDIUM",
-      "at": 1798123104885
-    },
-    {
       "id": 2116,
       "headline": "USDC-ի շրջանառությունը աճեց 24 ժամում",
       "importance": "MEDIUM",
@@ -934,7 +893,7 @@
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
   },
-  "eveningDay": "2026-12-25",
+  "eveningDay": "2026-12-26",
   "numberRejects": {},
   "pulseWeek": "2026-12-20",
   "stableAlerts": {
