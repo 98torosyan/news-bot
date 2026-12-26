@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:49:11.773Z",
+  "updatedAt": "2026-12-26T04:06:11.954Z",
   "posted": {
     "90bb01a336f4d6f3": {
       "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
@@ -735,18 +735,6 @@
   "topics": [
     {
       "w": [
-        "christmas",
-        "coinbase",
-        "confirms",
-        "exploit",
-        "funds",
-        "safe",
-        "user"
-      ],
-      "at": 1798208944825
-    },
-    {
-      "w": [
         "$6.3",
         "2026",
         "bear",
@@ -768,18 +756,6 @@
     }
   ],
   "linked": [
-    {
-      "w": [
-        "2026",
-        "meeting",
-        "minutes",
-        "monetary",
-        "october",
-        "policy"
-      ],
-      "id": 2104,
-      "at": 1797987498343
-    },
     {
       "w": [
         "anthropic",
