@@ -1,36 +1,6 @@
 {
-  "updatedAt": "2026-12-27T18:40:02.871Z",
+  "updatedAt": "2026-12-27T22:46:16.018Z",
   "posted": {
-    "6cdea4605d56a85c": {
-      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-      "postedAt": 1797535816994,
-      "storyAt": 1797527165000
-    },
-    "8ca249dbac65ddbb": {
-      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-      "postedAt": 1797535816994,
-      "storyAt": 1797527165000
-    },
-    "5cf1c579dd3f327f": {
-      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-      "postedAt": 1797535872112,
-      "storyAt": 1797524818000
-    },
-    "692f87951c7cf7b0": {
-      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-      "postedAt": 1797535872112,
-      "storyAt": 1797524818000
-    },
-    "4587408753a375d8": {
-      "title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
-      "postedAt": 1797535906401,
-      "storyAt": 1797523295000
-    },
-    "95aa12d5a50b4b42": {
-      "title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
-      "postedAt": 1797535906401,
-      "storyAt": 1797523295000
-    },
     "6aafc716c0c34d21": {
       "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
       "postedAt": 1797548437008,
@@ -590,24 +560,39 @@
       "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
       "postedAt": 1798228850028,
       "storyAt": 1798225262000
+    },
+    "b287e756601f7503": {
+      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+      "postedAt": 1798411576017,
+      "storyAt": 1798397959000
+    },
+    "d7dc92b24cf69666": {
+      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+      "postedAt": 1798411576017,
+      "storyAt": 1798397959000
     }
   },
-  "topics": [],
-  "linked": [
+  "topics": [
     {
       "w": [
-        "developers",
-        "evernode",
-        "evr",
-        "hack",
-        "network",
-        "plan",
-        "token",
-        "update"
+        "$282",
+        "bitcoin",
+        "christmas",
+        "crown",
+        "etfs",
+        "eve",
+        "fund",
+        "million",
+        "rebound",
+        "see",
+        "takes",
+        "while",
+        "zcash"
       ],
-      "id": 2117,
-      "at": 1798143903972
-    },
+      "at": 1798411576017
+    }
+  ],
+  "linked": [
     {
       "w": [
         "christmas",
@@ -642,6 +627,25 @@
       ],
       "id": 2122,
       "at": 1798228793310
+    },
+    {
+      "w": [
+        "$282",
+        "bitcoin",
+        "christmas",
+        "crown",
+        "etfs",
+        "eve",
+        "fund",
+        "million",
+        "rebound",
+        "see",
+        "takes",
+        "while",
+        "zcash"
+      ],
+      "id": 2128,
+      "at": 1798411472704
     }
   ],
   "cal": {
@@ -666,14 +670,6 @@
       "cot@2026-12-25:d1": 1798228793310
     },
     "posts": {
-      "h41@2026-12-24": {
-        "messageId": 2114,
-        "at": 1798143903972
-      },
-      "expiry-quarterly@2026-12-25": {
-        "messageId": 2115,
-        "at": 1798143903972
-      },
       "cot@2026-12-25": {
         "messageId": 2121,
         "at": 1798228793310
@@ -696,10 +692,10 @@
   "outcomeDigestWeek": "2026-12-27",
   "recentPosts": [
     {
-      "id": 2122,
-      "headline": "2026 թվականի կրիպտո ոլորտի 12 գլխավոր իրադարձությունները",
+      "id": 2128,
+      "headline": "Grayscale-ի Bitcoin ETF-ների 2% հավելավճարի պատճառները Christmas Eve-ին",
       "importance": "LOW",
-      "at": 1798228793310
+      "at": 1798411472704
     }
   ],
   "morningDay": "2026-12-27",
