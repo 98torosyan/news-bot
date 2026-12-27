@@ -1,31 +1,6 @@
 {
-  "updatedAt": "2026-12-27T13:46:38.078Z",
+  "updatedAt": "2026-12-27T18:40:02.871Z",
   "posted": {
-    "071d2e965c0130bc": {
-      "title": "Monetary Policy Committee dates for 2028",
-      "postedAt": 1797518896438,
-      "storyAt": 1797508800000
-    },
-    "cc7545ef73f48b9f": {
-      "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
-      "postedAt": 1797518926678,
-      "storyAt": 1797505737000
-    },
-    "a00b41a5c3df1eb7": {
-      "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
-      "postedAt": 1797518926678,
-      "storyAt": 1797505737000
-    },
-    "9df42190d9c84ab0": {
-      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-      "postedAt": 1797519006325,
-      "storyAt": 1797495455000
-    },
-    "d781632e70bf6843": {
-      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-      "postedAt": 1797519006325,
-      "storyAt": 1797495455000
-    },
     "6cdea4605d56a85c": {
       "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
       "postedAt": 1797535816994,
@@ -621,33 +596,6 @@
   "linked": [
     {
       "w": [
-        "bank",
-        "crypto",
-        "largest",
-        "rolls",
-        "russia",
-        "sberbank",
-        "trading"
-      ],
-      "id": 2112,
-      "at": 1798123104885
-    },
-    {
-      "w": [
-        "brings",
-        "forward",
-        "plans",
-        "quantum",
-        "ripple",
-        "security",
-        "xrp",
-        "year"
-      ],
-      "id": 2113,
-      "at": 1798123104885
-    },
-    {
-      "w": [
         "developers",
         "evernode",
         "evr",
@@ -731,7 +679,7 @@
         "at": 1798228793310
       }
     },
-    "digestWeek": "2026-12-20",
+    "digestWeek": "2026-12-27",
     "expiryAt": 1798208863147
   },
   "outcomes": [],
@@ -745,14 +693,8 @@
       "resolvedAt": 1797923644377
     }
   ],
-  "outcomeDigestWeek": "2026-12-20",
+  "outcomeDigestWeek": "2026-12-27",
   "recentPosts": [
-    {
-      "id": 2120,
-      "headline": "Coinbase-ը հաստատել է exploit-ը. օգտատերերի միջոցները ապահով են",
-      "importance": "MEDIUM",
-      "at": 1798208863147
-    },
     {
       "id": 2122,
       "headline": "2026 թվականի կրիպտո ոլորտի 12 գլխավոր իրադարձությունները",
