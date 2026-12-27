@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:37:11.858Z",
+  "updatedAt": "2026-12-27T00:17:19.137Z",
   "posted": {
     "c3dd42a6781e7005": {
       "title": "SEC staff says certain DeFi lending activities don’t require registration",
@@ -752,8 +752,6 @@
   ],
   "cal": {
     "warned": {
-      "h41@2026-11-26:d1": 1795726061881,
-      "expiry-monthly@2026-11-27:d1": 1795726061881,
       "jobless@2026-12-03:d1": 1796298685792,
       "expiry-weekly@2026-12-04:d1": 1796369283311,
       "nfp@2026-12-04:d1": 1796369283311,
