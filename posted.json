@@ -1,36 +1,6 @@
 {
-  "updatedAt": "2026-12-27T00:17:19.137Z",
+  "updatedAt": "2026-12-27T06:14:06.379Z",
   "posted": {
-    "c3dd42a6781e7005": {
-      "title": "SEC staff says certain DeFi lending activities don’t require registration",
-      "postedAt": 1797471040357,
-      "storyAt": 1797468255000
-    },
-    "e4ab81f727828c41": {
-      "title": "SEC staff says certain DeFi lending activities don’t require registration",
-      "postedAt": 1797471040357,
-      "storyAt": 1797468255000
-    },
-    "6a8930ca3cd91cc1": {
-      "title": "Robinhood joins crypto firms seeking US national bank charters",
-      "postedAt": 1797471073095,
-      "storyAt": 1797465263000
-    },
-    "cbc0883d37a19232": {
-      "title": "Robinhood joins crypto firms seeking US national bank charters",
-      "postedAt": 1797471073095,
-      "storyAt": 1797465263000
-    },
-    "c39f0b67c9c7f606": {
-      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-      "postedAt": 1797471104853,
-      "storyAt": 1797445169000
-    },
-    "28debe95b971fc52": {
-      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-      "postedAt": 1797471104853,
-      "storyAt": 1797445169000
-    },
     "ce1af0dc8ba8599f": {
       "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
       "postedAt": 1797493322011,
@@ -814,7 +784,7 @@
       "at": 1798228793310
     }
   ],
-  "morningDay": "2026-12-26",
+  "morningDay": "2026-12-27",
   "releases": {
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
