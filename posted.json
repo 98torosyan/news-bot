@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-27T06:14:06.379Z",
+  "updatedAt": "2026-12-27T13:46:38.078Z",
   "posted": {
-    "ce1af0dc8ba8599f": {
-      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-      "postedAt": 1797493322011,
-      "storyAt": 1797426334000
-    },
-    "4d6f0a170b6df5f8": {
-      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-      "postedAt": 1797493322011,
-      "storyAt": 1797426334000
-    },
     "071d2e965c0130bc": {
       "title": "Monetary Policy Committee dates for 2028",
       "postedAt": 1797518896438,
@@ -631,20 +621,6 @@
   "linked": [
     {
       "w": [
-        "2027",
-        "act",
-        "ahead",
-        "finalizes",
-        "genius",
-        "january",
-        "rules",
-        "treasury"
-      ],
-      "id": 2111,
-      "at": 1798095422287
-    },
-    {
-      "w": [
         "bank",
         "crypto",
         "largest",
@@ -791,7 +767,7 @@
   },
   "eveningDay": "2026-12-26",
   "numberRejects": {},
-  "pulseWeek": "2026-12-20",
+  "pulseWeek": "2026-12-27",
   "stableAlerts": {
     "USDC": 1798143903972,
     "USDT": 1797645260831
