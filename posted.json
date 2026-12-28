@@ -1,86 +1,6 @@
 {
-  "updatedAt": "2026-12-28T10:44:51.727Z",
+  "updatedAt": "2026-12-28T21:19:43.502Z",
   "posted": {
-    "a9e0859580020d5a": {
-      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "postedAt": 1797604624239,
-      "storyAt": 1797594030000
-    },
-    "cf11a16dd5477ae5": {
-      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "postedAt": 1797604624239,
-      "storyAt": 1797594030000
-    },
-    "c90d1981ec86950d": {
-      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "postedAt": 1797604624239,
-      "storyAt": 1797594030000
-    },
-    "0379f630b8013c84": {
-      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "postedAt": 1797604624239,
-      "storyAt": 1797594030000
-    },
-    "395e01697322b0ae": {
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "postedAt": 1797604785293,
-      "storyAt": 1797602400000
-    },
-    "4090ce6cd3375197": {
-      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-      "postedAt": 1797604820916,
-      "storyAt": 1797572400000
-    },
-    "f2af4731f06e82da": {
-      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-      "postedAt": 1797604820916,
-      "storyAt": 1797572400000
-    },
-    "6d3180a62ff2f663": {
-      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-      "postedAt": 1797604820916,
-      "storyAt": 1797572400000
-    },
-    "3da00efa8444771e": {
-      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-      "postedAt": 1797621987048,
-      "storyAt": 1797615644000
-    },
-    "1249ce8ac92505bc": {
-      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-      "postedAt": 1797621987048,
-      "storyAt": 1797615644000
-    },
-    "9c46a6eb7ba05f63": {
-      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-      "postedAt": 1797621987048,
-      "storyAt": 1797615644000
-    },
-    "e2f62779921160ad": {
-      "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
-      "postedAt": 1797622034276,
-      "storyAt": 1797617172000
-    },
-    "112d8192711b67d6": {
-      "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
-      "postedAt": 1797622034276,
-      "storyAt": 1797617172000
-    },
-    "e9460a7e5be1de24": {
-      "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
-      "postedAt": 1797622034276,
-      "storyAt": 1797617172000
-    },
-    "57234f7c2df3a9bf": {
-      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-      "postedAt": 1797622312962,
-      "storyAt": 1797616323000
-    },
-    "a34987999683b78a": {
-      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-      "postedAt": 1797622312962,
-      "storyAt": 1797616323000
-    },
     "9ec3a4701298ffc1": {
       "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
       "postedAt": 1797634738727,
@@ -550,27 +470,59 @@
       "title": "China warns of crypto mining malware targeting AI developers",
       "postedAt": 1798454691726,
       "storyAt": 1798446825000
+    },
+    "256acfa4ea1a62d5": {
+      "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+      "postedAt": 1798492713844,
+      "storyAt": 1798477081000
+    },
+    "15fa49922092d6dd": {
+      "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+      "postedAt": 1798492713844,
+      "storyAt": 1798477081000
+    },
+    "564e5f7fe9a4f5b5": {
+      "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+      "postedAt": 1798492713844,
+      "storyAt": 1798477081000
+    },
+    "0cd12a30d46dcb5d": {
+      "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+      "postedAt": 1798492713844,
+      "storyAt": 1798477081000
+    },
+    "9919b425b0dd5849": {
+      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+      "postedAt": 1798492760519,
+      "storyAt": 1798467423000
+    },
+    "cb8fed54224c49c5": {
+      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+      "postedAt": 1798492760519,
+      "storyAt": 1798467423000
+    },
+    "1ba9de9b7f42038c": {
+      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+      "postedAt": 1798492760519,
+      "storyAt": 1798467423000
+    },
+    "8e1c7d106829edcd": {
+      "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+      "postedAt": 1798492783501,
+      "storyAt": 1798483516000
+    },
+    "2df16688a89d665f": {
+      "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+      "postedAt": 1798492783501,
+      "storyAt": 1798483516000
+    },
+    "1c13b054fd46600b": {
+      "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+      "postedAt": 1798492783501,
+      "storyAt": 1798483516000
     }
   },
   "topics": [
-    {
-      "w": [
-        "$282",
-        "bitcoin",
-        "christmas",
-        "crown",
-        "etfs",
-        "eve",
-        "fund",
-        "million",
-        "rebound",
-        "see",
-        "takes",
-        "while",
-        "zcash"
-      ],
-      "at": 1798411576017
-    },
     {
       "w": [
         "china",
@@ -582,44 +534,58 @@
         "warns"
       ],
       "at": 1798454691726
+    },
+    {
+      "w": [
+        "$1.66",
+        "billion",
+        "bitcoin",
+        "defunct",
+        "emptying",
+        "exchange",
+        "gox",
+        "move",
+        "nearly",
+        "stash",
+        "wallets"
+      ],
+      "at": 1798492713844
+    },
+    {
+      "w": [
+        "$243",
+        "back",
+        "bitcoin",
+        "buys",
+        "eight",
+        "million",
+        "pauses",
+        "preferred",
+        "purchases",
+        "stock",
+        "strategy",
+        "weeks"
+      ],
+      "at": 1798492760519
+    },
+    {
+      "w": [
+        "crypto",
+        "exchange",
+        "first",
+        "grants",
+        "license",
+        "market",
+        "regulated",
+        "scex",
+        "shape",
+        "takes",
+        "vietnam"
+      ],
+      "at": 1798492783501
     }
   ],
   "linked": [
-    {
-      "w": [
-        "christmas",
-        "coinbase",
-        "confirms",
-        "exploit",
-        "funds",
-        "safe",
-        "user"
-      ],
-      "id": 2120,
-      "at": 1798208863147
-    },
-    {
-      "w": [
-        "$6.3",
-        "2026",
-        "bear",
-        "biggest",
-        "billion",
-        "binance",
-        "bitcoin",
-        "btc",
-        "crypto",
-        "hack",
-        "market",
-        "sales",
-        "stocks",
-        "stories",
-        "strategy",
-        "tokenized"
-      ],
-      "id": 2122,
-      "at": 1798228793310
-    },
     {
       "w": [
         "$282",
@@ -651,6 +617,58 @@
       ],
       "id": 2129,
       "at": 1798454580458
+    },
+    {
+      "w": [
+        "$1.66",
+        "billion",
+        "bitcoin",
+        "defunct",
+        "emptying",
+        "exchange",
+        "gox",
+        "move",
+        "nearly",
+        "stash",
+        "wallets"
+      ],
+      "id": 2130,
+      "at": 1798492671643
+    },
+    {
+      "w": [
+        "$243",
+        "back",
+        "bitcoin",
+        "buys",
+        "eight",
+        "million",
+        "pauses",
+        "preferred",
+        "purchases",
+        "stock",
+        "strategy",
+        "weeks"
+      ],
+      "id": 2131,
+      "at": 1798492671643
+    },
+    {
+      "w": [
+        "crypto",
+        "exchange",
+        "first",
+        "grants",
+        "license",
+        "market",
+        "regulated",
+        "scex",
+        "shape",
+        "takes",
+        "vietnam"
+      ],
+      "id": 2132,
+      "at": 1798492671643
     }
   ],
   "cal": {
@@ -674,12 +692,7 @@
       "expiry-quarterly@2026-12-25:d1": 1798143903972,
       "cot@2026-12-25:d1": 1798228793310
     },
-    "posts": {
-      "cot@2026-12-25": {
-        "messageId": 2121,
-        "at": 1798228793310
-      }
-    },
+    "posts": {},
     "digestWeek": "2026-12-27",
     "expiryAt": 1798208863147
   },
@@ -707,6 +720,24 @@
       "headline": "Կրիպտոմայնինգի վնասակար ծրագիրը թիրախավորում է AI մշակողներին",
       "importance": "MEDIUM",
       "at": 1798454580458
+    },
+    {
+      "id": 2130,
+      "headline": "Mt. Gox-ը փոխանցել է 1,66 միլիարդ դոլարի BTC",
+      "importance": "MEDIUM",
+      "at": 1798492671643
+    },
+    {
+      "id": 2131,
+      "headline": "Strategy (MSTR)-ը դադարեցրել է BTC-ի գնումները և հետգնել բաժնետոմսեր",
+      "importance": "MEDIUM",
+      "at": 1798492671643
+    },
+    {
+      "id": 2132,
+      "headline": "Վիետնամը տրամադրել է առաջին կրիպտոբորսայի լիցենզիան SCEX ընկերությանը",
+      "importance": "MEDIUM",
+      "at": 1798492671643
     }
   ],
   "morningDay": "2026-12-28",
