@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:36:56.437Z",
+  "updatedAt": "2026-12-28T10:44:51.727Z",
   "posted": {
     "a9e0859580020d5a": {
       "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
@@ -535,6 +535,21 @@
       "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
       "postedAt": 1798425416436,
       "storyAt": 1798415400000
+    },
+    "5927220881e86a53": {
+      "title": "China warns of crypto mining malware targeting AI developers",
+      "postedAt": 1798454691726,
+      "storyAt": 1798446825000
+    },
+    "aeeb13ad0b156d77": {
+      "title": "China warns of crypto mining malware targeting AI developers",
+      "postedAt": 1798454691726,
+      "storyAt": 1798446825000
+    },
+    "95a97ec4d12ac8cb": {
+      "title": "China warns of crypto mining malware targeting AI developers",
+      "postedAt": 1798454691726,
+      "storyAt": 1798446825000
     }
   },
   "topics": [
@@ -555,6 +570,18 @@
         "zcash"
       ],
       "at": 1798411576017
+    },
+    {
+      "w": [
+        "china",
+        "crypto",
+        "developers",
+        "malware",
+        "mining",
+        "targeting",
+        "warns"
+      ],
+      "at": 1798454691726
     }
   ],
   "linked": [
@@ -611,6 +638,19 @@
       ],
       "id": 2128,
       "at": 1798411472704
+    },
+    {
+      "w": [
+        "china",
+        "crypto",
+        "developers",
+        "malware",
+        "mining",
+        "targeting",
+        "warns"
+      ],
+      "id": 2129,
+      "at": 1798454580458
     }
   ],
   "cal": {
@@ -661,9 +701,15 @@
       "headline": "Grayscale-ի Bitcoin ETF-ների 2% հավելավճարի պատճառները Christmas Eve-ին",
       "importance": "LOW",
       "at": 1798411472704
+    },
+    {
+      "id": 2129,
+      "headline": "Կրիպտոմայնինգի վնասակար ծրագիրը թիրախավորում է AI մշակողներին",
+      "importance": "MEDIUM",
+      "at": 1798454580458
     }
   ],
-  "morningDay": "2026-12-27",
+  "morningDay": "2026-12-28",
   "releases": {
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
