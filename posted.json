@@ -1,26 +1,6 @@
 {
-  "updatedAt": "2026-12-28T21:19:43.502Z",
+  "updatedAt": "2026-12-29T03:53:13.255Z",
   "posted": {
-    "9ec3a4701298ffc1": {
-      "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
-      "postedAt": 1797634738727,
-      "storyAt": 1797631749000
-    },
-    "4bfab3ae31bac406": {
-      "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
-      "postedAt": 1797634738727,
-      "storyAt": 1797631749000
-    },
-    "3d207be5cb1f915c": {
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "postedAt": 1797634814823,
-      "storyAt": 1797629481000
-    },
-    "f3d95453789f3069": {
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "postedAt": 1797634814823,
-      "storyAt": 1797629481000
-    },
     "5ebc3d30e40b0375": {
       "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
       "postedAt": 1797876273336,
@@ -520,21 +500,59 @@
       "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
       "postedAt": 1798492783501,
       "storyAt": 1798483516000
+    },
+    "34d414a945ac43d9": {
+      "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+      "postedAt": 1798516261102,
+      "storyAt": 1798462944000
+    },
+    "34bd3f5baa4f1f07": {
+      "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+      "postedAt": 1798516261102,
+      "storyAt": 1798462944000
+    },
+    "2748e1c9300bf611": {
+      "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+      "postedAt": 1798516261102,
+      "storyAt": 1798462944000
+    },
+    "4101ee7b59cdb659": {
+      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+      "postedAt": 1798516295492,
+      "storyAt": 1798457987000
+    },
+    "3d8aa50133ddfb1c": {
+      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+      "postedAt": 1798516295492,
+      "storyAt": 1798457987000
+    },
+    "9b4a96f7e961af4c": {
+      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+      "postedAt": 1798516295492,
+      "storyAt": 1798457987000
+    },
+    "4d2577e686f2d377": {
+      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+      "postedAt": 1798516393253,
+      "storyAt": 1798454195000
+    },
+    "4478de5c8f99d136": {
+      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+      "postedAt": 1798516393253,
+      "storyAt": 1798454195000
+    },
+    "3e93cf0e7ca4d968": {
+      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+      "postedAt": 1798516393253,
+      "storyAt": 1798454195000
+    },
+    "d2ab65e6cfec1046": {
+      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+      "postedAt": 1798516393253,
+      "storyAt": 1798454195000
     }
   },
   "topics": [
-    {
-      "w": [
-        "china",
-        "crypto",
-        "developers",
-        "malware",
-        "mining",
-        "targeting",
-        "warns"
-      ],
-      "at": 1798454691726
-    },
     {
       "w": [
         "$1.66",
@@ -583,6 +601,41 @@
         "vietnam"
       ],
       "at": 1798492783501
+    },
+    {
+      "w": [
+        "2027",
+        "checks",
+        "crypto",
+        "korea",
+        "listings",
+        "plans",
+        "quantum-risk",
+        "south"
+      ],
+      "at": 1798516261102
+    },
+    {
+      "w": [
+        "agrees",
+        "crypto",
+        "digital",
+        "laser",
+        "marex",
+        "nomura",
+        "sell",
+        "subsidiary"
+      ],
+      "at": 1798516295492
+    },
+    {
+      "w": [
+        "btc",
+        "market",
+        "pulse",
+        "week"
+      ],
+      "at": 1798516393253
     }
   ],
   "linked": [
@@ -669,6 +722,44 @@
       ],
       "id": 2132,
       "at": 1798492671643
+    },
+    {
+      "w": [
+        "2027",
+        "checks",
+        "crypto",
+        "korea",
+        "listings",
+        "plans",
+        "quantum-risk",
+        "south"
+      ],
+      "id": 2133,
+      "at": 1798516219755
+    },
+    {
+      "w": [
+        "agrees",
+        "crypto",
+        "digital",
+        "laser",
+        "marex",
+        "nomura",
+        "sell",
+        "subsidiary"
+      ],
+      "id": 2134,
+      "at": 1798516219755
+    },
+    {
+      "w": [
+        "btc",
+        "market",
+        "pulse",
+        "week"
+      ],
+      "id": 2135,
+      "at": 1798516219755
     }
   ],
   "cal": {
@@ -738,6 +829,24 @@
       "headline": "Վիետնամը տրամադրել է առաջին կրիպտոբորսայի լիցենզիան SCEX ընկերությանը",
       "importance": "MEDIUM",
       "at": 1798492671643
+    },
+    {
+      "id": 2133,
+      "headline": "Հարավային Կորեան 2027-ին կստուգի կրիպտո նախագծերի քվանտային ռիսկերը",
+      "importance": "MEDIUM",
+      "at": 1798516219755
+    },
+    {
+      "id": 2134,
+      "headline": "Nomura-ն համաձայնել է վաճառել Laser Digital ստորաբաժանումը Marex-ին",
+      "importance": "MEDIUM",
+      "at": 1798516219755
+    },
+    {
+      "id": 2135,
+      "headline": "Bitcoin-ը տատանվում է 49,000 դոլարի սահմաններում",
+      "importance": "MEDIUM",
+      "at": 1798516219755
     }
   ],
   "morningDay": "2026-12-28",
