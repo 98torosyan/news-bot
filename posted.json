@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:56:56.383Z",
+  "updatedAt": "2026-12-29T19:31:07.044Z",
   "posted": {
     "5ebc3d30e40b0375": {
       "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
@@ -580,44 +580,39 @@
       "title": "2026 was rough for stablecoins",
       "postedAt": 1798545416383,
       "storyAt": 1798463202000
+    },
+    "7faa83488d29a187": {
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "postedAt": 1798572633256,
+      "storyAt": 1798546314000
+    },
+    "9532835fc6c6b3ab": {
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "postedAt": 1798572633256,
+      "storyAt": 1798546314000
+    },
+    "7a47a49c2a1c1361": {
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "postedAt": 1798572633256,
+      "storyAt": 1798546314000
+    },
+    "34ddcacb7b9812c8": {
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "postedAt": 1798572633256,
+      "storyAt": 1798546314000
+    },
+    "1976f8186f158cc1": {
+      "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+      "postedAt": 1798572667043,
+      "storyAt": 1798571763000
+    },
+    "c6409cc41a91e956": {
+      "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+      "postedAt": 1798572667043,
+      "storyAt": 1798571763000
     }
   },
   "topics": [
-    {
-      "w": [
-        "2027",
-        "checks",
-        "crypto",
-        "korea",
-        "listings",
-        "plans",
-        "quantum-risk",
-        "south"
-      ],
-      "at": 1798516261102
-    },
-    {
-      "w": [
-        "agrees",
-        "crypto",
-        "digital",
-        "laser",
-        "marex",
-        "nomura",
-        "sell",
-        "subsidiary"
-      ],
-      "at": 1798516295492
-    },
-    {
-      "w": [
-        "btc",
-        "market",
-        "pulse",
-        "week"
-      ],
-      "at": 1798516393253
-    },
     {
       "w": [
         "crypto",
@@ -651,6 +646,32 @@
         "stablecoins"
       ],
       "at": 1798545416383
+    },
+    {
+      "w": [
+        "bill",
+        "bitcoin",
+        "comes",
+        "crypto",
+        "first",
+        "gets",
+        "kazakhstan",
+        "power",
+        "reserve"
+      ],
+      "at": 1798572633256
+    },
+    {
+      "w": [
+        "bitcoin",
+        "mining",
+        "nations",
+        "one",
+        "state",
+        "top",
+        "world"
+      ],
+      "at": 1798572667043
     }
   ],
   "linked": [
@@ -812,6 +833,34 @@
       ],
       "id": 2138,
       "at": 1798545294365
+    },
+    {
+      "w": [
+        "bill",
+        "bitcoin",
+        "comes",
+        "crypto",
+        "first",
+        "gets",
+        "kazakhstan",
+        "power",
+        "reserve"
+      ],
+      "id": 2139,
+      "at": 1798572588805
+    },
+    {
+      "w": [
+        "bitcoin",
+        "mining",
+        "nations",
+        "one",
+        "state",
+        "top",
+        "world"
+      ],
+      "id": 2140,
+      "at": 1798572588805
     }
   ],
   "cal": {
@@ -840,16 +889,7 @@
     "expiryAt": 1798208863147
   },
   "outcomes": [],
-  "outcomeHistory": [
-    {
-      "symbol": "BTC",
-      "headline": "Adam Back-ը կարծում է, որ Satoshi-ն կտեղաշարժի իր BTC-ն",
-      "pctChange": -0.16946884894973913,
-      "postedAt": 1797876201798,
-      "id": 2088,
-      "resolvedAt": 1797923644377
-    }
-  ],
+  "outcomeHistory": [],
   "outcomeDigestWeek": "2026-12-27",
   "recentPosts": [
     {
@@ -917,6 +957,18 @@
       "headline": "2026 թվականը բարդ էր stablecoin-ների համար",
       "importance": "LOW",
       "at": 1798545294365
+    },
+    {
+      "id": 2139,
+      "headline": "Ղազախստանը սկսել է պետական պահուստը համալրել արդյունահանված BTC-ով",
+      "importance": "MEDIUM",
+      "at": 1798572588805
+    },
+    {
+      "id": 2140,
+      "headline": "Kazakhstan-ը BTC է արդյունահանում պետական պահուստների համար",
+      "importance": "LOW",
+      "at": 1798572588805
     }
   ],
   "morningDay": "2026-12-29",
@@ -924,7 +976,7 @@
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
   },
-  "eveningDay": "2026-12-26",
+  "eveningDay": "2026-12-29",
   "numberRejects": {},
   "pulseWeek": "2026-12-27",
   "stableAlerts": {
