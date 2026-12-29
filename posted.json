@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:53:13.255Z",
+  "updatedAt": "2026-12-29T11:56:56.383Z",
   "posted": {
     "5ebc3d30e40b0375": {
       "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
@@ -550,58 +550,39 @@
       "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
       "postedAt": 1798516393253,
       "storyAt": 1798454195000
+    },
+    "19aa19a304763557": {
+      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+      "postedAt": 1798545337665,
+      "storyAt": 1798540556000
+    },
+    "a8d21e1f0569e4f8": {
+      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+      "postedAt": 1798545337666,
+      "storyAt": 1798540556000
+    },
+    "7700fcb7e78f0e58": {
+      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+      "postedAt": 1798545337666,
+      "storyAt": 1798540556000
+    },
+    "62a60da62b8894be": {
+      "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
+      "postedAt": 1798545379288,
+      "storyAt": 1798501800000
+    },
+    "996ca741ba7c5217": {
+      "title": "2026 was rough for stablecoins",
+      "postedAt": 1798545416383,
+      "storyAt": 1798463202000
+    },
+    "dd99c1a81ae2229d": {
+      "title": "2026 was rough for stablecoins",
+      "postedAt": 1798545416383,
+      "storyAt": 1798463202000
     }
   },
   "topics": [
-    {
-      "w": [
-        "$1.66",
-        "billion",
-        "bitcoin",
-        "defunct",
-        "emptying",
-        "exchange",
-        "gox",
-        "move",
-        "nearly",
-        "stash",
-        "wallets"
-      ],
-      "at": 1798492713844
-    },
-    {
-      "w": [
-        "$243",
-        "back",
-        "bitcoin",
-        "buys",
-        "eight",
-        "million",
-        "pauses",
-        "preferred",
-        "purchases",
-        "stock",
-        "strategy",
-        "weeks"
-      ],
-      "at": 1798492760519
-    },
-    {
-      "w": [
-        "crypto",
-        "exchange",
-        "first",
-        "grants",
-        "license",
-        "market",
-        "regulated",
-        "scex",
-        "shape",
-        "takes",
-        "vietnam"
-      ],
-      "at": 1798492783501
-    },
     {
       "w": [
         "2027",
@@ -636,6 +617,40 @@
         "week"
       ],
       "at": 1798516393253
+    },
+    {
+      "w": [
+        "crypto",
+        "exchanges",
+        "investor",
+        "law",
+        "putin",
+        "requiring",
+        "signs",
+        "taxes",
+        "withhold"
+      ],
+      "at": 1798545337666
+    },
+    {
+      "w": [
+        "average",
+        "contract",
+        "discounts",
+        "interest",
+        "loans",
+        "nov",
+        "rates"
+      ],
+      "at": 1798545379288
+    },
+    {
+      "w": [
+        "2026",
+        "rough",
+        "stablecoins"
+      ],
+      "at": 1798545416383
     }
   ],
   "linked": [
@@ -760,6 +775,43 @@
       ],
       "id": 2135,
       "at": 1798516219755
+    },
+    {
+      "w": [
+        "crypto",
+        "exchanges",
+        "investor",
+        "law",
+        "putin",
+        "requiring",
+        "signs",
+        "taxes",
+        "withhold"
+      ],
+      "id": 2136,
+      "at": 1798545294365
+    },
+    {
+      "w": [
+        "average",
+        "contract",
+        "discounts",
+        "interest",
+        "loans",
+        "nov",
+        "rates"
+      ],
+      "id": 2137,
+      "at": 1798545294365
+    },
+    {
+      "w": [
+        "2026",
+        "rough",
+        "stablecoins"
+      ],
+      "id": 2138,
+      "at": 1798545294365
     }
   ],
   "cal": {
@@ -847,9 +899,27 @@
       "headline": "Bitcoin-ը տատանվում է 49,000 դոլարի սահմաններում",
       "importance": "MEDIUM",
       "at": 1798516219755
+    },
+    {
+      "id": 2136,
+      "headline": "Ռուսաստանում անօրինական crypto mining-ի համար սահմանվել է հինգ տարվա բանտարկություն",
+      "importance": "MEDIUM",
+      "at": 1798545294365
+    },
+    {
+      "id": 2137,
+      "headline": "Bank of Japan-ը հրապարակել է նոյեմբերի վարկավորման տոկոսադրույքների տվյալները",
+      "importance": "HIGH",
+      "at": 1798545294365
+    },
+    {
+      "id": 2138,
+      "headline": "2026 թվականը բարդ էր stablecoin-ների համար",
+      "importance": "LOW",
+      "at": 1798545294365
     }
   ],
-  "morningDay": "2026-12-28",
+  "morningDay": "2026-12-29",
   "releases": {
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
