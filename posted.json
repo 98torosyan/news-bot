@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:31:07.044Z",
+  "updatedAt": "2026-12-30T00:57:59.298Z",
   "posted": {
     "5ebc3d30e40b0375": {
       "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
@@ -610,43 +610,49 @@
       "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
       "postedAt": 1798572667043,
       "storyAt": 1798571763000
+    },
+    "ba02d724eaeb85f5": {
+      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+      "postedAt": 1798592194115,
+      "storyAt": 1798580163000
+    },
+    "56a563ed61f03140": {
+      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+      "postedAt": 1798592194115,
+      "storyAt": 1798580163000
+    },
+    "a86bd1b7b5cbeacb": {
+      "title": "Ethereum to pause attester slashing amid AI security concerns",
+      "postedAt": 1798592230854,
+      "storyAt": 1798576554000
+    },
+    "6997095974daeb98": {
+      "title": "Ethereum to pause attester slashing amid AI security concerns",
+      "postedAt": 1798592230855,
+      "storyAt": 1798576554000
+    },
+    "b4cc11d67fdd82d5": {
+      "title": "Ethereum to pause attester slashing amid AI security concerns",
+      "postedAt": 1798592230855,
+      "storyAt": 1798576554000
+    },
+    "66387fa6abba476e": {
+      "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+      "postedAt": 1798592279297,
+      "storyAt": 1798574890000
+    },
+    "94f00a2584c225d3": {
+      "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+      "postedAt": 1798592279297,
+      "storyAt": 1798574890000
+    },
+    "e946880737f1231b": {
+      "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+      "postedAt": 1798592279297,
+      "storyAt": 1798574890000
     }
   },
   "topics": [
-    {
-      "w": [
-        "crypto",
-        "exchanges",
-        "investor",
-        "law",
-        "putin",
-        "requiring",
-        "signs",
-        "taxes",
-        "withhold"
-      ],
-      "at": 1798545337666
-    },
-    {
-      "w": [
-        "average",
-        "contract",
-        "discounts",
-        "interest",
-        "loans",
-        "nov",
-        "rates"
-      ],
-      "at": 1798545379288
-    },
-    {
-      "w": [
-        "2026",
-        "rough",
-        "stablecoins"
-      ],
-      "at": 1798545416383
-    },
     {
       "w": [
         "bill",
@@ -672,6 +678,44 @@
         "world"
       ],
       "at": 1798572667043
+    },
+    {
+      "w": [
+        "$87",
+        "analysts",
+        "coinbase",
+        "hacker",
+        "million",
+        "months",
+        "prepped",
+        "say",
+        "stole"
+      ],
+      "at": 1798592194115
+    },
+    {
+      "w": [
+        "attester",
+        "concerns",
+        "ethereum",
+        "pause",
+        "security",
+        "slashing"
+      ],
+      "at": 1798592230855
+    },
+    {
+      "w": [
+        "coinbase",
+        "halted",
+        "kalshi",
+        "know",
+        "need",
+        "perps",
+        "stock",
+        "traders"
+      ],
+      "at": 1798592279297
     }
   ],
   "linked": [
@@ -861,6 +905,47 @@
       ],
       "id": 2140,
       "at": 1798572588805
+    },
+    {
+      "w": [
+        "$87",
+        "analysts",
+        "coinbase",
+        "hacker",
+        "million",
+        "months",
+        "prepped",
+        "say",
+        "stole"
+      ],
+      "id": 2141,
+      "at": 1798592158764
+    },
+    {
+      "w": [
+        "attester",
+        "concerns",
+        "ethereum",
+        "pause",
+        "security",
+        "slashing"
+      ],
+      "id": 2142,
+      "at": 1798592158764
+    },
+    {
+      "w": [
+        "coinbase",
+        "halted",
+        "kalshi",
+        "know",
+        "need",
+        "perps",
+        "stock",
+        "traders"
+      ],
+      "id": 2143,
+      "at": 1798592158764
     }
   ],
   "cal": {
@@ -892,12 +977,6 @@
   "outcomeHistory": [],
   "outcomeDigestWeek": "2026-12-27",
   "recentPosts": [
-    {
-      "id": 2128,
-      "headline": "Grayscale-ի Bitcoin ETF-ների 2% հավելավճարի պատճառները Christmas Eve-ին",
-      "importance": "LOW",
-      "at": 1798411472704
-    },
     {
       "id": 2129,
       "headline": "Կրիպտոմայնինգի վնասակար ծրագիրը թիրախավորում է AI մշակողներին",
@@ -969,6 +1048,24 @@
       "headline": "Kazakhstan-ը BTC է արդյունահանում պետական պահուստների համար",
       "importance": "LOW",
       "at": 1798572588805
+    },
+    {
+      "id": 2141,
+      "headline": "Coinbase-ից 87 միլիոն դոլար է գողացվել 19 ամիս տևած նախապատրաստությունից հետո",
+      "importance": "LOW",
+      "at": 1798592158764
+    },
+    {
+      "id": 2142,
+      "headline": "Ethereum-ը հունվարի 7-ից կդադարեցնի attester slashings գործընթացը",
+      "importance": "MEDIUM",
+      "at": 1798592158764
+    },
+    {
+      "id": 2143,
+      "headline": "Coinbase և Kalshi հարթակներում բաժնետոմսերի perps գործիքները կասեցվել են",
+      "importance": "MEDIUM",
+      "at": 1798592158764
     }
   ],
   "morningDay": "2026-12-29",
