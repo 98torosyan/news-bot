@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:34:16.741Z",
+  "updatedAt": "2026-12-30T15:43:58.730Z",
   "posted": {
     "5ebc3d30e40b0375": {
       "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
@@ -650,46 +650,73 @@
       "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
       "postedAt": 1798592279297,
       "storyAt": 1798574890000
+    },
+    "5929f8fd52085c3f": {
+      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+      "postedAt": 1798645413559,
+      "storyAt": 1798616657000
+    },
+    "c43de40032941e8a": {
+      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+      "postedAt": 1798645413559,
+      "storyAt": 1798616657000
+    },
+    "03ce868f5c7e2057": {
+      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+      "postedAt": 1798645413559,
+      "storyAt": 1798616657000
+    },
+    "6654b7853949851d": {
+      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+      "postedAt": 1798645413559,
+      "storyAt": 1798616657000
+    },
+    "370da88e2b0a7808": {
+      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+      "postedAt": 1798645438729,
+      "storyAt": 1798624866000
+    },
+    "34b8a9de56703627": {
+      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+      "postedAt": 1798645438729,
+      "storyAt": 1798624866000
     }
   },
   "topics": [
     {
       "w": [
-        "$87",
-        "analysts",
-        "coinbase",
-        "hacker",
-        "million",
-        "months",
-        "prepped",
-        "say",
-        "stole"
+        "$11.4",
+        "billion",
+        "blocks",
+        "citing",
+        "commission",
+        "competition",
+        "dunamu",
+        "fair",
+        "korea",
+        "naver",
+        "risks",
+        "south",
+        "takeover",
+        "trade"
       ],
-      "at": 1798592194115
+      "at": 1798645413559
     },
     {
       "w": [
-        "attester",
-        "concerns",
+        "bittensor",
+        "blocks",
         "ethereum",
-        "pause",
-        "security",
-        "slashing"
+        "kept",
+        "one",
+        "producing",
+        "selling",
+        "stopped",
+        "tao",
+        "wallet",
+        "wrapped"
       ],
-      "at": 1798592230855
-    },
-    {
-      "w": [
-        "coinbase",
-        "halted",
-        "kalshi",
-        "know",
-        "need",
-        "perps",
-        "stock",
-        "traders"
-      ],
-      "at": 1798592279297
+      "at": 1798645438729
     }
   ],
   "linked": [
@@ -920,6 +947,43 @@
       ],
       "id": 2143,
       "at": 1798592158764
+    },
+    {
+      "w": [
+        "$11.4",
+        "billion",
+        "blocks",
+        "citing",
+        "commission",
+        "competition",
+        "dunamu",
+        "fair",
+        "korea",
+        "naver",
+        "risks",
+        "south",
+        "takeover",
+        "trade"
+      ],
+      "id": 2145,
+      "at": 1798645339959
+    },
+    {
+      "w": [
+        "bittensor",
+        "blocks",
+        "ethereum",
+        "kept",
+        "one",
+        "producing",
+        "selling",
+        "stopped",
+        "tao",
+        "wallet",
+        "wrapped"
+      ],
+      "id": 2146,
+      "at": 1798645339959
     }
   ],
   "cal": {
@@ -951,12 +1015,6 @@
   "outcomeHistory": [],
   "outcomeDigestWeek": "2026-12-27",
   "recentPosts": [
-    {
-      "id": 2129,
-      "headline": "Կրիպտոմայնինգի վնասակար ծրագիրը թիրախավորում է AI մշակողներին",
-      "importance": "MEDIUM",
-      "at": 1798454580458
-    },
     {
       "id": 2130,
       "headline": "Mt. Gox-ը փոխանցել է 1,66 միլիարդ դոլարի BTC",
@@ -1040,6 +1098,18 @@
       "headline": "Coinbase և Kalshi հարթակներում բաժնետոմսերի perps գործիքները կասեցվել են",
       "importance": "MEDIUM",
       "at": 1798592158764
+    },
+    {
+      "id": 2145,
+      "headline": "Naver-ի կողմից Dunamu-ի 11.4 միլիարդ դոլարի գնումն արգելափակվել է",
+      "importance": "MEDIUM",
+      "at": 1798645339959
+    },
+    {
+      "id": 2146,
+      "headline": "Bittensor-ը դադարեցրել է բլոկների թողարկումը, սակայն Wrapped TAO-ն վաճառվում է",
+      "importance": "LOW",
+      "at": 1798645339959
     }
   ],
   "morningDay": "2026-12-30",
