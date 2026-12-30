@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:57:59.298Z",
+  "updatedAt": "2026-12-30T07:34:16.741Z",
   "posted": {
     "5ebc3d30e40b0375": {
       "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
@@ -655,32 +655,6 @@
   "topics": [
     {
       "w": [
-        "bill",
-        "bitcoin",
-        "comes",
-        "crypto",
-        "first",
-        "gets",
-        "kazakhstan",
-        "power",
-        "reserve"
-      ],
-      "at": 1798572633256
-    },
-    {
-      "w": [
-        "bitcoin",
-        "mining",
-        "nations",
-        "one",
-        "state",
-        "top",
-        "world"
-      ],
-      "at": 1798572667043
-    },
-    {
-      "w": [
         "$87",
         "analysts",
         "coinbase",
@@ -1068,7 +1042,7 @@
       "at": 1798592158764
     }
   ],
-  "morningDay": "2026-12-29",
+  "morningDay": "2026-12-30",
   "releases": {
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
