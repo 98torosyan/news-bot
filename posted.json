@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:43:58.730Z",
+  "updatedAt": "2026-12-30T21:50:21.010Z",
   "posted": {
     "5ebc3d30e40b0375": {
       "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
@@ -680,6 +680,71 @@
       "title": "Bittensor stops producing blocks amid suspected crypto exploit",
       "postedAt": 1798645438729,
       "storyAt": 1798624866000
+    },
+    "2d21d28bb3fce9e0": {
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "postedAt": 1798667182097,
+      "storyAt": 1798631063000
+    },
+    "aae646677c9accc3": {
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "postedAt": 1798667182097,
+      "storyAt": 1798631063000
+    },
+    "a74a00ade6ec9d8d": {
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "postedAt": 1798667182097,
+      "storyAt": 1798631063000
+    },
+    "4c9fc4395b132ba5": {
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "postedAt": 1798667182097,
+      "storyAt": 1798631063000
+    },
+    "ffaa9d5c64aa41b8": {
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "postedAt": 1798667182097,
+      "storyAt": 1798631063000
+    },
+    "143770cfa5d3c677": {
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "postedAt": 1798667182097,
+      "storyAt": 1798631063000
+    },
+    "bc563d3c29303db9": {
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "postedAt": 1798667340365,
+      "storyAt": 1798659507000
+    },
+    "987fa9db6c068ac3": {
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "postedAt": 1798667340365,
+      "storyAt": 1798659507000
+    },
+    "0d802ea1f0ab4dcc": {
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "postedAt": 1798667340365,
+      "storyAt": 1798659507000
+    },
+    "d77188f639788177": {
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "postedAt": 1798667421009,
+      "storyAt": 1798655150000
+    },
+    "3f45648fb9829102": {
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "postedAt": 1798667421009,
+      "storyAt": 1798655150000
+    },
+    "37a19f17e8fc3acc": {
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "postedAt": 1798667421009,
+      "storyAt": 1798655150000
+    },
+    "39341dd97961a957": {
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "postedAt": 1798667421009,
+      "storyAt": 1798655150000
     }
   },
   "topics": [
@@ -717,6 +782,46 @@
         "wrapped"
       ],
       "at": 1798645438729
+    },
+    {
+      "w": [
+        "another",
+        "billion",
+        "bitcoin",
+        "btc",
+        "counting",
+        "difficult",
+        "nakamoto",
+        "own",
+        "reveal",
+        "satoshi"
+      ],
+      "at": 1798667182097
+    },
+    {
+      "w": [
+        "act",
+        "ahead",
+        "genius",
+        "overhauls",
+        "rollout",
+        "rules",
+        "stablecoin",
+        "york"
+      ],
+      "at": 1798667340365
+    },
+    {
+      "w": [
+        "$39m",
+        "bittensor",
+        "co-founder",
+        "hack",
+        "pledges",
+        "repay",
+        "users"
+      ],
+      "at": 1798667421009
     }
   ],
   "linked": [
@@ -984,6 +1089,49 @@
       ],
       "id": 2146,
       "at": 1798645339959
+    },
+    {
+      "w": [
+        "another",
+        "billion",
+        "bitcoin",
+        "btc",
+        "counting",
+        "difficult",
+        "nakamoto",
+        "own",
+        "reveal",
+        "satoshi"
+      ],
+      "id": 2148,
+      "at": 1798667134108
+    },
+    {
+      "w": [
+        "act",
+        "ahead",
+        "genius",
+        "overhauls",
+        "rollout",
+        "rules",
+        "stablecoin",
+        "york"
+      ],
+      "id": 2149,
+      "at": 1798667134108
+    },
+    {
+      "w": [
+        "$39m",
+        "bittensor",
+        "co-founder",
+        "hack",
+        "pledges",
+        "repay",
+        "users"
+      ],
+      "id": 2150,
+      "at": 1798667134108
     }
   ],
   "cal": {
@@ -1005,9 +1153,15 @@
       "jobless@2026-12-24:d1": 1798057306362,
       "h41@2026-12-24:d1": 1798143903972,
       "expiry-quarterly@2026-12-25:d1": 1798143903972,
-      "cot@2026-12-25:d1": 1798228793310
+      "cot@2026-12-25:d1": 1798228793310,
+      "jobless@2026-12-31:d1": 1798667134108
     },
-    "posts": {},
+    "posts": {
+      "jobless@2026-12-31": {
+        "messageId": 2147,
+        "at": 1798667134108
+      }
+    },
     "digestWeek": "2026-12-27",
     "expiryAt": 1798208863147
   },
@@ -1015,24 +1169,6 @@
   "outcomeHistory": [],
   "outcomeDigestWeek": "2026-12-27",
   "recentPosts": [
-    {
-      "id": 2130,
-      "headline": "Mt. Gox-ը փոխանցել է 1,66 միլիարդ դոլարի BTC",
-      "importance": "MEDIUM",
-      "at": 1798492671643
-    },
-    {
-      "id": 2131,
-      "headline": "Strategy (MSTR)-ը դադարեցրել է BTC-ի գնումները և հետգնել բաժնետոմսեր",
-      "importance": "MEDIUM",
-      "at": 1798492671643
-    },
-    {
-      "id": 2132,
-      "headline": "Վիետնամը տրամադրել է առաջին կրիպտոբորսայի լիցենզիան SCEX ընկերությանը",
-      "importance": "MEDIUM",
-      "at": 1798492671643
-    },
     {
       "id": 2133,
       "headline": "Հարավային Կորեան 2027-ին կստուգի կրիպտո նախագծերի քվանտային ռիսկերը",
@@ -1110,6 +1246,24 @@
       "headline": "Bittensor-ը դադարեցրել է բլոկների թողարկումը, սակայն Wrapped TAO-ն վաճառվում է",
       "importance": "LOW",
       "at": 1798645339959
+    },
+    {
+      "id": 2148,
+      "headline": "Satoshi Nakamoto-ն կարող է ունենալ հավելյալ 1 միլիարդ դոլարի BTC",
+      "importance": "MEDIUM",
+      "at": 1798667134108
+    },
+    {
+      "id": 2149,
+      "headline": "GENIUS Act-ի նոր կանոններն ուժի մեջ են մտել",
+      "importance": "MEDIUM",
+      "at": 1798667134108
+    },
+    {
+      "id": 2150,
+      "headline": "Bittensor-ը կասեցրել է ցանցը 230,000 TAO-ի հափշտակության պատճառով",
+      "importance": "MEDIUM",
+      "at": 1798667134108
     }
   ],
   "morningDay": "2026-12-30",
