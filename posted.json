@@ -1,71 +1,6 @@
 {
-  "updatedAt": "2026-12-31T17:40:57.412Z",
+  "updatedAt": "2026-12-31T23:01:16.932Z",
   "posted": {
-    "5ebc3d30e40b0375": {
-      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-      "postedAt": 1797876273336,
-      "storyAt": 1797860136000
-    },
-    "643020c8f0c81bd0": {
-      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-      "postedAt": 1797876273336,
-      "storyAt": 1797860136000
-    },
-    "189736b527655a2b": {
-      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-      "postedAt": 1797876273336,
-      "storyAt": 1797860136000
-    },
-    "a0a540b520ba5c2b": {
-      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-      "postedAt": 1797876273336,
-      "storyAt": 1797860136000
-    },
-    "1db6cd69865525a8": {
-      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-      "postedAt": 1797876273336,
-      "storyAt": 1797860136000
-    },
-    "f164e68f04bf29a0": {
-      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-      "postedAt": 1797876273336,
-      "storyAt": 1797860136000
-    },
-    "6d4a9be699aaef4d": {
-      "title": "Coinbase chief Brian Armstrong calls crypto tokens 'noise and speculation'",
-      "postedAt": 1797876303715,
-      "storyAt": 1797871720000
-    },
-    "8ace571bf7f6701c": {
-      "title": "Coinbase chief Brian Armstrong calls crypto tokens 'noise and speculation'",
-      "postedAt": 1797876303715,
-      "storyAt": 1797871720000
-    },
-    "0f7ac83d659cf0ff": {
-      "title": "Coinbase chief Brian Armstrong calls crypto tokens 'noise and speculation'",
-      "postedAt": 1797876303715,
-      "storyAt": 1797871720000
-    },
-    "f0c82d8956959918": {
-      "title": "Coinbase chief Brian Armstrong calls crypto tokens 'noise and speculation'",
-      "postedAt": 1797876303715,
-      "storyAt": 1797871720000
-    },
-    "bc8b13d62ad8e018": {
-      "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
-      "postedAt": 1797876344614,
-      "storyAt": 1797870654000
-    },
-    "27c4aad9973a3baf": {
-      "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
-      "postedAt": 1797876344614,
-      "storyAt": 1797870654000
-    },
-    "38041e0507b23c25": {
-      "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
-      "postedAt": 1797876344614,
-      "storyAt": 1797870654000
-    },
     "b162bde61277ad20": {
       "title": "US Congress passes bill to ban prediction market bets on war, death",
       "postedAt": 1797900944951,
@@ -860,15 +795,6 @@
   "topics": [
     {
       "w": [
-        "bitcoin",
-        "december",
-        "price",
-        "rallying"
-      ],
-      "at": 1798710134790
-    },
-    {
-      "w": [
         "$500m",
         "ethereum",
         "privacy",
@@ -899,58 +825,6 @@
     }
   ],
   "linked": [
-    {
-      "w": [
-        "$1.66",
-        "billion",
-        "bitcoin",
-        "defunct",
-        "emptying",
-        "exchange",
-        "gox",
-        "move",
-        "nearly",
-        "stash",
-        "wallets"
-      ],
-      "id": 2130,
-      "at": 1798492671643
-    },
-    {
-      "w": [
-        "$243",
-        "back",
-        "bitcoin",
-        "buys",
-        "eight",
-        "million",
-        "pauses",
-        "preferred",
-        "purchases",
-        "stock",
-        "strategy",
-        "weeks"
-      ],
-      "id": 2131,
-      "at": 1798492671643
-    },
-    {
-      "w": [
-        "crypto",
-        "exchange",
-        "first",
-        "grants",
-        "license",
-        "market",
-        "regulated",
-        "scex",
-        "shape",
-        "takes",
-        "vietnam"
-      ],
-      "id": 2132,
-      "at": 1798492671643
-    },
     {
       "w": [
         "2027",
@@ -1316,18 +1190,6 @@
   "outcomeHistory": [],
   "outcomeDigestWeek": "2026-12-27",
   "recentPosts": [
-    {
-      "id": 2139,
-      "headline": "Ղազախստանը սկսել է պետական պահուստը համալրել արդյունահանված BTC-ով",
-      "importance": "MEDIUM",
-      "at": 1798572588805
-    },
-    {
-      "id": 2140,
-      "headline": "Kazakhstan-ը BTC է արդյունահանում պետական պահուստների համար",
-      "importance": "LOW",
-      "at": 1798572588805
-    },
     {
       "id": 2141,
       "headline": "Coinbase-ից 87 միլիոն դոլար է գողացվել 19 ամիս տևած նախապատրաստությունից հետո",
