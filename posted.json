@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:06:55.716Z",
+  "updatedAt": "2026-12-31T09:42:14.791Z",
   "posted": {
     "5ebc3d30e40b0375": {
       "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
@@ -785,44 +785,44 @@
       "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
       "postedAt": 1798682815715,
       "storyAt": 1798668042000
+    },
+    "af7405b2ebdddb7d": {
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "postedAt": 1798710134790,
+      "storyAt": 1798646341000
+    },
+    "bbb8190d96057918": {
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "postedAt": 1798710134790,
+      "storyAt": 1798646341000
+    },
+    "a46d22c4da2f8a4f": {
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "postedAt": 1798710134790,
+      "storyAt": 1798646341000
+    },
+    "e402dba81e0ed855": {
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "postedAt": 1798710134790,
+      "storyAt": 1798646341000
+    },
+    "0c1221b3a47f95ad": {
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "postedAt": 1798710134790,
+      "storyAt": 1798646341000
+    },
+    "68d4e5bb202089bb": {
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "postedAt": 1798710134790,
+      "storyAt": 1798646341000
+    },
+    "3a784dd2e04222eb": {
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "postedAt": 1798710134790,
+      "storyAt": 1798646341000
     }
   },
   "topics": [
-    {
-      "w": [
-        "$11.4",
-        "billion",
-        "blocks",
-        "citing",
-        "commission",
-        "competition",
-        "dunamu",
-        "fair",
-        "korea",
-        "naver",
-        "risks",
-        "south",
-        "takeover",
-        "trade"
-      ],
-      "at": 1798645413559
-    },
-    {
-      "w": [
-        "bittensor",
-        "blocks",
-        "ethereum",
-        "kept",
-        "one",
-        "producing",
-        "selling",
-        "stopped",
-        "tao",
-        "wallet",
-        "wrapped"
-      ],
-      "at": 1798645438729
-    },
     {
       "w": [
         "another",
@@ -912,6 +912,15 @@
         "wallets"
       ],
       "at": 1798682815715
+    },
+    {
+      "w": [
+        "bitcoin",
+        "december",
+        "price",
+        "rallying"
+      ],
+      "at": 1798710134790
     }
   ],
   "linked": [
@@ -1256,6 +1265,16 @@
       ],
       "id": 2153,
       "at": 1798682701778
+    },
+    {
+      "w": [
+        "bitcoin",
+        "december",
+        "price",
+        "rallying"
+      ],
+      "id": 2154,
+      "at": 1798710087008
     }
   ],
   "cal": {
@@ -1293,24 +1312,6 @@
   "outcomeHistory": [],
   "outcomeDigestWeek": "2026-12-27",
   "recentPosts": [
-    {
-      "id": 2133,
-      "headline": "Հարավային Կորեան 2027-ին կստուգի կրիպտո նախագծերի քվանտային ռիսկերը",
-      "importance": "MEDIUM",
-      "at": 1798516219755
-    },
-    {
-      "id": 2134,
-      "headline": "Nomura-ն համաձայնել է վաճառել Laser Digital ստորաբաժանումը Marex-ին",
-      "importance": "MEDIUM",
-      "at": 1798516219755
-    },
-    {
-      "id": 2135,
-      "headline": "Bitcoin-ը տատանվում է 49,000 դոլարի սահմաններում",
-      "importance": "MEDIUM",
-      "at": 1798516219755
-    },
     {
       "id": 2136,
       "headline": "Ռուսաստանում անօրինական crypto mining-ի համար սահմանվել է հինգ տարվա բանտարկություն",
@@ -1406,9 +1407,15 @@
       "headline": "Vitalik Buterin-ը ներկայացրել է Ethereum-ի քվանտային պաշտպանությամբ դրամապանակների թարմացումը",
       "importance": "MEDIUM",
       "at": 1798682701778
+    },
+    {
+      "id": 2154,
+      "headline": "BTC-ն $48,600-ի մոտ է և սպասում է Fed-ի արձանագրություններին",
+      "importance": "MEDIUM",
+      "at": 1798710087008
     }
   ],
-  "morningDay": "2026-12-30",
+  "morningDay": "2026-12-31",
   "releases": {
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
