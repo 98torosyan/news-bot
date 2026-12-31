@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:42:14.791Z",
+  "updatedAt": "2026-12-31T17:40:57.412Z",
   "posted": {
     "5ebc3d30e40b0375": {
       "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
@@ -820,99 +820,44 @@
       "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
       "postedAt": 1798710134790,
       "storyAt": 1798646341000
+    },
+    "42d2b04e2fb33f18": {
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "postedAt": 1798738821653,
+      "storyAt": 1798736369000
+    },
+    "477f2d081555bffb": {
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "postedAt": 1798738821653,
+      "storyAt": 1798736369000
+    },
+    "5eb1166058063745": {
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "postedAt": 1798738821653,
+      "storyAt": 1798736369000
+    },
+    "b96f85e53c83cc1d": {
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "postedAt": 1798738821653,
+      "storyAt": 1798736369000
+    },
+    "41d8efa5ce3b36be": {
+      "title": "Fed officials float larger rate hikes as inflation progress stalls",
+      "postedAt": 1798738857411,
+      "storyAt": 1798667173000
+    },
+    "16f5e977ba9eeed9": {
+      "title": "Fed officials float larger rate hikes as inflation progress stalls",
+      "postedAt": 1798738857411,
+      "storyAt": 1798667173000
+    },
+    "c55f870b595deb96": {
+      "title": "Fed officials float larger rate hikes as inflation progress stalls",
+      "postedAt": 1798738857411,
+      "storyAt": 1798667173000
     }
   },
   "topics": [
-    {
-      "w": [
-        "another",
-        "billion",
-        "bitcoin",
-        "btc",
-        "counting",
-        "difficult",
-        "nakamoto",
-        "own",
-        "reveal",
-        "satoshi"
-      ],
-      "at": 1798667182097
-    },
-    {
-      "w": [
-        "act",
-        "ahead",
-        "genius",
-        "overhauls",
-        "rollout",
-        "rules",
-        "stablecoin",
-        "york"
-      ],
-      "at": 1798667340365
-    },
-    {
-      "w": [
-        "$39m",
-        "bittensor",
-        "co-founder",
-        "hack",
-        "pledges",
-        "repay",
-        "users"
-      ],
-      "at": 1798667421009
-    },
-    {
-      "w": [
-        "$87.5",
-        "blames",
-        "bug",
-        "christmas",
-        "coinbase",
-        "confirms",
-        "cost",
-        "day",
-        "deposit",
-        "hack",
-        "million",
-        "software",
-        "solana"
-      ],
-      "at": 1798682742717
-    },
-    {
-      "w": [
-        "banning",
-        "bets",
-        "death",
-        "law",
-        "markets",
-        "prediction",
-        "report",
-        "signs",
-        "trump",
-        "war"
-      ],
-      "at": 1798682778059
-    },
-    {
-      "w": [
-        "all",
-        "behind",
-        "buterin",
-        "details",
-        "done",
-        "ethereum",
-        "planned",
-        "quantum-safe",
-        "scenes",
-        "switch",
-        "vitalik",
-        "wallets"
-      ],
-      "at": 1798682815715
-    },
     {
       "w": [
         "bitcoin",
@@ -921,22 +866,39 @@
         "rallying"
       ],
       "at": 1798710134790
+    },
+    {
+      "w": [
+        "$500m",
+        "ethereum",
+        "privacy",
+        "protocol",
+        "researcher",
+        "risk",
+        "urges",
+        "warns",
+        "withdrawals"
+      ],
+      "at": 1798738821653
+    },
+    {
+      "w": [
+        "2027",
+        "all",
+        "almost",
+        "bitcoin",
+        "does",
+        "fed",
+        "hikes",
+        "mean",
+        "officials",
+        "rate",
+        "saw"
+      ],
+      "at": 1798738857411
     }
   ],
   "linked": [
-    {
-      "w": [
-        "china",
-        "crypto",
-        "developers",
-        "malware",
-        "mining",
-        "targeting",
-        "warns"
-      ],
-      "id": 2129,
-      "at": 1798454580458
-    },
     {
       "w": [
         "$1.66",
@@ -1275,6 +1237,38 @@
       ],
       "id": 2154,
       "at": 1798710087008
+    },
+    {
+      "w": [
+        "$500m",
+        "ethereum",
+        "privacy",
+        "protocol",
+        "researcher",
+        "risk",
+        "urges",
+        "warns",
+        "withdrawals"
+      ],
+      "id": 2156,
+      "at": 1798738768998
+    },
+    {
+      "w": [
+        "2027",
+        "all",
+        "almost",
+        "bitcoin",
+        "does",
+        "fed",
+        "hikes",
+        "mean",
+        "officials",
+        "rate",
+        "saw"
+      ],
+      "id": 2157,
+      "at": 1798738768998
     }
   ],
   "cal": {
@@ -1297,12 +1291,22 @@
       "h41@2026-12-24:d1": 1798143903972,
       "expiry-quarterly@2026-12-25:d1": 1798143903972,
       "cot@2026-12-25:d1": 1798228793310,
-      "jobless@2026-12-31:d1": 1798667134108
+      "jobless@2026-12-31:d1": 1798667134108,
+      "h41@2026-12-31:d1": 1798738768998,
+      "expiry-weekly@2027-01-01:d1": 1798738768998
     },
     "posts": {
       "jobless@2026-12-31": {
         "messageId": 2147,
         "at": 1798667134108
+      },
+      "h41@2026-12-31": {
+        "messageId": 2155,
+        "at": 1798738768998
+      },
+      "expiry-weekly@2027-01-01": {
+        "messageId": 2155,
+        "at": 1798738768998
       }
     },
     "digestWeek": "2026-12-27",
@@ -1312,24 +1316,6 @@
   "outcomeHistory": [],
   "outcomeDigestWeek": "2026-12-27",
   "recentPosts": [
-    {
-      "id": 2136,
-      "headline": "Ռուսաստանում անօրինական crypto mining-ի համար սահմանվել է հինգ տարվա բանտարկություն",
-      "importance": "MEDIUM",
-      "at": 1798545294365
-    },
-    {
-      "id": 2137,
-      "headline": "Bank of Japan-ը հրապարակել է նոյեմբերի վարկավորման տոկոսադրույքների տվյալները",
-      "importance": "HIGH",
-      "at": 1798545294365
-    },
-    {
-      "id": 2138,
-      "headline": "2026 թվականը բարդ էր stablecoin-ների համար",
-      "importance": "LOW",
-      "at": 1798545294365
-    },
     {
       "id": 2139,
       "headline": "Ղազախստանը սկսել է պետական պահուստը համալրել արդյունահանված BTC-ով",
@@ -1413,6 +1399,18 @@
       "headline": "BTC-ն $48,600-ի մոտ է և սպասում է Fed-ի արձանագրություններին",
       "importance": "MEDIUM",
       "at": 1798710087008
+    },
+    {
+      "id": 2156,
+      "headline": "Ethereum հետազոտողը հորդորում է դուրս բերել միջոցները գաղտնիության պրոտոկոլներից",
+      "importance": "MEDIUM",
+      "at": 1798738768998
+    },
+    {
+      "id": 2157,
+      "headline": "Fed-ը կանխատեսում է դրույքաչափի բարձրացում, BTC-ն անցել է $51,500-ը",
+      "importance": "MEDIUM",
+      "at": 1798738768998
     }
   ],
   "morningDay": "2026-12-31",
@@ -1420,7 +1418,7 @@
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
   },
-  "eveningDay": "2026-12-29",
+  "eveningDay": "2026-12-31",
   "numberRejects": {},
   "pulseWeek": "2026-12-27",
   "stableAlerts": {
