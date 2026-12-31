@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:50:21.010Z",
+  "updatedAt": "2026-12-31T02:06:55.716Z",
   "posted": {
     "5ebc3d30e40b0375": {
       "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
@@ -745,6 +745,46 @@
       "title": "Bittensor co-founder pledges to repay users after $39M hack",
       "postedAt": 1798667421009,
       "storyAt": 1798655150000
+    },
+    "4ba621b0636cff71": {
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+      "postedAt": 1798682742717,
+      "storyAt": 1798648618000
+    },
+    "1463109976e0c184": {
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+      "postedAt": 1798682742717,
+      "storyAt": 1798648618000
+    },
+    "9ebb8711848c4435": {
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+      "postedAt": 1798682742717,
+      "storyAt": 1798648618000
+    },
+    "94a1b847dbb1d110": {
+      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "postedAt": 1798682778059,
+      "storyAt": 1798668687000
+    },
+    "2e5ed269d0d7232c": {
+      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "postedAt": 1798682778059,
+      "storyAt": 1798668687000
+    },
+    "0c83e6e7909edb8a": {
+      "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+      "postedAt": 1798682815715,
+      "storyAt": 1798668042000
+    },
+    "dcefe37e2fa4b0ee": {
+      "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+      "postedAt": 1798682815715,
+      "storyAt": 1798668042000
+    },
+    "759b6a15de166673": {
+      "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+      "postedAt": 1798682815715,
+      "storyAt": 1798668042000
     }
   },
   "topics": [
@@ -822,28 +862,59 @@
         "users"
       ],
       "at": 1798667421009
+    },
+    {
+      "w": [
+        "$87.5",
+        "blames",
+        "bug",
+        "christmas",
+        "coinbase",
+        "confirms",
+        "cost",
+        "day",
+        "deposit",
+        "hack",
+        "million",
+        "software",
+        "solana"
+      ],
+      "at": 1798682742717
+    },
+    {
+      "w": [
+        "banning",
+        "bets",
+        "death",
+        "law",
+        "markets",
+        "prediction",
+        "report",
+        "signs",
+        "trump",
+        "war"
+      ],
+      "at": 1798682778059
+    },
+    {
+      "w": [
+        "all",
+        "behind",
+        "buterin",
+        "details",
+        "done",
+        "ethereum",
+        "planned",
+        "quantum-safe",
+        "scenes",
+        "switch",
+        "vitalik",
+        "wallets"
+      ],
+      "at": 1798682815715
     }
   ],
   "linked": [
-    {
-      "w": [
-        "$282",
-        "bitcoin",
-        "christmas",
-        "crown",
-        "etfs",
-        "eve",
-        "fund",
-        "million",
-        "rebound",
-        "see",
-        "takes",
-        "while",
-        "zcash"
-      ],
-      "id": 2128,
-      "at": 1798411472704
-    },
     {
       "w": [
         "china",
@@ -1132,6 +1203,59 @@
       ],
       "id": 2150,
       "at": 1798667134108
+    },
+    {
+      "w": [
+        "$87.5",
+        "blames",
+        "bug",
+        "christmas",
+        "coinbase",
+        "confirms",
+        "cost",
+        "day",
+        "deposit",
+        "hack",
+        "million",
+        "software",
+        "solana"
+      ],
+      "id": 2151,
+      "at": 1798682701778
+    },
+    {
+      "w": [
+        "banning",
+        "bets",
+        "death",
+        "law",
+        "markets",
+        "prediction",
+        "report",
+        "signs",
+        "trump",
+        "war"
+      ],
+      "id": 2152,
+      "at": 1798682701778
+    },
+    {
+      "w": [
+        "all",
+        "behind",
+        "buterin",
+        "details",
+        "done",
+        "ethereum",
+        "planned",
+        "quantum-safe",
+        "scenes",
+        "switch",
+        "vitalik",
+        "wallets"
+      ],
+      "id": 2153,
+      "at": 1798682701778
     }
   ],
   "cal": {
@@ -1264,6 +1388,24 @@
       "headline": "Bittensor-ը կասեցրել է ցանցը 230,000 TAO-ի հափշտակության պատճառով",
       "importance": "MEDIUM",
       "at": 1798667134108
+    },
+    {
+      "id": 2151,
+      "headline": "Coinbase-ը հաստատել է 87,5 միլիոն դոլարի կորուստը Solana-ի սխալի պատճառով",
+      "importance": "MEDIUM",
+      "at": 1798682701778
+    },
+    {
+      "id": 2152,
+      "headline": "Trump-ն արգելեց պատերազմի և մահվան վերաբերյալ գրազները կանխատեսումների շուկաներում",
+      "importance": "LOW",
+      "at": 1798682701778
+    },
+    {
+      "id": 2153,
+      "headline": "Vitalik Buterin-ը ներկայացրել է Ethereum-ի քվանտային պաշտպանությամբ դրամապանակների թարմացումը",
+      "importance": "MEDIUM",
+      "at": 1798682701778
     }
   ],
   "morningDay": "2026-12-30",
