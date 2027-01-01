@@ -1,56 +1,6 @@
 {
-  "updatedAt": "2026-12-31T23:01:16.932Z",
+  "updatedAt": "2027-01-01T03:54:03.699Z",
   "posted": {
-    "b162bde61277ad20": {
-      "title": "US Congress passes bill to ban prediction market bets on war, death",
-      "postedAt": 1797900944951,
-      "storyAt": 1797889233000
-    },
-    "d9973f643a1e957f": {
-      "title": "US Congress passes bill to ban prediction market bets on war, death",
-      "postedAt": 1797900944951,
-      "storyAt": 1797889233000
-    },
-    "94abae8a2e3bdf55": {
-      "title": "US Congress passes bill to ban prediction market bets on war, death",
-      "postedAt": 1797900944951,
-      "storyAt": 1797889233000
-    },
-    "f5fa8a6f62958723": {
-      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-      "postedAt": 1797900972423,
-      "storyAt": 1797855292000
-    },
-    "185713035648793b": {
-      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-      "postedAt": 1797900972423,
-      "storyAt": 1797855292000
-    },
-    "94bef59980439b63": {
-      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-      "postedAt": 1797900972423,
-      "storyAt": 1797855292000
-    },
-    "8695e0e50c55dcf6": {
-      "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-      "postedAt": 1797900997982,
-      "storyAt": 1797868655000
-    },
-    "02189a3e64b096c2": {
-      "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-      "postedAt": 1797900997982,
-      "storyAt": 1797868655000
-    },
-    "f42f4d4e28cab155": {
-      "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-      "postedAt": 1797900997982,
-      "storyAt": 1797868655000
-    },
-    "e3d9259cdeaf6099": {
-      "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-      "postedAt": 1797900997982,
-      "storyAt": 1797868655000
-    },
     "e96befcfab9118c7": {
       "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
       "postedAt": 1797923698582,
@@ -790,6 +740,26 @@
       "title": "Fed officials float larger rate hikes as inflation progress stalls",
       "postedAt": 1798738857411,
       "storyAt": 1798667173000
+    },
+    "6b0d1732e9cb3d09": {
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "postedAt": 1798775643698,
+      "storyAt": 1798740000000
+    },
+    "377aabb18f09c998": {
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "postedAt": 1798775643698,
+      "storyAt": 1798740000000
+    },
+    "141862449999e180": {
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "postedAt": 1798775643698,
+      "storyAt": 1798740000000
+    },
+    "cc8bb6c47c3083a2": {
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "postedAt": 1798775643698,
+      "storyAt": 1798740000000
     }
   },
   "topics": [
@@ -822,47 +792,19 @@
         "saw"
       ],
       "at": 1798738857411
-    }
-  ],
-  "linked": [
+    },
     {
       "w": [
         "2027",
-        "checks",
+        "big",
         "crypto",
-        "korea",
-        "listings",
-        "plans",
-        "quantum-risk",
-        "south"
+        "shift",
+        "year"
       ],
-      "id": 2133,
-      "at": 1798516219755
-    },
-    {
-      "w": [
-        "agrees",
-        "crypto",
-        "digital",
-        "laser",
-        "marex",
-        "nomura",
-        "sell",
-        "subsidiary"
-      ],
-      "id": 2134,
-      "at": 1798516219755
-    },
-    {
-      "w": [
-        "btc",
-        "market",
-        "pulse",
-        "week"
-      ],
-      "id": 2135,
-      "at": 1798516219755
-    },
+      "at": 1798775643698
+    }
+  ],
+  "linked": [
     {
       "w": [
         "crypto",
@@ -1143,6 +1085,17 @@
       ],
       "id": 2157,
       "at": 1798738768998
+    },
+    {
+      "w": [
+        "2027",
+        "big",
+        "crypto",
+        "shift",
+        "year"
+      ],
+      "id": 2158,
+      "at": 1798775601920
     }
   ],
   "cal": {
@@ -1190,24 +1143,6 @@
   "outcomeHistory": [],
   "outcomeDigestWeek": "2026-12-27",
   "recentPosts": [
-    {
-      "id": 2141,
-      "headline": "Coinbase-ից 87 միլիոն դոլար է գողացվել 19 ամիս տևած նախապատրաստությունից հետո",
-      "importance": "LOW",
-      "at": 1798592158764
-    },
-    {
-      "id": 2142,
-      "headline": "Ethereum-ը հունվարի 7-ից կդադարեցնի attester slashings գործընթացը",
-      "importance": "MEDIUM",
-      "at": 1798592158764
-    },
-    {
-      "id": 2143,
-      "headline": "Coinbase և Kalshi հարթակներում բաժնետոմսերի perps գործիքները կասեցվել են",
-      "importance": "MEDIUM",
-      "at": 1798592158764
-    },
     {
       "id": 2145,
       "headline": "Naver-ի կողմից Dunamu-ի 11.4 միլիարդ դոլարի գնումն արգելափակվել է",
@@ -1273,6 +1208,12 @@
       "headline": "Fed-ը կանխատեսում է դրույքաչափի բարձրացում, BTC-ն անցել է $51,500-ը",
       "importance": "MEDIUM",
       "at": 1798738768998
+    },
+    {
+      "id": 2158,
+      "headline": "Կրիպտոոլորտի ղեկավարները ներկայացրել են առաջիկա տարվա առաջնահերթությունները",
+      "importance": "MEDIUM",
+      "at": 1798775601920
     }
   ],
   "morningDay": "2026-12-31",
