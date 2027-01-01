@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2027-01-01T03:54:03.699Z",
+  "updatedAt": "2027-01-01T12:02:27.430Z",
   "posted": {
-    "e96befcfab9118c7": {
-      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-      "postedAt": 1797923698582,
-      "storyAt": 1797863321000
-    },
-    "3a1cbf6ff265ad00": {
-      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-      "postedAt": 1797923698582,
-      "storyAt": 1797863321000
-    },
-    "fcaac1b2947fa936": {
-      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-      "postedAt": 1797923698582,
-      "storyAt": 1797863321000
-    },
-    "0fdb73ff491ec51c": {
-      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-      "postedAt": 1797923698582,
-      "storyAt": 1797863321000
-    },
-    "3e9f71ff42ac9777": {
-      "title": "Cash App’s head of Bitcoin admits ‘FRAUD BOOSTING’",
-      "postedAt": 1797923868907,
-      "storyAt": 1797880561000
-    },
-    "6e69f95cd2d4bd10": {
-      "title": "Cash App’s head of Bitcoin admits ‘FRAUD BOOSTING’",
-      "postedAt": 1797923868907,
-      "storyAt": 1797880561000
-    },
-    "22c9283cb38e0474": {
-      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-      "postedAt": 1797923897729,
-      "storyAt": 1797857298000
-    },
-    "f020a9b2ded196fe": {
-      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-      "postedAt": 1797923897729,
-      "storyAt": 1797857298000
-    },
     "792ba21e8f41a81c": {
       "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
       "postedAt": 1797952353967,
@@ -760,39 +720,24 @@
       "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
       "postedAt": 1798775643698,
       "storyAt": 1798740000000
+    },
+    "64f21777254f6fd1": {
+      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "postedAt": 1798804947429,
+      "storyAt": 1798803793000
+    },
+    "f2ec00ad76341f6b": {
+      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "postedAt": 1798804947429,
+      "storyAt": 1798803793000
+    },
+    "1310d18a641f2dae": {
+      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "postedAt": 1798804947429,
+      "storyAt": 1798803793000
     }
   },
   "topics": [
-    {
-      "w": [
-        "$500m",
-        "ethereum",
-        "privacy",
-        "protocol",
-        "researcher",
-        "risk",
-        "urges",
-        "warns",
-        "withdrawals"
-      ],
-      "at": 1798738821653
-    },
-    {
-      "w": [
-        "2027",
-        "all",
-        "almost",
-        "bitcoin",
-        "does",
-        "fed",
-        "hikes",
-        "mean",
-        "officials",
-        "rate",
-        "saw"
-      ],
-      "at": 1798738857411
-    },
     {
       "w": [
         "2027",
@@ -802,46 +747,23 @@
         "year"
       ],
       "at": 1798775643698
+    },
+    {
+      "w": [
+        "$11m",
+        "2027",
+        "exploit",
+        "halts",
+        "kicks",
+        "off",
+        "relay",
+        "services",
+        "suspected"
+      ],
+      "at": 1798804947429
     }
   ],
   "linked": [
-    {
-      "w": [
-        "crypto",
-        "exchanges",
-        "investor",
-        "law",
-        "putin",
-        "requiring",
-        "signs",
-        "taxes",
-        "withhold"
-      ],
-      "id": 2136,
-      "at": 1798545294365
-    },
-    {
-      "w": [
-        "average",
-        "contract",
-        "discounts",
-        "interest",
-        "loans",
-        "nov",
-        "rates"
-      ],
-      "id": 2137,
-      "at": 1798545294365
-    },
-    {
-      "w": [
-        "2026",
-        "rough",
-        "stablecoins"
-      ],
-      "id": 2138,
-      "at": 1798545294365
-    },
     {
       "w": [
         "bill",
@@ -1096,6 +1018,21 @@
       ],
       "id": 2158,
       "at": 1798775601920
+    },
+    {
+      "w": [
+        "$11m",
+        "2027",
+        "exploit",
+        "halts",
+        "kicks",
+        "off",
+        "relay",
+        "services",
+        "suspected"
+      ],
+      "id": 2159,
+      "at": 1798804906121
     }
   ],
   "cal": {
@@ -1214,9 +1151,15 @@
       "headline": "Կրիպտոոլորտի ղեկավարները ներկայացրել են առաջիկա տարվա առաջնահերթությունները",
       "importance": "MEDIUM",
       "at": 1798775601920
+    },
+    {
+      "id": 2159,
+      "headline": "Relay-ը դադարեցրել է աշխատանքը 11 միլիոն դոլարի ենթադրյալ exploit-ի պատճառով",
+      "importance": "MEDIUM",
+      "at": 1798804906121
     }
   ],
-  "morningDay": "2026-12-31",
+  "morningDay": "2027-01-01",
   "releases": {
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
