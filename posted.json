@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2027-01-01T12:02:27.430Z",
+  "updatedAt": "2027-01-01T20:15:28.540Z",
   "posted": {
-    "792ba21e8f41a81c": {
-      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-      "postedAt": 1797952353967,
-      "storyAt": 1797944217000
-    },
-    "f59ee0a8abd14be2": {
-      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-      "postedAt": 1797952353967,
-      "storyAt": 1797944217000
-    },
-    "020c816a4f520ad1": {
-      "title": "SoFi's stablecoin takes on Circle's USDC for institutional crypto settlement at EDX",
-      "postedAt": 1797952386076,
-      "storyAt": 1797914409000
-    },
-    "d9c6a0ff3be8a5a3": {
-      "title": "SoFi's stablecoin takes on Circle's USDC for institutional crypto settlement at EDX",
-      "postedAt": 1797952386076,
-      "storyAt": 1797914409000
-    },
-    "ac090f4237eca21f": {
-      "title": "SoFi's stablecoin takes on Circle's USDC for institutional crypto settlement at EDX",
-      "postedAt": 1797952386076,
-      "storyAt": 1797914409000
-    },
-    "e6679faa8317919a": {
-      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-      "postedAt": 1797952423715,
-      "storyAt": 1797939644000
-    },
-    "0ac852aac0d6515f": {
-      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-      "postedAt": 1797952423715,
-      "storyAt": 1797939644000
-    },
-    "c308616a8fefcaf4": {
-      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-      "postedAt": 1797952423715,
-      "storyAt": 1797939644000
-    },
     "0010a2e4b194399f": {
       "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
       "postedAt": 1797973010514,
@@ -735,19 +695,34 @@
       "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
       "postedAt": 1798804947429,
       "storyAt": 1798803793000
+    },
+    "b3f7473f7e2aadff": {
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "postedAt": 1798834483307,
+      "storyAt": 1798810383000
+    },
+    "e08ea8e48ac8e88b": {
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "postedAt": 1798834483307,
+      "storyAt": 1798810383000
+    },
+    "5e41308deac32b66": {
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "postedAt": 1798834483307,
+      "storyAt": 1798810383000
+    },
+    "8aedf47a74686a6f": {
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "postedAt": 1798834528540,
+      "storyAt": 1798823619000
+    },
+    "c1866ae8ad839c39": {
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "postedAt": 1798834528540,
+      "storyAt": 1798823619000
     }
   },
   "topics": [
-    {
-      "w": [
-        "2027",
-        "big",
-        "crypto",
-        "shift",
-        "year"
-      ],
-      "at": 1798775643698
-    },
     {
       "w": [
         "$11m",
@@ -761,37 +736,35 @@
         "suspected"
       ],
       "at": 1798804947429
+    },
+    {
+      "w": [
+        "$35b",
+        "$7.3b",
+        "bitcoin",
+        "etfs",
+        "first",
+        "inflows",
+        "negative",
+        "outflows",
+        "year"
+      ],
+      "at": 1798834483307
+    },
+    {
+      "w": [
+        "2026",
+        "biggest",
+        "crypto",
+        "predictions",
+        "went",
+        "where",
+        "wrong"
+      ],
+      "at": 1798834528540
     }
   ],
   "linked": [
-    {
-      "w": [
-        "bill",
-        "bitcoin",
-        "comes",
-        "crypto",
-        "first",
-        "gets",
-        "kazakhstan",
-        "power",
-        "reserve"
-      ],
-      "id": 2139,
-      "at": 1798572588805
-    },
-    {
-      "w": [
-        "bitcoin",
-        "mining",
-        "nations",
-        "one",
-        "state",
-        "top",
-        "world"
-      ],
-      "id": 2140,
-      "at": 1798572588805
-    },
     {
       "w": [
         "$87",
@@ -1033,6 +1006,34 @@
       ],
       "id": 2159,
       "at": 1798804906121
+    },
+    {
+      "w": [
+        "$35b",
+        "$7.3b",
+        "bitcoin",
+        "etfs",
+        "first",
+        "inflows",
+        "negative",
+        "outflows",
+        "year"
+      ],
+      "id": 2162,
+      "at": 1798834387613
+    },
+    {
+      "w": [
+        "2026",
+        "biggest",
+        "crypto",
+        "predictions",
+        "went",
+        "where",
+        "wrong"
+      ],
+      "id": 2163,
+      "at": 1798834387613
     }
   ],
   "cal": {
@@ -1057,7 +1058,8 @@
       "cot@2026-12-25:d1": 1798228793310,
       "jobless@2026-12-31:d1": 1798667134108,
       "h41@2026-12-31:d1": 1798738768998,
-      "expiry-weekly@2027-01-01:d1": 1798738768998
+      "expiry-weekly@2027-01-01:d1": 1798738768998,
+      "cot@2027-01-01:d1": 1798834387613
     },
     "posts": {
       "jobless@2026-12-31": {
@@ -1071,27 +1073,19 @@
       "expiry-weekly@2027-01-01": {
         "messageId": 2155,
         "at": 1798738768998
+      },
+      "cot@2027-01-01": {
+        "messageId": 2160,
+        "at": 1798834387613
       }
     },
     "digestWeek": "2026-12-27",
-    "expiryAt": 1798208863147
+    "expiryAt": 1798834387613
   },
   "outcomes": [],
   "outcomeHistory": [],
   "outcomeDigestWeek": "2026-12-27",
   "recentPosts": [
-    {
-      "id": 2145,
-      "headline": "Naver-ի կողմից Dunamu-ի 11.4 միլիարդ դոլարի գնումն արգելափակվել է",
-      "importance": "MEDIUM",
-      "at": 1798645339959
-    },
-    {
-      "id": 2146,
-      "headline": "Bittensor-ը դադարեցրել է բլոկների թողարկումը, սակայն Wrapped TAO-ն վաճառվում է",
-      "importance": "LOW",
-      "at": 1798645339959
-    },
     {
       "id": 2148,
       "headline": "Satoshi Nakamoto-ն կարող է ունենալ հավելյալ 1 միլիարդ դոլարի BTC",
@@ -1157,6 +1151,18 @@
       "headline": "Relay-ը դադարեցրել է աշխատանքը 11 միլիոն դոլարի ենթադրյալ exploit-ի պատճառով",
       "importance": "MEDIUM",
       "at": 1798804906121
+    },
+    {
+      "id": 2162,
+      "headline": "ԱՄՆ Bitcoin ETF-ները գրանցել են 7,3 մլրդ դոլարի արտահոսք",
+      "importance": "MEDIUM",
+      "at": 1798834387613
+    },
+    {
+      "id": 2163,
+      "headline": "Wall Street-ը սխալվեց 2026-ի BTC կանխատեսումներում և սպասում է 2027-ին",
+      "importance": "LOW",
+      "at": 1798834387613
     }
   ],
   "morningDay": "2027-01-01",
