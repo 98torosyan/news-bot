@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:24:44.961Z",
+  "updatedAt": "2027-01-02T08:00:22.546Z",
   "posted": {
     "34d86deba10bfc97": {
       "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
@@ -982,24 +982,6 @@
   "outcomeDigestWeek": "2026-12-27",
   "recentPosts": [
     {
-      "id": 2151,
-      "headline": "Coinbase-ը հաստատել է 87,5 միլիոն դոլարի կորուստը Solana-ի սխալի պատճառով",
-      "importance": "MEDIUM",
-      "at": 1798682701778
-    },
-    {
-      "id": 2152,
-      "headline": "Trump-ն արգելեց պատերազմի և մահվան վերաբերյալ գրազները կանխատեսումների շուկաներում",
-      "importance": "LOW",
-      "at": 1798682701778
-    },
-    {
-      "id": 2153,
-      "headline": "Vitalik Buterin-ը ներկայացրել է Ethereum-ի քվանտային պաշտպանությամբ դրամապանակների թարմացումը",
-      "importance": "MEDIUM",
-      "at": 1798682701778
-    },
-    {
       "id": 2154,
       "headline": "BTC-ն $48,600-ի մոտ է և սպասում է Fed-ի արձանագրություններին",
       "importance": "MEDIUM",
@@ -1042,7 +1024,7 @@
       "at": 1798834387613
     }
   ],
-  "morningDay": "2027-01-01",
+  "morningDay": "2027-01-02",
   "releases": {
     "nfp@2026-12-04": 1796401008539,
     "cpi@2026-12-10": 1796957951736
