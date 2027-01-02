@@ -1,56 +1,6 @@
 {
-  "updatedAt": "2027-01-01T20:15:28.540Z",
+  "updatedAt": "2027-01-02T01:24:44.961Z",
   "posted": {
-    "0010a2e4b194399f": {
-      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-      "postedAt": 1797973010514,
-      "storyAt": 1797952693000
-    },
-    "4ccfc3d8678d065b": {
-      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-      "postedAt": 1797973010514,
-      "storyAt": 1797952693000
-    },
-    "c885914caa43b260": {
-      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-      "postedAt": 1797973010514,
-      "storyAt": 1797952693000
-    },
-    "dbba3fdf1b7bec12": {
-      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-      "postedAt": 1797973038766,
-      "storyAt": 1797933907000
-    },
-    "6c79819dd6a38bb3": {
-      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-      "postedAt": 1797973038766,
-      "storyAt": 1797933907000
-    },
-    "cf0d5b4d1aa5f913": {
-      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-      "postedAt": 1797973038766,
-      "storyAt": 1797933907000
-    },
-    "f61b5d08a3fb85b3": {
-      "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
-      "postedAt": 1797973059848,
-      "storyAt": 1797956612000
-    },
-    "53dad42e6211bf0a": {
-      "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
-      "postedAt": 1797973059848,
-      "storyAt": 1797956612000
-    },
-    "d1e0a8134dc969a8": {
-      "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
-      "postedAt": 1797973059848,
-      "storyAt": 1797956612000
-    },
-    "d8ce2b91a1825ba5": {
-      "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "postedAt": 1797987555142,
-      "storyAt": 1797983400000
-    },
     "34d86deba10bfc97": {
       "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
       "postedAt": 1798036562297,
@@ -725,20 +675,6 @@
   "topics": [
     {
       "w": [
-        "$11m",
-        "2027",
-        "exploit",
-        "halts",
-        "kicks",
-        "off",
-        "relay",
-        "services",
-        "suspected"
-      ],
-      "at": 1798804947429
-    },
-    {
-      "w": [
         "$35b",
         "$7.3b",
         "bitcoin",
@@ -765,47 +701,6 @@
     }
   ],
   "linked": [
-    {
-      "w": [
-        "$87",
-        "analysts",
-        "coinbase",
-        "hacker",
-        "million",
-        "months",
-        "prepped",
-        "say",
-        "stole"
-      ],
-      "id": 2141,
-      "at": 1798592158764
-    },
-    {
-      "w": [
-        "attester",
-        "concerns",
-        "ethereum",
-        "pause",
-        "security",
-        "slashing"
-      ],
-      "id": 2142,
-      "at": 1798592158764
-    },
-    {
-      "w": [
-        "coinbase",
-        "halted",
-        "kalshi",
-        "know",
-        "need",
-        "perps",
-        "stock",
-        "traders"
-      ],
-      "id": 2143,
-      "at": 1798592158764
-    },
     {
       "w": [
         "$11.4",
@@ -1086,24 +981,6 @@
   "outcomeHistory": [],
   "outcomeDigestWeek": "2026-12-27",
   "recentPosts": [
-    {
-      "id": 2148,
-      "headline": "Satoshi Nakamoto-ն կարող է ունենալ հավելյալ 1 միլիարդ դոլարի BTC",
-      "importance": "MEDIUM",
-      "at": 1798667134108
-    },
-    {
-      "id": 2149,
-      "headline": "GENIUS Act-ի նոր կանոններն ուժի մեջ են մտել",
-      "importance": "MEDIUM",
-      "at": 1798667134108
-    },
-    {
-      "id": 2150,
-      "headline": "Bittensor-ը կասեցրել է ցանցը 230,000 TAO-ի հափշտակության պատճառով",
-      "importance": "MEDIUM",
-      "at": 1798667134108
-    },
     {
       "id": 2151,
       "headline": "Coinbase-ը հաստատել է 87,5 միլիոն դոլարի կորուստը Solana-ի սխալի պատճառով",
